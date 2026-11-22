@@ -1,0 +1,67 @@
+raw `
+Iceberg_3F_MapScripts::
+	.byte 0
+`
+
+script Iceberg_3F_EventScript_WaddleDee
+{
+    lock
+    faceplayer
+    msgbox("A wise Waddle Dee once told me this\.
+            \qoThink before you smash\qc.
+            What did they mean by that?")
+    release
+}
+
+script Iceberg_3F_EventScript_Trainer1
+{
+    trainerbattle_single(TRAINER_BROOKE_2, Iceberg_3F_Text_Trainer1Intro, Iceberg_3F_Text_Trainer1Defeated)
+    msgbox(Iceberg_3F_Text_Trainer1Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_3F_Text_Trainer1Intro
+{
+    "I bet you've never seen a fairy and a
+	Waddle Dee team up before!
+	Witness our terrifying power!"
+}
+
+text Iceberg_3F_Text_Trainer1Defeated
+{
+    "Not even the combined strength of a
+	fairy and Waddle Dee could stop you?!"
+}
+
+text Iceberg_3F_Text_Trainer1Post
+{
+    "Hm\. they should invent battles with
+	three members on each side next!
+	
+	You wouldn't stand a chance against
+	a Waddle Dee and TWO fairies!"
+}
+
+script Iceberg_3F_EventScript_Trainer2
+{
+    trainerbattle_single(TRAINER_BROOKE_3, Iceberg_3F_Text_Trainer2Intro, Iceberg_3F_Text_Trainer2Defeated)
+    msgbox(Iceberg_3F_Text_Trainer2Post, MSGBOX_AUTOCLOSE)
+}
+
+
+text Iceberg_3F_Text_Trainer2Intro
+{
+    "I don't want to be a Helper anymore.
+	I want to be a fairy instead!"
+}
+
+text Iceberg_3F_Text_Trainer2Defeated
+{
+    "I've got a long way to go to live up to
+	fairy potential\."
+}
+
+text Iceberg_3F_Text_Trainer2Post
+{
+    "Well, first, I should probably learn how
+	to grow wings, don't you think?"
+}

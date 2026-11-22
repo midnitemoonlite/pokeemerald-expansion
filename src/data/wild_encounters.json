@@ -36724,8 +36724,8 @@
                 "species": "SPECIES_CAPILLER"
               },
               {
-                "min_level": 3,
-                "max_level": 3,
+                "min_level": 5,
+                "max_level": 5,
                 "species": "SPECIES_WADDLE_DOO"
               },
               {
@@ -36734,8 +36734,8 @@
                 "species": "SPECIES_CAPILLER"
               },
               {
-                "min_level": 4,
-                "max_level": 4,
+                "min_level": 5,
+                "max_level": 5,
                 "species": "SPECIES_WADDLE_DOO"
               }
             ]
@@ -36773,9 +36773,9 @@
                 "species": "SPECIES_BRONTO_BURT"
               },
               {
-                "min_level": 5,
-                "max_level": 5,
-                "species": "SPECIES_WADDLE_DOO"
+                "min_level": 3,
+                "max_level": 4,
+                "species": "SPECIES_BEANBON"
               },
               {
                 "min_level": 3,
@@ -36783,9 +36783,9 @@
                 "species": "SPECIES_CHIP"
               },
               {
-                "min_level": 3,
+                "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_BEANBON"
+                "species": "SPECIES_WADDLE_DOO"
               },
               {
                 "min_level": 3,
@@ -36833,7 +36833,7 @@
               },
               {
                 "min_level": 3,
-                "max_level": 5,
+                "max_level": 4,
                 "species": "SPECIES_BEANBON"
               },
               {
@@ -36855,11 +36855,6 @@
                 "min_level": 3,
                 "max_level": 6,
                 "species": "SPECIES_MAIGA"
-              },
-              {
-                "min_level": 3,
-                "max_level": 3,
-                "species": "SPECIES_BRONTO_BURT"
               },
               {
                 "min_level": 4,
@@ -36869,6 +36864,11 @@
               {
                 "min_level": 5,
                 "max_level": 5,
+                "species": "SPECIES_BRONTO_BURT"
+              },
+              {
+                "min_level": 3,
+                "max_level": 3,
                 "species": "SPECIES_BRONTO_BURT"
               },
               {
@@ -36905,6 +36905,36 @@
                 "min_level": 25,
                 "max_level": 25,
                 "species": "SPECIES_BLIPPER"
+              }
+            ]
+          },
+          "rock_smash_mons": {
+            "encounter_rate": 50,
+            "mons": [
+              {
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 29,
+                "max_level": 29,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 26,
+                "max_level": 26,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 26,
+                "max_level": 26,
+                "species": "SPECIES_BLOCKIN"
               }
             ]
           },
@@ -37443,28 +37473,28 @@
             "encounter_rate": 50,
             "mons": [
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_CONER"
-              },
-              {
                 "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_CONER"
-              },
-              {
-                "min_level": 27,
                 "max_level": 27,
                 "species": "SPECIES_CONER"
               },
               {
-                "min_level": 28,
+                "min_level": 27,
                 "max_level": 28,
                 "species": "SPECIES_CONER"
               },
               {
                 "min_level": 24,
-                "max_level": 24,
+                "max_level": 25,
+                "species": "SPECIES_CONER"
+              },
+              {
+                "min_level": 25,
+                "max_level": 26,
+                "species": "SPECIES_CONER"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
                 "species": "SPECIES_CONER"
               }
             ]
@@ -37627,28 +37657,28 @@
             "encounter_rate": 50,
             "mons": [
               {
-                "min_level": 25,
-                "max_level": 25,
-                "species": "SPECIES_CONER"
-              },
-              {
                 "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_CONER"
-              },
-              {
-                "min_level": 27,
                 "max_level": 27,
                 "species": "SPECIES_CONER"
               },
               {
-                "min_level": 28,
+                "min_level": 27,
                 "max_level": 28,
                 "species": "SPECIES_CONER"
               },
               {
                 "min_level": 24,
-                "max_level": 24,
+                "max_level": 25,
+                "species": "SPECIES_CONER"
+              },
+              {
+                "min_level": 25,
+                "max_level": 26,
+                "species": "SPECIES_CONER"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
                 "species": "SPECIES_CONER"
               }
             ]
@@ -37915,7 +37945,7 @@
                 "species": "SPECIES_BATTY"
               },
               {
-                "min_level": 21,
+                "min_level": 20,
                 "max_level": 22,
                 "species": "SPECIES_GUARD_SHIELDLESS"
               },
@@ -37965,13 +37995,13 @@
             "encounter_rate": 50,
             "mons": [
               {
-                "min_level": 23,
+                "min_level": 25,
                 "max_level": 28,
                 "species": "SPECIES_ROCKY"
               },
               {
-                "min_level": 24,
-                "max_level": 28,
+                "min_level": 26,
+                "max_level": 29,
                 "species": "SPECIES_BLOCKIN"
               },
               {
@@ -38119,29 +38149,29 @@
             "encounter_rate": 50,
             "mons": [
               {
-                "min_level": 23,
-                "max_level": 28,
-                "species": "SPECIES_ROCKY"
-              },
-              {
-                "min_level": 24,
-                "max_level": 28,
-                "species": "SPECIES_SOLITE"
-              },
-              {
-                "min_level": 28,
-                "max_level": 29,
-                "species": "SPECIES_ROCKY"
-              },
-              {
-                "min_level": 30,
+                "min_level": 25,
                 "max_level": 30,
                 "species": "SPECIES_ROCKY"
               },
               {
-                "min_level": 31,
-                "max_level": 31,
-                "species": "SPECIES_ROCKY"
+                "min_level": 24,
+                "max_level": 29,
+                "species": "SPECIES_SOLITE"
+              },
+              {
+                "min_level": 26,
+                "max_level": 28,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 26,
+                "max_level": 29,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 29,
+                "max_level": 29,
+                "species": "SPECIES_BLOCKIN"
               }
             ]
           }
@@ -38218,8 +38248,8 @@
             "encounter_rate": 50,
             "mons": [
               {
-                "min_level": 23,
-                "max_level": 29,
+                "min_level": 25,
+                "max_level": 30,
                 "species": "SPECIES_ROCKY"
               },
               {
@@ -38228,18 +38258,18 @@
                 "species": "SPECIES_SOLITE"
               },
               {
-                "min_level": 25,
+                "min_level": 26,
+                "max_level": 28,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 27,
                 "max_level": 29,
                 "species": "SPECIES_BLOCKIN"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_BLOCKIN"
-              },
-              {
-                "min_level": 31,
-                "max_level": 31,
+                "min_level": 29,
+                "max_level": 29,
                 "species": "SPECIES_BLOCKIN"
               }
             ]
@@ -38347,29 +38377,29 @@
             "encounter_rate": 50,
             "mons": [
               {
-                "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_CONER"
-              },
-              {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_CONER"
-              },
-              {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_CONER"
-              },
-              {
-                "min_level": 29,
+                "min_level": 25,
                 "max_level": 29,
                 "species": "SPECIES_CONER"
               },
               {
-                "min_level": 30,
+                "min_level": 24,
+                "max_level": 28,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 26,
                 "max_level": 30,
                 "species": "SPECIES_CONER"
+              },
+              {
+                "min_level": 26,
+                "max_level": 30,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_BLOCKIN"
               }
             ]
           },
@@ -38532,27 +38562,27 @@
             "mons": [
               {
                 "min_level": 26,
-                "max_level": 26,
-                "species": "SPECIES_CONER"
-              },
-              {
-                "min_level": 27,
                 "max_level": 27,
                 "species": "SPECIES_CONER"
               },
               {
-                "min_level": 28,
+                "min_level": 27,
                 "max_level": 28,
                 "species": "SPECIES_CONER"
               },
               {
-                "min_level": 29,
-                "max_level": 29,
+                "min_level": 24,
+                "max_level": 25,
                 "species": "SPECIES_CONER"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
+                "min_level": 25,
+                "max_level": 26,
+                "species": "SPECIES_CONER"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
                 "species": "SPECIES_CONER"
               }
             ]
@@ -39745,6 +39775,21 @@
             "encounter_rate": 33,
             "mons": [
               {
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_HB_002"
+              },
+              {
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_HB_002"
+              },
+              {
+                "min_level": 29,
+                "max_level": 29,
+                "species": "SPECIES_HB_002"
+              },
+              {
                 "min_level": 25,
                 "max_level": 25,
                 "species": "SPECIES_HB_002"
@@ -39752,21 +39797,6 @@
               {
                 "min_level": 26,
                 "max_level": 26,
-                "species": "SPECIES_HB_002"
-              },
-              {
-                "min_level": 27,
-                "max_level": 27,
-                "species": "SPECIES_HB_002"
-              },
-              {
-                "min_level": 24,
-                "max_level": 24,
-                "species": "SPECIES_HB_002"
-              },
-              {
-                "min_level": 28,
-                "max_level": 28,
                 "species": "SPECIES_HB_002"
               }
             ]
@@ -39909,9 +39939,400 @@
                 "species": "SPECIES_ACRO"
               },
               {
+                "min_level": 27,
+                "max_level": 28,
+                "species": "SPECIES_ACRO"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ICEBERG_1F",
+          "base_label": "gIceberg_1F",
+          "land_mons": {
+            "encounter_rate": 5,
+            "mons": [
+              {
+                "min_level": 27,
+                "max_level": 29,
+                "species": "SPECIES_FRIGIS"
+              },
+              {
                 "min_level": 26,
+                "max_level": 28,
+                "species": "SPECIES_SLIPPY"
+              },
+              {
+                "min_level": 26,
+                "max_level": 26,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              },
+              {
+                "min_level": 29,
+                "max_level": 29,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 27,
+                "max_level": 29,
+                "species": "SPECIES_SLIPPY"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              },
+              {
+                "min_level": 29,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_SHIELDLESS"
+              },
+              {
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_ICE"
+              }
+            ]
+          },
+          "water_mons": {
+            "encounter_rate": 2,
+            "mons": [
+              {
+                "min_level": 26,
+                "max_level": 30,
+                "species": "SPECIES_SLIPPY"
+              },
+              {
+                "min_level": 26,
+                "max_level": 29,
+                "species": "SPECIES_SLUSHY"
+              },
+              {
+                "min_level": 27,
+                "max_level": 29,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 31,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              }
+            ]
+          },
+          "fishing_mons": {
+            "encounter_rate": 20,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
+              },
+              {
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_NONE"
+              },
+              {
+                "min_level": 26,
+                "max_level": 30,
+                "species": "SPECIES_BLIPPER"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_JOE"
+              },
+              {
+                "min_level": 27,
+                "max_level": 29,
+                "species": "SPECIES_CRABY"
+              },
+              {
+                "min_level": 27,
                 "max_level": 27,
                 "species": "SPECIES_LOBZILLA"
+              },
+              {
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_LOBZILLA"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ICEBERG_2F",
+          "base_label": "gIceberg_2F",
+          "land_mons": {
+            "encounter_rate": 5,
+            "mons": [
+              {
+                "min_level": 27,
+                "max_level": 29,
+                "species": "SPECIES_FRIGIS"
+              },
+              {
+                "min_level": 27,
+                "max_level": 29,
+                "species": "SPECIES_CORORI"
+              },
+              {
+                "min_level": 27,
+                "max_level": 30,
+                "species": "SPECIES_FRIGIS"
+              },
+              {
+                "min_level": 27,
+                "max_level": 30,
+                "species": "SPECIES_CORORI"
+              },
+              {
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_CHILLY"
+              },
+              {
+                "min_level": 26,
+                "max_level": 26,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 29,
+                "max_level": 29,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_MR_FROSTY"
+              },
+              {
+                "min_level": 29,
+                "max_level": 29,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_MR_FROSTY"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ICEBERG_3F",
+          "base_label": "gIceberg_3F",
+          "land_mons": {
+            "encounter_rate": 5,
+            "mons": [
+              {
+                "min_level": 27,
+                "max_level": 29,
+                "species": "SPECIES_MOPOO"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_CHILLY"
+              },
+              {
+                "min_level": 27,
+                "max_level": 29,
+                "species": "SPECIES_FRIGIS"
+              },
+              {
+                "min_level": 27,
+                "max_level": 30,
+                "species": "SPECIES_FRIGIS"
+              },
+              {
+                "min_level": 27,
+                "max_level": 28,
+                "species": "SPECIES_ANGIE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
+                "species": "SPECIES_ANGIE"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_ANGIE"
+              },
+              {
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_MR_FROSTY"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_MR_FROSTY"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_GUARD_SHIELDLESS"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_MR_FROSTY"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_ICE"
+              }
+            ]
+          },
+          "rock_smash_mons": {
+            "encounter_rate": 50,
+            "mons": [
+              {
+                "min_level": 29,
+                "max_level": 29,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 28,
+                "max_level": 28,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 27,
+                "max_level": 27,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_BLOCKIN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_ICEBERG_B1F",
+          "base_label": "gIceberg_B1F",
+          "land_mons": {
+            "encounter_rate": 5,
+            "mons": [
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_CHILLY"
+              },
+              {
+                "min_level": 30,
+                "max_level": 31,
+                "species": "SPECIES_CHILLY"
+              },
+              {
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_MR_FROSTY"
+              },
+              {
+                "min_level": 30,
+                "max_level": 32,
+                "species": "SPECIES_MR_FROSTY"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              },
+              {
+                "min_level": 30,
+                "max_level": 31,
+                "species": "SPECIES_FLOATY_THE_CELL_CORE"
+              },
+              {
+                "min_level": 33,
+                "max_level": 33,
+                "species": "SPECIES_ICE_DRAGON"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_GUARD_SHIELDLESS"
+              },
+              {
+                "min_level": 30,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_SHIELDLESS"
+              },
+              {
+                "min_level": 32,
+                "max_level": 32,
+                "species": "SPECIES_GUARD_ICE"
+              },
+              {
+                "min_level": 32,
+                "max_level": 32,
+                "species": "SPECIES_GUARD_ICE"
               }
             ]
           }

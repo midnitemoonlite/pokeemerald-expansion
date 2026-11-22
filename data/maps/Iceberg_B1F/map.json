@@ -1,0 +1,37 @@
+{
+  "id": "MAP_ICEBERG_B1F",
+  "name": "Iceberg_B1F",
+  "layout": "LAYOUT_ICEBERG_B1F",
+  "music": "MUS_B_PALACE",
+  "region_map_section": "MAPSEC_ICEBERG",
+  "requires_flash": false,
+  "weather": "WEATHER_SNOW",
+  "map_type": "MAP_TYPE_UNDERGROUND",
+  "allow_cycling": true,
+  "allow_escaping": true,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [],
+  "warp_events": [
+    {
+      "x": 5,
+      "y": 17,
+      "elevation": 0,
+      "dest_map": "MAP_ICEBERG_1F",
+      "dest_warp_id": "3"
+    }
+  ],
+  "coord_events": [],
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 5,
+      "y": 4,
+      "elevation": 0,
+      "item": "ITEM_ICICLE_PLATE",
+      "flag": "FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY"
+    }
+  ]
+}

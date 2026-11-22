@@ -1863,3 +1863,11 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/BlueRestArea_Mart/scripts.inc"
 
 	.include "data/maps/BlueRestArea_House/scripts.inc"
+
+	.include "data/maps/Iceberg_1F/scripts.inc"
+
+	.include "data/maps/Iceberg_2F/scripts.inc"
+
+	.include "data/maps/Iceberg_B1F/scripts.inc"
+
+	.include "data/maps/Iceberg_3F/scripts.inc"

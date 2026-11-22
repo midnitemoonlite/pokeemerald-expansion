@@ -227,12 +227,12 @@ WaddleDeeTown_EventScript_Fisherman_8:
 # 189 "data/maps/WaddleDeeTown/scripts.pory"
 	goto_if_set FLAG_RECEIVED_SUPER_ROD, WaddleDeeTown_EventScript_Fisherman_7
 WaddleDeeTown_EventScript_Fisherman_5:
-# 245 "data/maps/WaddleDeeTown/scripts.pory"
+# 253 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_Fisherman_Text_8
 WaddleDeeTown_EventScript_Fisherman_1:
-# 251 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_FISHERMAN_WADDLE_DEE, DIR_EAST
-# 252 "data/maps/WaddleDeeTown/scripts.pory"
+# 259 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_FISHERMAN_WADDLE_DEE, DIR_SOUTH
+# 260 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
@@ -280,14 +280,17 @@ WaddleDeeTown_EventScript_Fisherman_4:
 # 212 "data/maps/WaddleDeeTown/scripts.pory"
 	compare VAR_RESULT, DIR_SOUTH
 	goto_if_eq WaddleDeeTown_EventScript_Fisherman_20
-WaddleDeeTown_EventScript_Fisherman_17:
 # 220 "data/maps/WaddleDeeTown/scripts.pory"
+	compare VAR_RESULT, DIR_EAST
+	goto_if_eq WaddleDeeTown_EventScript_Fisherman_21
+WaddleDeeTown_EventScript_Fisherman_17:
+# 228 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_Fisherman_Text_6
-# 234 "data/maps/WaddleDeeTown/scripts.pory"
+# 242 "data/maps/WaddleDeeTown/scripts.pory"
 	giveitem ITEM_BIG_NUGGET, 10
-# 235 "data/maps/WaddleDeeTown/scripts.pory"
+# 243 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_Fisherman_Text_7
-# 241 "data/maps/WaddleDeeTown/scripts.pory"
+# 249 "data/maps/WaddleDeeTown/scripts.pory"
 	setflag FLAG_SHOWN_BLING_BLIPPER
 	goto WaddleDeeTown_EventScript_Fisherman_1
 
@@ -352,719 +355,732 @@ WaddleDeeTown_EventScript_Fisherman_20:
 	waitmovement
 	goto WaddleDeeTown_EventScript_Fisherman_17
 
+WaddleDeeTown_EventScript_Fisherman_21:
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_FISHERMAN_WADDLE_DEE, WaddleDeeTown_EventScript_Fisherman_Movement_5
+# 223 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 224 "data/maps/WaddleDeeTown/scripts.pory"
+	playse SE_LEDGE
+# 225 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_FISHERMAN_WADDLE_DEE, WaddleDeeTown_EventScript_Fisherman_Movement_6
+# 226 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+	goto WaddleDeeTown_EventScript_Fisherman_17
+
 
 WaddleDeeTown_EventScript_ParkWaddleDee::
-# 257 "data/maps/WaddleDeeTown/scripts.pory"
+# 265 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 258 "data/maps/WaddleDeeTown/scripts.pory"
+# 266 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 259 "data/maps/WaddleDeeTown/scripts.pory"
+# 267 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_ParkWaddleDee_Text_0
-# 264 "data/maps/WaddleDeeTown/scripts.pory"
+# 272 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_BorderWaddleDee::
-# 269 "data/maps/WaddleDeeTown/scripts.pory"
+# 277 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 270 "data/maps/WaddleDeeTown/scripts.pory"
+# 278 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 271 "data/maps/WaddleDeeTown/scripts.pory"
+# 279 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_BorderWaddleDee_Text_0, MSGBOX_YESNO
-# 273 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_BorderWaddleDee_Text_1
 # 281 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_BorderWaddleDee_Text_1
+# 289 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_LabWaddleDee::
-# 286 "data/maps/WaddleDeeTown/scripts.pory"
+# 294 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 287 "data/maps/WaddleDeeTown/scripts.pory"
+# 295 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 288 "data/maps/WaddleDeeTown/scripts.pory"
+# 296 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_LabWaddleDee_Text_0
-# 302 "data/maps/WaddleDeeTown/scripts.pory"
+# 310 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_CastleGuardLeft::
-# 307 "data/maps/WaddleDeeTown/scripts.pory"
-	lock
-# 308 "data/maps/WaddleDeeTown/scripts.pory"
-	faceplayer
-# 309 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_CastleGuardLeft_Text_0
 # 315 "data/maps/WaddleDeeTown/scripts.pory"
+	lock
+# 316 "data/maps/WaddleDeeTown/scripts.pory"
+	faceplayer
+# 317 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_CastleGuardLeft_Text_0
+# 323 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_CastleGuardRight::
-# 320 "data/maps/WaddleDeeTown/scripts.pory"
+# 328 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 321 "data/maps/WaddleDeeTown/scripts.pory"
+# 329 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 322 "data/maps/WaddleDeeTown/scripts.pory"
+# 330 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_CastleGuardRight_Text_0
-# 327 "data/maps/WaddleDeeTown/scripts.pory"
+# 335 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_CafeClosed::
-# 332 "data/maps/WaddleDeeTown/scripts.pory"
+# 340 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 333 "data/maps/WaddleDeeTown/scripts.pory"
+# 341 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 334 "data/maps/WaddleDeeTown/scripts.pory"
+# 342 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_CafeClosed_Text_0
-# 337 "data/maps/WaddleDeeTown/scripts.pory"
+# 345 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_ArcadeClosed::
-# 342 "data/maps/WaddleDeeTown/scripts.pory"
+# 350 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 343 "data/maps/WaddleDeeTown/scripts.pory"
+# 351 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 344 "data/maps/WaddleDeeTown/scripts.pory"
+# 352 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_ArcadeClosed_Text_0
-# 347 "data/maps/WaddleDeeTown/scripts.pory"
+# 355 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_StoreClosed::
-# 352 "data/maps/WaddleDeeTown/scripts.pory"
+# 360 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 353 "data/maps/WaddleDeeTown/scripts.pory"
+# 361 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 354 "data/maps/WaddleDeeTown/scripts.pory"
+# 362 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_StoreClosed_Text_0
-# 359 "data/maps/WaddleDeeTown/scripts.pory"
+# 367 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_Gentleman::
-# 364 "data/maps/WaddleDeeTown/scripts.pory"
-	lock
-# 365 "data/maps/WaddleDeeTown/scripts.pory"
-	faceplayer
-# 366 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_Gentleman_Text_0
 # 372 "data/maps/WaddleDeeTown/scripts.pory"
+	lock
+# 373 "data/maps/WaddleDeeTown/scripts.pory"
+	faceplayer
+# 374 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_Gentleman_Text_0
+# 380 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_Socialite::
-# 377 "data/maps/WaddleDeeTown/scripts.pory"
+# 385 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 378 "data/maps/WaddleDeeTown/scripts.pory"
+# 386 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 379 "data/maps/WaddleDeeTown/scripts.pory"
+# 387 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_Socialite_Text_0
-# 384 "data/maps/WaddleDeeTown/scripts.pory"
+# 392 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_HeadChef::
-# 389 "data/maps/WaddleDeeTown/scripts.pory"
+# 397 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 390 "data/maps/WaddleDeeTown/scripts.pory"
+# 398 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 391 "data/maps/WaddleDeeTown/scripts.pory"
+# 399 "data/maps/WaddleDeeTown/scripts.pory"
 	goto_if_unset FLAG_OBTAINED_ORAN_BERRIES, WaddleDeeTown_EventScript_HeadChef_2
-# 405 "data/maps/WaddleDeeTown/scripts.pory"
+# 413 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_HeadChef_Text_2
 WaddleDeeTown_EventScript_HeadChef_1:
-# 411 "data/maps/WaddleDeeTown/scripts.pory"
+# 419 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_EventScript_HeadChef_2:
-# 393 "data/maps/WaddleDeeTown/scripts.pory"
+# 401 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_HeadChef_Text_0
-# 398 "data/maps/WaddleDeeTown/scripts.pory"
+# 406 "data/maps/WaddleDeeTown/scripts.pory"
 	giveitem ITEM_ORAN_BERRY, 10
-# 399 "data/maps/WaddleDeeTown/scripts.pory"
+# 407 "data/maps/WaddleDeeTown/scripts.pory"
 	setflag FLAG_OBTAINED_ORAN_BERRIES
-# 400 "data/maps/WaddleDeeTown/scripts.pory"
+# 408 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_HeadChef_Text_1
 	goto WaddleDeeTown_EventScript_HeadChef_1
 
 
 WaddleDeeTown_EventScript_Astronomer::
-# 416 "data/maps/WaddleDeeTown/scripts.pory"
+# 424 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 417 "data/maps/WaddleDeeTown/scripts.pory"
+# 425 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 418 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_Astronomer_Text_0
 # 426 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_Astronomer_Text_0
+# 434 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_WorkerLeft::
-# 431 "data/maps/WaddleDeeTown/scripts.pory"
-	lock
-# 432 "data/maps/WaddleDeeTown/scripts.pory"
-	faceplayer
-# 433 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_WorkerLeft_Text_0
 # 439 "data/maps/WaddleDeeTown/scripts.pory"
+	lock
+# 440 "data/maps/WaddleDeeTown/scripts.pory"
+	faceplayer
+# 441 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_WorkerLeft_Text_0
+# 447 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_WorkerRight::
-# 444 "data/maps/WaddleDeeTown/scripts.pory"
+# 452 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 445 "data/maps/WaddleDeeTown/scripts.pory"
+# 453 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 446 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_WorkerRight_Text_0
 # 454 "data/maps/WaddleDeeTown/scripts.pory"
-	release
-	return
-
-
-WaddleDeeTown_EventScript_TagGirl1::
-# 459 "data/maps/WaddleDeeTown/scripts.pory"
-	lockall
-# 460 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_TagGirl1_Text_0
+	msgbox WaddleDeeTown_EventScript_WorkerRight_Text_0
 # 462 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
-WaddleDeeTown_EventScript_TagGirl2::
+WaddleDeeTown_EventScript_TagGirl1::
 # 467 "data/maps/WaddleDeeTown/scripts.pory"
 	lockall
 # 468 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_TagGirl1_Text_0
+# 470 "data/maps/WaddleDeeTown/scripts.pory"
+	release
+	return
+
+
+WaddleDeeTown_EventScript_TagGirl2::
+# 475 "data/maps/WaddleDeeTown/scripts.pory"
+	lockall
+# 476 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_TagGirl2_Text_0
-# 469 "data/maps/WaddleDeeTown/scripts.pory"
+# 477 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_EggDealer::
-# 474 "data/maps/WaddleDeeTown/scripts.pory"
+# 482 "data/maps/WaddleDeeTown/scripts.pory"
 	lock
-# 475 "data/maps/WaddleDeeTown/scripts.pory"
+# 483 "data/maps/WaddleDeeTown/scripts.pory"
 	faceplayer
-# 476 "data/maps/WaddleDeeTown/scripts.pory"
+# 484 "data/maps/WaddleDeeTown/scripts.pory"
 	goto_if_unset FLAG_RECEIVED_CHICK_EGG, WaddleDeeTown_EventScript_EggDealer_1
-# 545 "data/maps/WaddleDeeTown/scripts.pory"
+# 553 "data/maps/WaddleDeeTown/scripts.pory"
 	goto_if_set FLAG_RECEIVED_CHICK_EGG, WaddleDeeTown_EventScript_EggDealer_2
 	return
 
 WaddleDeeTown_EventScript_EggDealer_1:
-# 478 "data/maps/WaddleDeeTown/scripts.pory"
+# 486 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_EggDealer_Text_0, MSGBOX_YESNO
-# 494 "data/maps/WaddleDeeTown/scripts.pory"
+# 502 "data/maps/WaddleDeeTown/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq WaddleDeeTown_EventScript_EggDealer_5
-# 538 "data/maps/WaddleDeeTown/scripts.pory"
+# 546 "data/maps/WaddleDeeTown/scripts.pory"
 	compare VAR_RESULT, NO
 	goto_if_eq WaddleDeeTown_EventScript_EggDealer_6
 	return
 
 WaddleDeeTown_EventScript_EggDealer_2:
-# 547 "data/maps/WaddleDeeTown/scripts.pory"
+# 555 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_EggDealer_Text_6
-# 558 "data/maps/WaddleDeeTown/scripts.pory"
+# 566 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_EventScript_EggDealer_5:
-# 496 "data/maps/WaddleDeeTown/scripts.pory"
+# 504 "data/maps/WaddleDeeTown/scripts.pory"
 	getpartysize
-# 497 "data/maps/WaddleDeeTown/scripts.pory"
+# 505 "data/maps/WaddleDeeTown/scripts.pory"
 	compare VAR_RESULT, 6
 	goto_if_ge WaddleDeeTown_EventScript_EggDealer_9
-# 508 "data/maps/WaddleDeeTown/scripts.pory"
+# 516 "data/maps/WaddleDeeTown/scripts.pory"
 	giveegg SPECIES_CHICK
-# 509 "data/maps/WaddleDeeTown/scripts.pory"
+# 517 "data/maps/WaddleDeeTown/scripts.pory"
 	compare VAR_RESULT, MON_GIVEN_TO_PARTY
 	goto_if_eq WaddleDeeTown_EventScript_EggDealer_12
-# 520 "data/maps/WaddleDeeTown/scripts.pory"
+# 528 "data/maps/WaddleDeeTown/scripts.pory"
 	compare VAR_RESULT, MON_GIVEN_TO_PC
 	goto_if_eq WaddleDeeTown_EventScript_EggDealer_13
-# 531 "data/maps/WaddleDeeTown/scripts.pory"
+# 539 "data/maps/WaddleDeeTown/scripts.pory"
 	compare VAR_RESULT, MON_CANT_GIVE
 	goto_if_eq WaddleDeeTown_EventScript_EggDealer_14
 	return
 
 WaddleDeeTown_EventScript_EggDealer_6:
-# 540 "data/maps/WaddleDeeTown/scripts.pory"
+# 548 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_EggDealer_Text_5
-# 542 "data/maps/WaddleDeeTown/scripts.pory"
+# 550 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_EventScript_EggDealer_9:
-# 499 "data/maps/WaddleDeeTown/scripts.pory"
+# 507 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_EggDealer_Text_1
-# 504 "data/maps/WaddleDeeTown/scripts.pory"
+# 512 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_EventScript_EggDealer_12:
-# 511 "data/maps/WaddleDeeTown/scripts.pory"
+# 519 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_EggDealer_Text_2
-# 512 "data/maps/WaddleDeeTown/scripts.pory"
+# 520 "data/maps/WaddleDeeTown/scripts.pory"
 	playfanfare MUS_RG_OBTAIN_KEY_ITEM
-# 513 "data/maps/WaddleDeeTown/scripts.pory"
+# 521 "data/maps/WaddleDeeTown/scripts.pory"
 	message WaddleDeeTown_EventScript_EggDealer_Text_3
-# 514 "data/maps/WaddleDeeTown/scripts.pory"
+# 522 "data/maps/WaddleDeeTown/scripts.pory"
 	waitmessage
-# 515 "data/maps/WaddleDeeTown/scripts.pory"
+# 523 "data/maps/WaddleDeeTown/scripts.pory"
 	waitfanfare
-# 516 "data/maps/WaddleDeeTown/scripts.pory"
+# 524 "data/maps/WaddleDeeTown/scripts.pory"
 	setflag FLAG_RECEIVED_CHICK_EGG
-# 517 "data/maps/WaddleDeeTown/scripts.pory"
+# 525 "data/maps/WaddleDeeTown/scripts.pory"
 	call Common_EventScript_GetGiftMonPartySlot
-# 518 "data/maps/WaddleDeeTown/scripts.pory"
+# 526 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_EventScript_EggDealer_13:
-# 522 "data/maps/WaddleDeeTown/scripts.pory"
+# 530 "data/maps/WaddleDeeTown/scripts.pory"
 	msgbox WaddleDeeTown_EventScript_EggDealer_Text_2
-# 523 "data/maps/WaddleDeeTown/scripts.pory"
+# 531 "data/maps/WaddleDeeTown/scripts.pory"
 	playfanfare MUS_RG_OBTAIN_KEY_ITEM
-# 524 "data/maps/WaddleDeeTown/scripts.pory"
+# 532 "data/maps/WaddleDeeTown/scripts.pory"
 	message WaddleDeeTown_EventScript_EggDealer_Text_4
-# 525 "data/maps/WaddleDeeTown/scripts.pory"
+# 533 "data/maps/WaddleDeeTown/scripts.pory"
 	waitmessage
-# 526 "data/maps/WaddleDeeTown/scripts.pory"
+# 534 "data/maps/WaddleDeeTown/scripts.pory"
 	waitfanfare
-# 527 "data/maps/WaddleDeeTown/scripts.pory"
+# 535 "data/maps/WaddleDeeTown/scripts.pory"
 	setflag FLAG_RECEIVED_CHICK_EGG
-# 528 "data/maps/WaddleDeeTown/scripts.pory"
+# 536 "data/maps/WaddleDeeTown/scripts.pory"
 	call Common_EventScript_TransferredToPC
-# 529 "data/maps/WaddleDeeTown/scripts.pory"
+# 537 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_EventScript_EggDealer_14:
-# 533 "data/maps/WaddleDeeTown/scripts.pory"
+# 541 "data/maps/WaddleDeeTown/scripts.pory"
 	call Common_EventScript_NoMoreRoomForPokemon
-# 534 "data/maps/WaddleDeeTown/scripts.pory"
+# 542 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Trigger_FirstCutscene::
-# 564 "data/maps/WaddleDeeTown/scripts.pory"
-	lockall
-# 565 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
-# 566 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
-# 567 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 568 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 15
-# 569 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_Trigger_FirstCutscene_Text_0
-# 571 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
 # 572 "data/maps/WaddleDeeTown/scripts.pory"
-	setvar VAR_WADDLE_DEE_TOWN_STATE, 1
+	lockall
 # 573 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_PLAYER, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
+# 574 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
+# 575 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 576 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 15
+# 577 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_Trigger_FirstCutscene_Text_0
+# 579 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 580 "data/maps/WaddleDeeTown/scripts.pory"
+	setvar VAR_WADDLE_DEE_TOWN_STATE, 1
+# 581 "data/maps/WaddleDeeTown/scripts.pory"
 	goto WaddleDeeTown_EventScript_DededeSpeech
 	return
 
 
 WaddleDeeTown_EventScript_Bandana::
-# 578 "data/maps/WaddleDeeTown/scripts.pory"
-	lock
-# 579 "data/maps/WaddleDeeTown/scripts.pory"
-	faceplayer
-# 580 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_Trigger_FirstCutscene_Text_0
-# 582 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 583 "data/maps/WaddleDeeTown/scripts.pory"
-	setvar VAR_WADDLE_DEE_TOWN_STATE, 1
-# 584 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
-# 585 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_Bandana_Movement_0
 # 586 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
+	lock
 # 587 "data/maps/WaddleDeeTown/scripts.pory"
+	faceplayer
+# 588 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_Trigger_FirstCutscene_Text_0
+# 590 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 591 "data/maps/WaddleDeeTown/scripts.pory"
+	setvar VAR_WADDLE_DEE_TOWN_STATE, 1
+# 592 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
+# 593 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_Bandana_Movement_0
+# 594 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 595 "data/maps/WaddleDeeTown/scripts.pory"
 	goto WaddleDeeTown_EventScript_DededeSpeech
 	return
 
 
 WaddleDeeTown_EventScript_DededeSpeech::
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_DededeSpeech_Movement_0
-# 593 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_0
-# 594 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 12
 # 600 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
+	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_DededeSpeech_Movement_0
 # 601 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 20
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_0
 # 602 "data/maps/WaddleDeeTown/scripts.pory"
-	special SpawnCameraObject
-# 603 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, WaddleDeeTown_EventScript_DededeSpeech_Movement_1
-# 604 "data/maps/WaddleDeeTown/scripts.pory"
-	fadeoutbgm 2
-# 605 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 606 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 15
-# 607 "data/maps/WaddleDeeTown/scripts.pory"
-	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
+	delay 12
 # 608 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 15
+	waitmovement
 # 609 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_0
-# 614 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 615 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_2
-# 616 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 617 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_1
-# 631 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 632 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_3
-# 633 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 634 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_2
-# 635 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 636 "data/maps/WaddleDeeTown/scripts.pory"
-	playse SE_APPLAUSE
-# 638 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_2, WaddleDeeTown_EventScript_DededeSpeech_Movement_4
-# 639 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_5
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_8, WaddleDeeTown_EventScript_DededeSpeech_Movement_6
-# 641 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_1, DIR_WEST
-# 642 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_4, DIR_SOUTH
-# 643 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 6
-# 644 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_5, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
-# 645 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_6, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
-# 646 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_9, WaddleDeeTown_EventScript_LabIsOpen_Movement_1
-# 647 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_7, DIR_EAST
-# 648 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 30
-# 649 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_7, DIR_SOUTH
-# 650 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_4, DIR_WEST
-# 651 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 30
-# 652 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_1, DIR_EAST
-# 653 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_9, WaddleDeeTown_EventScript_LabIsOpen_Movement_1
-# 654 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_7, DIR_WEST
-# 655 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 30
-# 656 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_7, DIR_NORTH
-# 657 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_5, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
-# 658 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_6, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
-# 659 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 15
-# 660 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_9, WaddleDeeTown_EventScript_LabIsOpen_Movement_1
-# 661 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_4, DIR_NORTH
-# 662 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 15
-# 663 "data/maps/WaddleDeeTown/scripts.pory"
-	turnobject LOCALID_CROWD_1, DIR_NORTH
-# 664 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 15
-# 665 "data/maps/WaddleDeeTown/scripts.pory"
-	message WaddleDeeTown_EventScript_DededeSpeech_Text_3
-# 667 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 140
-# 668 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_1, WaddleDeeTown_EventScript_DededeSpeech_Movement_8
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_2, WaddleDeeTown_EventScript_DededeSpeech_Movement_9
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_5, WaddleDeeTown_EventScript_DededeSpeech_Movement_10
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_6, WaddleDeeTown_EventScript_DededeSpeech_Movement_11
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_9, WaddleDeeTown_EventScript_DededeSpeech_Movement_12
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_8, WaddleDeeTown_EventScript_DededeSpeech_Movement_13
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_7, WaddleDeeTown_EventScript_DededeSpeech_Movement_14
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_10, WaddleDeeTown_EventScript_DededeSpeech_Movement_15
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_4, WaddleDeeTown_EventScript_DededeSpeech_Movement_16
-# 678 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_17
-# 679 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 680 "data/maps/WaddleDeeTown/scripts.pory"
-	playse SE_LEDGE
-# 681 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_18
-# 682 "data/maps/WaddleDeeTown/scripts.pory"
-	waitse
-# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	delay 20
-# 684 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_3, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
-# 685 "data/maps/WaddleDeeTown/scripts.pory"
+# 610 "data/maps/WaddleDeeTown/scripts.pory"
+	special SpawnCameraObject
+# 611 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_CAMERA, WaddleDeeTown_EventScript_DededeSpeech_Movement_1
+# 612 "data/maps/WaddleDeeTown/scripts.pory"
+	fadeoutbgm 2
+# 613 "data/maps/WaddleDeeTown/scripts.pory"
 	waitmovement
+# 614 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 15
+# 615 "data/maps/WaddleDeeTown/scripts.pory"
+	playbgm MUS_ENCOUNTER_INTERVIEWER, FALSE
+# 616 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 15
+# 617 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_0
+# 622 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 623 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_2
+# 624 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 625 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_1
+# 639 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 640 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_3
+# 641 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 642 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_2
+# 643 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 644 "data/maps/WaddleDeeTown/scripts.pory"
+	playse SE_APPLAUSE
+# 646 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_2, WaddleDeeTown_EventScript_DededeSpeech_Movement_4
+# 647 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_5
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_8, WaddleDeeTown_EventScript_DededeSpeech_Movement_6
+# 649 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_1, DIR_WEST
+# 650 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_4, DIR_SOUTH
+# 651 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 6
+# 652 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_5, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
+# 653 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_6, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
+# 654 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_9, WaddleDeeTown_EventScript_LabIsOpen_Movement_1
+# 655 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_7, DIR_EAST
+# 656 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 30
+# 657 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_7, DIR_SOUTH
+# 658 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_4, DIR_WEST
+# 659 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 30
+# 660 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_1, DIR_EAST
+# 661 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_9, WaddleDeeTown_EventScript_LabIsOpen_Movement_1
+# 662 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_7, DIR_WEST
+# 663 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 30
+# 664 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_7, DIR_NORTH
+# 665 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_5, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
+# 666 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_6, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
+# 667 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 15
+# 668 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_9, WaddleDeeTown_EventScript_LabIsOpen_Movement_1
+# 669 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_4, DIR_NORTH
+# 670 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 15
+# 671 "data/maps/WaddleDeeTown/scripts.pory"
+	turnobject LOCALID_CROWD_1, DIR_NORTH
+# 672 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 15
+# 673 "data/maps/WaddleDeeTown/scripts.pory"
+	message WaddleDeeTown_EventScript_DededeSpeech_Text_3
+# 675 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 140
+# 676 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_1, WaddleDeeTown_EventScript_DededeSpeech_Movement_8
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_2, WaddleDeeTown_EventScript_DededeSpeech_Movement_9
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_5, WaddleDeeTown_EventScript_DededeSpeech_Movement_10
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_6, WaddleDeeTown_EventScript_DededeSpeech_Movement_11
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_9, WaddleDeeTown_EventScript_DededeSpeech_Movement_12
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_8, WaddleDeeTown_EventScript_DededeSpeech_Movement_13
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_7, WaddleDeeTown_EventScript_DededeSpeech_Movement_14
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_10, WaddleDeeTown_EventScript_DededeSpeech_Movement_15
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_4, WaddleDeeTown_EventScript_DededeSpeech_Movement_16
 # 686 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_3, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
+	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_17
 # 687 "data/maps/WaddleDeeTown/scripts.pory"
 	waitmovement
 # 688 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 20
-# 689 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_19
-# 690 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 691 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_3, Common_Movement_ExclamationMark
-# 692 "data/maps/WaddleDeeTown/scripts.pory"
-	playse SE_PIN
-# 693 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 60
-# 694 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_20
-# 696 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 697 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, WaddleDeeTown_EventScript_DededeSpeech_Movement_21
-# 698 "data/maps/WaddleDeeTown/scripts.pory"
-	fadeoutbgm 1
-# 699 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 700 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 15
-# 701 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
-# 702 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
-# 703 "data/maps/WaddleDeeTown/scripts.pory"
-	playbgm MUS_RUSTBORO, FALSE
-# 704 "data/maps/WaddleDeeTown/scripts.pory"
-	setflag FLAG_HIDE_CROWD_WADDLE_DEE_TOWN
-# 705 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_1
-# 706 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_2
-# 707 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_3
-# 708 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_4
-# 709 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_5
-# 710 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_6
-# 711 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_7
-# 712 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_8
-# 713 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_9
-# 714 "data/maps/WaddleDeeTown/scripts.pory"
-	removeobject LOCALID_CROWD_10
-# 715 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 716 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_4
-# 721 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_22
-# 722 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_5
-# 724 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
-# 725 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
-# 726 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 727 "data/maps/WaddleDeeTown/scripts.pory"
-	playse SE_PIN
-# 728 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, Common_Movement_ExclamationMark
-# 729 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 730 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 20
-# 731 "data/maps/WaddleDeeTown/scripts.pory"
-	playbgm MUS_ENCOUNTER_BRENDAN, FALSE
-# 732 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_6
-# 736 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_23
-# 737 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_7
-# 745 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_24
-# 746 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_8
-# 753 "data/maps/WaddleDeeTown/scripts.pory"
 	playse SE_LEDGE
-# 754 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_Fisherman_Movement_4
-# 755 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 756 "data/maps/WaddleDeeTown/scripts.pory"
-	setvar VAR_0x8004, 2
-# 757 "data/maps/WaddleDeeTown/scripts.pory"
-	setvar VAR_0x8005, 0
-# 758 "data/maps/WaddleDeeTown/scripts.pory"
-	setvar VAR_0x8006, 2
-# 759 "data/maps/WaddleDeeTown/scripts.pory"
-	setvar VAR_0x8007, 3
-# 760 "data/maps/WaddleDeeTown/scripts.pory"
-	special ShakeCamera
-# 761 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_9
-# 765 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 766 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_25
-# 767 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 768 "data/maps/WaddleDeeTown/scripts.pory"
+# 689 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_18
+# 690 "data/maps/WaddleDeeTown/scripts.pory"
+	waitse
+# 691 "data/maps/WaddleDeeTown/scripts.pory"
 	delay 20
-# 769 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_10
-# 777 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 778 "data/maps/WaddleDeeTown/scripts.pory"
+# 692 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_3, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
+# 693 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 694 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_3, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
+# 695 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 696 "data/maps/WaddleDeeTown/scripts.pory"
 	delay 20
-# 779 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_19
-# 780 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_11
-# 793 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 794 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_DededeSpeech_Movement_26
-# 795 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_27
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_28
-# 797 "data/maps/WaddleDeeTown/scripts.pory"
-	fadeoutbgm 1
-# 798 "data/maps/WaddleDeeTown/scripts.pory"
-	delay 30
-# 799 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_DededeSpeech_Movement_29
-# 800 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_30
-# 801 "data/maps/WaddleDeeTown/scripts.pory"
+# 697 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_19
+# 698 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 699 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_3, Common_Movement_ExclamationMark
+# 700 "data/maps/WaddleDeeTown/scripts.pory"
+	playse SE_PIN
+# 701 "data/maps/WaddleDeeTown/scripts.pory"
 	delay 60
-# 802 "data/maps/WaddleDeeTown/scripts.pory"
-	playbgm MUS_RUSTBORO, FALSE
-# 803 "data/maps/WaddleDeeTown/scripts.pory"
-	special RemoveCameraObject
-# 804 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_12
-# 809 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
-# 810 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
-# 811 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_13
-# 823 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_31
-# 825 "data/maps/WaddleDeeTown/scripts.pory"
+# 702 "data/maps/WaddleDeeTown/scripts.pory"
 	waitmovement
-# 826 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_CROWD_3, WaddleDeeTown_EventScript_DededeSpeech_Movement_20
+# 704 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 705 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_CAMERA, WaddleDeeTown_EventScript_DededeSpeech_Movement_21
+# 706 "data/maps/WaddleDeeTown/scripts.pory"
+	fadeoutbgm 1
+# 707 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 708 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 15
+# 709 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_PLAYER, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
+# 710 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
+# 711 "data/maps/WaddleDeeTown/scripts.pory"
+	playbgm MUS_RUSTBORO, FALSE
+# 712 "data/maps/WaddleDeeTown/scripts.pory"
+	setflag FLAG_HIDE_CROWD_WADDLE_DEE_TOWN
+# 713 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_1
+# 714 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_2
+# 715 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_3
+# 716 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_4
+# 717 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_5
+# 718 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_6
+# 719 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_7
+# 720 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_8
+# 721 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_9
+# 722 "data/maps/WaddleDeeTown/scripts.pory"
+	removeobject LOCALID_CROWD_10
+# 723 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 724 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_4
+# 729 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_22
+# 730 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_5
+# 732 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
+# 733 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
+# 734 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 735 "data/maps/WaddleDeeTown/scripts.pory"
+	playse SE_PIN
+# 736 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, Common_Movement_ExclamationMark
+# 737 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 738 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 20
+# 739 "data/maps/WaddleDeeTown/scripts.pory"
+	playbgm MUS_ENCOUNTER_BRENDAN, FALSE
+# 740 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_6
+# 744 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_23
+# 745 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_7
+# 753 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_24
+# 754 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_8
+# 761 "data/maps/WaddleDeeTown/scripts.pory"
+	playse SE_LEDGE
+# 762 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_Fisherman_Movement_4
+# 763 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 764 "data/maps/WaddleDeeTown/scripts.pory"
+	setvar VAR_0x8004, 2
+# 765 "data/maps/WaddleDeeTown/scripts.pory"
+	setvar VAR_0x8005, 0
+# 766 "data/maps/WaddleDeeTown/scripts.pory"
+	setvar VAR_0x8006, 2
+# 767 "data/maps/WaddleDeeTown/scripts.pory"
+	setvar VAR_0x8007, 3
+# 768 "data/maps/WaddleDeeTown/scripts.pory"
+	special ShakeCamera
+# 769 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_9
+# 773 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 774 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_25
+# 775 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 776 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 20
+# 777 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_10
+# 785 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 786 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 20
+# 787 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_19
+# 788 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_11
+# 801 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 802 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_DededeSpeech_Movement_26
+# 803 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_27
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_KING_DEDEDE, WaddleDeeTown_EventScript_DededeSpeech_Movement_28
+# 805 "data/maps/WaddleDeeTown/scripts.pory"
+	fadeoutbgm 1
+# 806 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 30
+# 807 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_DededeSpeech_Movement_29
+# 808 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_30
+# 809 "data/maps/WaddleDeeTown/scripts.pory"
+	delay 60
+# 810 "data/maps/WaddleDeeTown/scripts.pory"
+	playbgm MUS_RUSTBORO, FALSE
+# 811 "data/maps/WaddleDeeTown/scripts.pory"
+	special RemoveCameraObject
+# 812 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_12
+# 817 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_PLAYER, WaddleDeeTown_Trigger_FirstCutscene_Movement_0
+# 818 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_Trigger_FirstCutscene_Movement_1
+# 819 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_DededeSpeech_Text_13
+# 831 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_BWD, WaddleDeeTown_EventScript_DededeSpeech_Movement_31
+# 833 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 834 "data/maps/WaddleDeeTown/scripts.pory"
 	setflag FLAG_HIDE_DEDEDE_WADDLE_DEE_TOWN
-# 827 "data/maps/WaddleDeeTown/scripts.pory"
+# 835 "data/maps/WaddleDeeTown/scripts.pory"
 	setflag FLAG_HIDE_BWD_WADDLE_DEE_TOWN
-# 828 "data/maps/WaddleDeeTown/scripts.pory"
+# 836 "data/maps/WaddleDeeTown/scripts.pory"
 	removeobject LOCALID_TOWN_BWD
-# 829 "data/maps/WaddleDeeTown/scripts.pory"
+# 837 "data/maps/WaddleDeeTown/scripts.pory"
 	removeobject LOCALID_TOWN_KING_DEDEDE
-# 830 "data/maps/WaddleDeeTown/scripts.pory"
+# 838 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_EastGuard::
-# 835 "data/maps/WaddleDeeTown/scripts.pory"
-	lock
-# 836 "data/maps/WaddleDeeTown/scripts.pory"
-	faceplayer
-# 837 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_EastGuard_Text_0
 # 843 "data/maps/WaddleDeeTown/scripts.pory"
+	lock
+# 844 "data/maps/WaddleDeeTown/scripts.pory"
+	faceplayer
+# 845 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_EastGuard_Text_0
+# 851 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_EventScript_EastExitBlocked::
-# 848 "data/maps/WaddleDeeTown/scripts.pory"
-	lock
-# 849 "data/maps/WaddleDeeTown/scripts.pory"
-	playse SE_PIN
-# 850 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_EAST_GUARD_ONE, Common_Movement_ExclamationMark
-# 851 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_EAST_GUARD_TWO, Common_Movement_ExclamationMark
-# 852 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
-# 853 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_EAST_GUARD_ONE, WaddleDeeTown_EventScript_DededeSpeech_Movement_19
-# 854 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_TOWN_EAST_GUARD_TWO, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
-# 855 "data/maps/WaddleDeeTown/scripts.pory"
-	waitmovement
 # 856 "data/maps/WaddleDeeTown/scripts.pory"
-	msgbox WaddleDeeTown_EventScript_EastExitBlocked_Text_0
-# 864 "data/maps/WaddleDeeTown/scripts.pory"
-	closemessage
-# 865 "data/maps/WaddleDeeTown/scripts.pory"
-	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_EastExitBlocked_Movement_0
-# 866 "data/maps/WaddleDeeTown/scripts.pory"
+	lock
+# 857 "data/maps/WaddleDeeTown/scripts.pory"
+	playse SE_PIN
+# 858 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_EAST_GUARD_ONE, Common_Movement_ExclamationMark
+# 859 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_EAST_GUARD_TWO, Common_Movement_ExclamationMark
+# 860 "data/maps/WaddleDeeTown/scripts.pory"
 	waitmovement
-# 867 "data/maps/WaddleDeeTown/scripts.pory"
+# 861 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_EAST_GUARD_ONE, WaddleDeeTown_EventScript_DededeSpeech_Movement_19
+# 862 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_TOWN_EAST_GUARD_TWO, WaddleDeeTown_EventScript_DededeSpeech_Movement_7
+# 863 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 864 "data/maps/WaddleDeeTown/scripts.pory"
+	msgbox WaddleDeeTown_EventScript_EastExitBlocked_Text_0
+# 872 "data/maps/WaddleDeeTown/scripts.pory"
+	closemessage
+# 873 "data/maps/WaddleDeeTown/scripts.pory"
+	applymovement LOCALID_PLAYER, WaddleDeeTown_EventScript_EastExitBlocked_Movement_0
+# 874 "data/maps/WaddleDeeTown/scripts.pory"
+	waitmovement
+# 875 "data/maps/WaddleDeeTown/scripts.pory"
 	release
 	return
 
@@ -1179,521 +1195,547 @@ WaddleDeeTown_EventScript_Fisherman_Movement_4:
 	jump_in_place_down
 	step_end
 
-# 565 "data/maps/WaddleDeeTown/scripts.pory"
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+WaddleDeeTown_EventScript_Fisherman_Movement_5:
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	walk_in_place_fast_right
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	walk_in_place_fast_right
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	walk_in_place_fast_right
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	walk_in_place_fast_right
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	walk_in_place_faster_right
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	walk_in_place_faster_right
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	walk_in_place_faster_right
+# 222 "data/maps/WaddleDeeTown/scripts.pory"
+	walk_in_place_faster_right
+	step_end
+
+# 225 "data/maps/WaddleDeeTown/scripts.pory"
+WaddleDeeTown_EventScript_Fisherman_Movement_6:
+# 225 "data/maps/WaddleDeeTown/scripts.pory"
+	jump_in_place_right
+	step_end
+
+# 573 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_Trigger_FirstCutscene_Movement_0:
-# 565 "data/maps/WaddleDeeTown/scripts.pory"
+# 573 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_right
 	step_end
 
-# 566 "data/maps/WaddleDeeTown/scripts.pory"
+# 574 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_Trigger_FirstCutscene_Movement_1:
-# 566 "data/maps/WaddleDeeTown/scripts.pory"
+# 574 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_left
 	step_end
 
-# 585 "data/maps/WaddleDeeTown/scripts.pory"
+# 593 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_Bandana_Movement_0:
-# 585 "data/maps/WaddleDeeTown/scripts.pory"
+# 593 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 585 "data/maps/WaddleDeeTown/scripts.pory"
+# 593 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
 	step_end
 
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
+# 600 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_0:
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
+# 600 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
+# 600 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
+# 600 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
+# 600 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
+# 600 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
+# 600 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 592 "data/maps/WaddleDeeTown/scripts.pory"
+# 600 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
 	step_end
 
-# 603 "data/maps/WaddleDeeTown/scripts.pory"
+# 611 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_1:
-# 603 "data/maps/WaddleDeeTown/scripts.pory"
+# 611 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_slow_up
-# 603 "data/maps/WaddleDeeTown/scripts.pory"
+# 611 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_slow_up
 	step_end
 
-# 615 "data/maps/WaddleDeeTown/scripts.pory"
+# 623 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_2:
-# 615 "data/maps/WaddleDeeTown/scripts.pory"
+# 623 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_slow_right
-# 615 "data/maps/WaddleDeeTown/scripts.pory"
+# 623 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_slow_down
 	step_end
 
-# 632 "data/maps/WaddleDeeTown/scripts.pory"
+# 640 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_3:
-# 632 "data/maps/WaddleDeeTown/scripts.pory"
+# 640 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_slow_left
-# 632 "data/maps/WaddleDeeTown/scripts.pory"
+# 640 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_slow_down
 	step_end
 
-# 638 "data/maps/WaddleDeeTown/scripts.pory"
+# 646 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_4:
-# 638 "data/maps/WaddleDeeTown/scripts.pory"
+# 646 "data/maps/WaddleDeeTown/scripts.pory"
 	jump_in_place_up
-# 638 "data/maps/WaddleDeeTown/scripts.pory"
+# 646 "data/maps/WaddleDeeTown/scripts.pory"
 	jump_in_place_up
-# 638 "data/maps/WaddleDeeTown/scripts.pory"
+# 646 "data/maps/WaddleDeeTown/scripts.pory"
 	jump_in_place_up
-# 638 "data/maps/WaddleDeeTown/scripts.pory"
+# 646 "data/maps/WaddleDeeTown/scripts.pory"
 	jump_in_place_up
-# 638 "data/maps/WaddleDeeTown/scripts.pory"
+# 646 "data/maps/WaddleDeeTown/scripts.pory"
 	jump_in_place_up
-# 638 "data/maps/WaddleDeeTown/scripts.pory"
+# 646 "data/maps/WaddleDeeTown/scripts.pory"
 	jump_in_place_up
 	step_end
 
-# 639 "data/maps/WaddleDeeTown/scripts.pory"
+# 647 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_5:
-# 639 "data/maps/WaddleDeeTown/scripts.pory"
+# 647 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_up
-# 639 "data/maps/WaddleDeeTown/scripts.pory"
+# 647 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_up
-# 639 "data/maps/WaddleDeeTown/scripts.pory"
+# 647 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_up
-# 639 "data/maps/WaddleDeeTown/scripts.pory"
+# 647 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_up
-# 639 "data/maps/WaddleDeeTown/scripts.pory"
+# 647 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_6:
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
-# 640 "data/maps/WaddleDeeTown/scripts.pory"
+# 648 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_fast_up
 	step_end
 
-# 657 "data/maps/WaddleDeeTown/scripts.pory"
+# 665 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_7:
-# 657 "data/maps/WaddleDeeTown/scripts.pory"
+# 665 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_8:
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 669 "data/maps/WaddleDeeTown/scripts.pory"
+# 677 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
 	step_end
 
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_9:
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 670 "data/maps/WaddleDeeTown/scripts.pory"
+# 678 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
 	step_end
 
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_10:
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 671 "data/maps/WaddleDeeTown/scripts.pory"
+# 679 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
 	step_end
 
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_11:
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 672 "data/maps/WaddleDeeTown/scripts.pory"
+# 680 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
 	step_end
 
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_12:
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 673 "data/maps/WaddleDeeTown/scripts.pory"
+# 681 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
 	step_end
 
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_13:
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 674 "data/maps/WaddleDeeTown/scripts.pory"
+# 682 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
 	step_end
 
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_14:
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 675 "data/maps/WaddleDeeTown/scripts.pory"
+# 683 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
 	step_end
 
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_15:
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 676 "data/maps/WaddleDeeTown/scripts.pory"
+# 684 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
 	step_end
 
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_16:
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 677 "data/maps/WaddleDeeTown/scripts.pory"
+# 685 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
 	step_end
 
-# 678 "data/maps/WaddleDeeTown/scripts.pory"
+# 686 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_17:
-# 678 "data/maps/WaddleDeeTown/scripts.pory"
+# 686 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_slow_right
 	step_end
 
-# 681 "data/maps/WaddleDeeTown/scripts.pory"
+# 689 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_18:
-# 681 "data/maps/WaddleDeeTown/scripts.pory"
+# 689 "data/maps/WaddleDeeTown/scripts.pory"
 	jump_left
 	step_end
 
-# 689 "data/maps/WaddleDeeTown/scripts.pory"
+# 697 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_19:
-# 689 "data/maps/WaddleDeeTown/scripts.pory"
+# 697 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_down
 	step_end
 
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_20:
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_fast_right
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_fast_down
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_fast_down
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_fast_down
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_fast_down
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_fast_down
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_fast_down
-# 695 "data/maps/WaddleDeeTown/scripts.pory"
+# 703 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_fast_down
 	step_end
 
-# 697 "data/maps/WaddleDeeTown/scripts.pory"
+# 705 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_21:
-# 697 "data/maps/WaddleDeeTown/scripts.pory"
+# 705 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_slow_down
-# 697 "data/maps/WaddleDeeTown/scripts.pory"
+# 705 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_slow_down
 	step_end
 
-# 721 "data/maps/WaddleDeeTown/scripts.pory"
+# 729 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_22:
-# 721 "data/maps/WaddleDeeTown/scripts.pory"
+# 729 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 721 "data/maps/WaddleDeeTown/scripts.pory"
+# 729 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
 	step_end
 
-# 736 "data/maps/WaddleDeeTown/scripts.pory"
+# 744 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_23:
-# 736 "data/maps/WaddleDeeTown/scripts.pory"
+# 744 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_up
-# 736 "data/maps/WaddleDeeTown/scripts.pory"
+# 744 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 745 "data/maps/WaddleDeeTown/scripts.pory"
+# 753 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_24:
-# 745 "data/maps/WaddleDeeTown/scripts.pory"
+# 753 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_slow_down
 	step_end
 
-# 766 "data/maps/WaddleDeeTown/scripts.pory"
+# 774 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_25:
-# 766 "data/maps/WaddleDeeTown/scripts.pory"
+# 774 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_slow_up
 	step_end
 
-# 794 "data/maps/WaddleDeeTown/scripts.pory"
+# 802 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_26:
-# 794 "data/maps/WaddleDeeTown/scripts.pory"
+# 802 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 794 "data/maps/WaddleDeeTown/scripts.pory"
+# 802 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 794 "data/maps/WaddleDeeTown/scripts.pory"
+# 802 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_right
 	step_end
 
-# 795 "data/maps/WaddleDeeTown/scripts.pory"
+# 803 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_27:
-# 795 "data/maps/WaddleDeeTown/scripts.pory"
+# 803 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 795 "data/maps/WaddleDeeTown/scripts.pory"
+# 803 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 795 "data/maps/WaddleDeeTown/scripts.pory"
+# 803 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_left
 	step_end
 
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_28:
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
-# 796 "data/maps/WaddleDeeTown/scripts.pory"
+# 804 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_down
 	step_end
 
-# 799 "data/maps/WaddleDeeTown/scripts.pory"
+# 807 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_29:
-# 799 "data/maps/WaddleDeeTown/scripts.pory"
+# 807 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 799 "data/maps/WaddleDeeTown/scripts.pory"
+# 807 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 799 "data/maps/WaddleDeeTown/scripts.pory"
+# 807 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_down
 	step_end
 
-# 800 "data/maps/WaddleDeeTown/scripts.pory"
+# 808 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_30:
-# 800 "data/maps/WaddleDeeTown/scripts.pory"
+# 808 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 800 "data/maps/WaddleDeeTown/scripts.pory"
+# 808 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
-# 800 "data/maps/WaddleDeeTown/scripts.pory"
+# 808 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_in_place_down
 	step_end
 
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_DededeSpeech_Movement_31:
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_up
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
-# 824 "data/maps/WaddleDeeTown/scripts.pory"
+# 832 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_right
 	step_end
 
-# 865 "data/maps/WaddleDeeTown/scripts.pory"
+# 873 "data/maps/WaddleDeeTown/scripts.pory"
 WaddleDeeTown_EventScript_EastExitBlocked_Movement_0:
-# 865 "data/maps/WaddleDeeTown/scripts.pory"
+# 873 "data/maps/WaddleDeeTown/scripts.pory"
 	walk_left
 	step_end
 
@@ -1793,7 +1835,7 @@ WaddleDeeTown_EventScript_Fisherman_Text_5:
 	.string "Huh? Is that…?$"
 
 WaddleDeeTown_EventScript_Fisherman_Text_6:
-# 220 "data/maps/WaddleDeeTown/scripts.pory"
+# 228 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "No! It c-can't be...! Kirby, you CAUGHT\n"
 	.string "the legendary golden fish?!\p"
 	.string "Unbelievable! It's HUGE! And that sheen\n"
@@ -1806,7 +1848,7 @@ WaddleDeeTown_EventScript_Fisherman_Text_6:
 	.string "token of my appreciation.$"
 
 WaddleDeeTown_EventScript_Fisherman_Text_7:
-# 235 "data/maps/WaddleDeeTown/scripts.pory"
+# 243 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "It might seem like a lot, but trust me:\n"
 	.string "this gold is nothing compared to the \l"
 	.string "legendary Bling Blipper.\p"
@@ -1814,26 +1856,26 @@ WaddleDeeTown_EventScript_Fisherman_Text_7:
 	.string "up to better use than I could.$"
 
 WaddleDeeTown_EventScript_Fisherman_Text_8:
-# 245 "data/maps/WaddleDeeTown/scripts.pory"
+# 253 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Thank you, Kirby. Seeing that Bling\n"
 	.string "Blipper has given me peace of mind.\p"
 	.string "And fishing is already peaceful… I\n"
 	.string "couldn't be more relaxed if I tried!$"
 
 WaddleDeeTown_EventScript_ParkWaddleDee_Text_0:
-# 259 "data/maps/WaddleDeeTown/scripts.pory"
+# 267 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "The Great King made this garden for us\n"
 	.string "to enjoy with his own two hands.\p"
 	.string "I heard he's thinking about building a\n"
 	.string "playground here too. I'd love that!$"
 
 WaddleDeeTown_EventScript_BorderWaddleDee_Text_0:
-# 271 "data/maps/WaddleDeeTown/scripts.pory"
+# 279 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Oooooh, yes! Do you know how long I've\n"
 	.string "been waiting for someone to talk to me?$"
 
 WaddleDeeTown_EventScript_BorderWaddleDee_Text_1:
-# 273 "data/maps/WaddleDeeTown/scripts.pory"
+# 281 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Amazing! My new menu border\n"
 	.string "looks so stylish!\p"
 	.string "Huh? You can't see what I mean?\n"
@@ -1842,7 +1884,7 @@ WaddleDeeTown_EventScript_BorderWaddleDee_Text_1:
 	.string "Try giving your border a makeover!$"
 
 WaddleDeeTown_EventScript_LabWaddleDee_Text_0:
-# 288 "data/maps/WaddleDeeTown/scripts.pory"
+# 296 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Oh, hello, Kirby!\n"
 	.string "I've been expecting you!\p"
 	.string "Wise Waddle Dee's lab is inside. He\n"
@@ -1855,7 +1897,7 @@ WaddleDeeTown_EventScript_LabWaddleDee_Text_0:
 	.string "feel free to wander the town for now.$"
 
 WaddleDeeTown_EventScript_CastleGuardLeft_Text_0:
-# 309 "data/maps/WaddleDeeTown/scripts.pory"
+# 317 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "The Great King doesn't visit often;\n"
 	.string "this is like a vacation home to him.\p"
 	.string "In exchange for maintaining the place\n"
@@ -1863,33 +1905,33 @@ WaddleDeeTown_EventScript_CastleGuardLeft_Text_0:
 	.string "reside within the castle walls.$"
 
 WaddleDeeTown_EventScript_CastleGuardRight_Text_0:
-# 322 "data/maps/WaddleDeeTown/scripts.pory"
+# 330 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "The Great King has all sorts of castles,\n"
 	.string "but his favorite is up on Mt. Dedede.\p"
 	.string "Must be nice to serve as a guard there.\n"
 	.string "You'd get a great view of Dream Land!$"
 
 WaddleDeeTown_EventScript_CafeClosed_Text_0:
-# 334 "data/maps/WaddleDeeTown/scripts.pory"
+# 342 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Our sincerest apologies. Waddle Dee\n"
 	.string "Café is currently under renovation.\l"
 	.string "We hope to open our doors again soon.$"
 
 WaddleDeeTown_EventScript_ArcadeClosed_Text_0:
-# 344 "data/maps/WaddleDeeTown/scripts.pory"
+# 352 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Sorry, Kirby! We're getting some new\n"
 	.string "games in the arcade set up right now.\l"
 	.string "Check back in a bit later!$"
 
 WaddleDeeTown_EventScript_StoreClosed_Text_0:
-# 354 "data/maps/WaddleDeeTown/scripts.pory"
+# 362 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Magolor helped us build a department\n"
 	.string "store. Our grand opening will be soon.\p"
 	.string "We're still setting up inventory, so\n"
 	.string "please wait a little longer, alright?$"
 
 WaddleDeeTown_EventScript_Gentleman_Text_0:
-# 366 "data/maps/WaddleDeeTown/scripts.pory"
+# 374 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "First, a game shop…\n"
 	.string "Then, a luxury department store…\p"
 	.string "He's a skilled craftsman, but soon this\n"
@@ -1897,33 +1939,33 @@ WaddleDeeTown_EventScript_Gentleman_Text_0:
 	.string "Does no one else find this concerning?$"
 
 WaddleDeeTown_EventScript_Socialite_Text_0:
-# 379 "data/maps/WaddleDeeTown/scripts.pory"
+# 387 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "I think it's rather nice seeing\n"
 	.string "Waddle Dee Town develop and flourish.\p"
 	.string "Why would I be worried about Magolor?\n"
 	.string "He's such a hardworking, honest fellow!$"
 
 WaddleDeeTown_EventScript_HeadChef_Text_0:
-# 393 "data/maps/WaddleDeeTown/scripts.pory"
+# 401 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Why are you looking at me like that?\n"
 	.string "Oh… is it these snacks I'm holding?\p"
 	.string "I got them from the café the other day.\n"
 	.string "Here, I'll share some with you!$"
 
 WaddleDeeTown_EventScript_HeadChef_Text_1:
-# 400 "data/maps/WaddleDeeTown/scripts.pory"
+# 408 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "That should be enough for you and your\n"
 	.string "Helpers to not go hungry, okay?$"
 
 WaddleDeeTown_EventScript_HeadChef_Text_2:
-# 405 "data/maps/WaddleDeeTown/scripts.pory"
+# 413 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "I heard the café's head chef is out\n"
 	.string "on an ingredient-gathering voyage.\p"
 	.string "What kind of ingredients? My tummy's\n"
 	.string "rumbling again just thinking about it…$"
 
 WaddleDeeTown_EventScript_Astronomer_Text_0:
-# 418 "data/maps/WaddleDeeTown/scripts.pory"
+# 426 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "So the Waddle Dee Arena was built in the\n"
 	.string "back room of the town's castle, huh?\p"
 	.string "It was blocked off before. Last I saw,\n"
@@ -1932,7 +1974,7 @@ WaddleDeeTown_EventScript_Astronomer_Text_0:
 	.string "elsewhere to make way for the Arena?$"
 
 WaddleDeeTown_EventScript_WorkerLeft_Text_0:
-# 433 "data/maps/WaddleDeeTown/scripts.pory"
+# 441 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Just our luck… right as the Great King\n"
 	.string "opens his tournament, our town gets hit\l"
 	.string "with an avalanche of garbage blocks!\p"
@@ -1940,7 +1982,7 @@ WaddleDeeTown_EventScript_WorkerLeft_Text_0:
 	.string "it all up. Sorry, kiddo.$"
 
 WaddleDeeTown_EventScript_WorkerRight_Text_0:
-# 446 "data/maps/WaddleDeeTown/scripts.pory"
+# 454 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Supposedly the Great King gave out an\n"
 	.string "order to restrict the town's north exit.\p"
 	.string "But when he saw all these Star Blocks,\n"
@@ -1949,16 +1991,16 @@ WaddleDeeTown_EventScript_WorkerRight_Text_0:
 	.string "caused this mess…?$"
 
 WaddleDeeTown_EventScript_TagGirl1_Text_0:
-# 460 "data/maps/WaddleDeeTown/scripts.pory"
+# 468 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Heeey! Come here! I've got a heart\n"
 	.string "for you!$"
 
 WaddleDeeTown_EventScript_TagGirl2_Text_0:
-# 468 "data/maps/WaddleDeeTown/scripts.pory"
+# 476 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Eeek! I'm gonna be caught! Ha ha ha!$"
 
 WaddleDeeTown_EventScript_EggDealer_Text_0:
-# 478 "data/maps/WaddleDeeTown/scripts.pory"
+# 486 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Kirby! You're helping fill out Info Cards\n"
 	.string "for Wise Waddle Dee, isn't that right?\l"
 	.string "Could I ask you for a favor?\p"
@@ -1973,31 +2015,31 @@ WaddleDeeTown_EventScript_EggDealer_Text_0:
 	.string "egg off my hands for me?$"
 
 WaddleDeeTown_EventScript_EggDealer_Text_1:
-# 499 "data/maps/WaddleDeeTown/scripts.pory"
+# 507 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Oh, Kirby… it looks like you've got too\n"
 	.string "many Helpers on you to carry this egg.\p"
 	.string "Free up a space and come back when\n"
 	.string "you're ready to take it.$"
 
 WaddleDeeTown_EventScript_EggDealer_Text_2:
-# 511 "data/maps/WaddleDeeTown/scripts.pory"
+# 519 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Oh, thank you! Here you go, then!$"
 
 WaddleDeeTown_EventScript_EggDealer_Text_3:
-# 513 "data/maps/WaddleDeeTown/scripts.pory"
+# 521 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Kirby received the egg.$"
 
 WaddleDeeTown_EventScript_EggDealer_Text_4:
-# 524 "data/maps/WaddleDeeTown/scripts.pory"
+# 532 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Kirby received the egg in the PC.$"
 
 WaddleDeeTown_EventScript_EggDealer_Text_5:
-# 540 "data/maps/WaddleDeeTown/scripts.pory"
+# 548 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Oh, alright… I guess this egg will stay\n"
 	.string "unhatched for a long time then…$"
 
 WaddleDeeTown_EventScript_EggDealer_Text_6:
-# 547 "data/maps/WaddleDeeTown/scripts.pory"
+# 555 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "There's a lot we're still learning about\n"
 	.string "how Helpers propagate.\p"
 	.string "Thanks to the newly opened Day Care, we\n"
@@ -2008,19 +2050,19 @@ WaddleDeeTown_EventScript_EggDealer_Text_6:
 	.string "Helpers come from something else?$"
 
 WaddleDeeTown_Trigger_FirstCutscene_Text_0:
-# 569 "data/maps/WaddleDeeTown/scripts.pory"
+# 577 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}The Great King's up ahead, Kirby.\n"
 	.string "Let's hurry!$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_0:
-# 609 "data/maps/WaddleDeeTown/scripts.pory"
+# 617 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}Looks like some of you have already got\n"
 	.string "your own Helpers! Not bad, not bad!\p"
 	.string "Now, I can't really stop 'ya if you'd\n"
 	.string "rather keep 'em as companions…$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_1:
-# 617 "data/maps/WaddleDeeTown/scripts.pory"
+# 625 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}…but what I really wanna see are\n"
 	.string "leaders and teams pushed to the limit!\p"
 	.string "And so, I'm proud to cut the ribbon for\n"
@@ -2033,34 +2075,34 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_1:
 	.string "with a shiny new Brooch to their name.$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_2:
-# 634 "data/maps/WaddleDeeTown/scripts.pory"
+# 642 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}Now then, you're all dismissed!$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_3:
-# 665 "data/maps/WaddleDeeTown/scripts.pory"
+# 673 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Yes, Great King!\n"
 	.string "Thank you, Great King!$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_4:
-# 716 "data/maps/WaddleDeeTown/scripts.pory"
+# 724 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}Ah, looks like we only caught the end of\n"
 	.string "the Great King's speech…\p"
 	.string "I wonder how tough the challengers at\n"
 	.string "the Arena here will be?$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_5:
-# 722 "data/maps/WaddleDeeTown/scripts.pory"
+# 730 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}Well, well, well!\n"
 	.string "If it isn't my favorite lil' nuisance!$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_6:
-# 732 "data/maps/WaddleDeeTown/scripts.pory"
+# 740 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}G-Great King!\p"
 	.string "{SPEAKER NAME_DEDEDE}And ol' Bandana too! Well? How about it?\n"
 	.string "'Ya enjoying the Royal Royale so far?$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_7:
-# 737 "data/maps/WaddleDeeTown/scripts.pory"
+# 745 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}Um, it's… you really put your all into\n"
 	.string "this game, Great King! It's impressive!\p"
 	.string "I'm still learning all sorts of things\n"
@@ -2069,7 +2111,7 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_7:
 	.string "so now we're helping him in exchange…$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_8:
-# 746 "data/maps/WaddleDeeTown/scripts.pory"
+# 754 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}Ohh, filling out the Info Cards, ain't\n"
 	.string "'ya? That's some real great news!\l"
 	.string "Even I don't know all the Helpers yet!\p"
@@ -2078,13 +2120,13 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_8:
 	.string "Great King, do you…?$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_9:
-# 761 "data/maps/WaddleDeeTown/scripts.pory"
+# 769 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}Nope! Nuh uh! Couldn't tell ya!\p"
 	.string "Don't sweat the small details, yeah?\n"
 	.string "The most important thing is having fun!$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_10:
-# 769 "data/maps/WaddleDeeTown/scripts.pory"
+# 777 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}The road to becoming a Great King isn't\n"
 	.string "easy. I don't expect most to make it.\p"
 	.string "But I wanted to put something together\n"
@@ -2093,7 +2135,7 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_10:
 	.string "this with something new…$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_11:
-# 780 "data/maps/WaddleDeeTown/scripts.pory"
+# 788 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}So, Kirby, huh? Why, I shudder to think\n"
 	.string "what HE would be like as king!\p"
 	.string "I can picture it now... he'd order all\n"
@@ -2105,14 +2147,14 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_11:
 	.string "Peace!$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_12:
-# 804 "data/maps/WaddleDeeTown/scripts.pory"
+# 812 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}I hate having to say this, but…\n"
 	.string "He's definitely hiding something, right?\p"
 	.string "Looks like it's up to us to figure out\n"
 	.string "why Dream Land is full of Helpers…$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_13:
-# 811 "data/maps/WaddleDeeTown/scripts.pory"
+# 819 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}I'm gonna ask around town and see if I\n"
 	.string "can figure anything out for myself.\p"
 	.string "Kirby, why don't you check out the\n"
@@ -2124,7 +2166,7 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_13:
 	.string "as a real contender for the crown!$"
 
 WaddleDeeTown_EventScript_EastGuard_Text_0:
-# 837 "data/maps/WaddleDeeTown/scripts.pory"
+# 845 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "I'm sorry, but I can't let you pass\n"
 	.string "through to Vegetable Valley just yet.\p"
 	.string "We're doing inspections in the area\n"
@@ -2132,7 +2174,7 @@ WaddleDeeTown_EventScript_EastGuard_Text_0:
 	.string "following the recent avalanche.$"
 
 WaddleDeeTown_EventScript_EastExitBlocked_Text_0:
-# 856 "data/maps/WaddleDeeTown/scripts.pory"
+# 864 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "Excuse me!\p"
 	.string "I'm sorry, but we can't let you pass\n"
 	.string "through to Vegetable Valley just yet.\p"

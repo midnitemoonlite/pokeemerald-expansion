@@ -9964,6 +9964,46 @@
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/BlueRestArea_House/border.bin",
       "blockdata_filepath": "data/layouts/BlueRestArea_House/map.bin"
+    },
+    {
+      "id": "LAYOUT_ICEBERG_1F",
+      "name": "Iceberg_1F_Layout",
+      "width": 65,
+      "height": 50,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Iceberg_1F/border.bin",
+      "blockdata_filepath": "data/layouts/Iceberg_1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ICEBERG_2F",
+      "name": "Iceberg_2F_Layout",
+      "width": 65,
+      "height": 50,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SootopolisGym",
+      "border_filepath": "data/layouts/Iceberg_2F/border.bin",
+      "blockdata_filepath": "data/layouts/Iceberg_2F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ICEBERG_B1F",
+      "name": "Iceberg_B1F_Layout",
+      "width": 11,
+      "height": 21,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Iceberg_B1F/border.bin",
+      "blockdata_filepath": "data/layouts/Iceberg_B1F/map.bin"
+    },
+    {
+      "id": "LAYOUT_ICEBERG_3F",
+      "name": "Iceberg_3F_Layout",
+      "width": 40,
+      "height": 39,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Iceberg_3F/border.bin",
+      "blockdata_filepath": "data/layouts/Iceberg_3F/map.bin"
     }
   ]
 }

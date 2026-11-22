@@ -261,19 +261,19 @@ Music: Female
 Double Battle: No
 
 SPECIES_BEANBON_PLANT (F)
-Level: 5
+Level: 4
 Ability: Leaf Guard
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Ball: Poke
 
 SPECIES_BEANBON_SANDY (F)
-Level: 5
+Level: 4
 Ability: Supersweet Syrup
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Ball: Poke
 
 SPECIES_BEANBON_TRASH (M)
-Level: 5
+Level: 4
 Ability: Adaptability
 IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
 Ball: Poke
@@ -1018,7 +1018,7 @@ Ball: Poke
 
 Pierre (M)
 Level: 16
-Ability: Skill Link
+Ability: Unburden
 IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
 Ball: Heal
 - Follow Me
@@ -2277,7 +2277,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move / Negate Unaware
+AI: Check Bad Move / Negate Unaware / Double Battle
 
 Blade Knight (M)
 Level: 26
@@ -2303,8 +2303,8 @@ Ball: Poke
 
 === TRAINER_WILTON_3 ===
 Name: Fairy
-Class: Tuber F
-Pic: Tuber F
+Class: Pkmn Breeder
+Pic: Pokemon Breeder F
 Music: Twins
 Double Battle: No
 AI: Check Bad Move / Negate Unaware
@@ -2427,7 +2427,7 @@ Class: Sr And Jr
 Pic: Sr And Jr
 Music: Twins
 Double Battle: Yes
-AI: Check Bad Move / Negate Unaware
+AI: Check Bad Move / Negate Unaware / Double Battle
 
 Boxin (F)
 Level: 27
@@ -2467,243 +2467,325 @@ Ball: Lure
 - Rock Throw
 - Bite
 
+/* Iceberg (1F) - Trainer 1 */
 === TRAINER_JODY ===
-Name: JODY
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Hyper Potion
+Name: Waddle Dee
+Class: Camper
+Pic: Camper
+Music: Male
 Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
+AI: Check Bad Move / Check Viability / Double Battle
 
-Zangoose
-Level: 26
-IVs: 31 HP / 31 Atk / 31 Def / 31 SpA / 31 SpD / 31 Spe
-- Swords Dance
-- Slash
-
-=== TRAINER_WENDY ===
-Name: WENDY
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
-
-Mawile
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Baton Pass
-- Feint Attack
-- Fake Tears
-- Bite
-
-Roselia
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Mega Drain
-- Magical Leaf
-- Grass Whistle
-- Leech Seed
-
-Pelipper
-Level: 29
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Fly
-- Water Gun
-- Mist
-- Protect
-
-=== TRAINER_KEIRA ===
-Name: KEIRA
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Check Bad Move / Try To Faint / Force Setup First Turn
-
-Lairon
-Level: 45
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Manectric
-Level: 45
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-=== TRAINER_BROOKE_1 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Super Potion
-Double Battle: No
-AI: Basic Trainer
-
-Wingull
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Numel
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Roselia
-Level: 17
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-=== TRAINER_JENNIFER ===
-Name: JENNIFER
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Basic Trainer
-
-Sableye
+Chilly (M)
 Level: 30
-IVs: 24 HP / 24 Atk / 24 Def / 24 SpA / 24 SpD / 24 Spe
+Ability: Ice Body
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Great
+- Icicle Spear
+- Snowscape
+- Mist
+- Rest
+
+/* Iceberg (1F) - Trainer 2 */
+=== TRAINER_WENDY ===
+Name: Waddle Dee
+Class: Camper
+Pic: Camper
+Music: Male
+Double Battle: No
+AI: Check Bad Move / Check Viability / Double Battle
+
+Chilly (F)
+Level: 30
+Ability: Refrigerate
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Great
+- Headbutt
+- Chilling Water
+- Fairy Wind
+- Heal Bell
+
+/* Iceberg (1F) - Trainer 3 (Double) */
+=== TRAINER_KEIRA ===
+Name: Fairies
+Class: Sr And Jr
+Pic: Sr And Jr
+Music: Twins
+Double Battle: Yes
+AI: Check Bad Move / Negate Unaware / Double Battle
+
+Slushy (F)
+Level: 30
+Ability: Healer
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Dive
+- Silver Wind
+- Draining Kiss
+- Sweet Kiss
+- Recover
+
+Owgulf (F)
+Level: 30
+Ability: Long Reach
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Fast
+- Wing Attack
+- Roost
+- Feather Dance
+- Swift
+
+Poison Mash (F)
+Level: 30
+Ability: Effect Spore
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Dusk
+- Teeter Dance
+- Poison Powder
+- Protect
+- Grass Knot
+
+/* Iceberg (1F) - Trainer 4 */
+=== TRAINER_BROOKE_1 ===
+Name: Waddle Dee
+Class: Black Belt
+Pic: Black Belt
+Music: Intense
+Double Battle: No
+AI: Check Bad Move / Try To 2HKO
+
+Gao Gao (M)
+Level: 31
+Ability: Tough Claws
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Fast
+- Dig
+- Metal Claw
+- Darkest Lariat
+- Sand Attack
+
+/* Iceberg (1F) - Trainer 5 */
+=== TRAINER_JENNIFER ===
+Name: Waddle Dee
+Class: Bird Keeper
+Pic: Bird Keeper
+Music: Cool
+Double Battle: No
+AI: Check Viability / Try To 2HKO
+
+Embird (M)
+Level: 30
+Ability: Turboblaze
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Nest
+- Flame Charge
+- Fly
+- Sunny Day
+- Roost
+
+Pricklebat (F)
+Level: 30
+Ability: Poison Touch
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Poke
+- Poison Fang
+- Super Fang
+- Air Cutter
+- Screech
+
+Capsule J (F)
+Level: 29
+Ability: Motor Drive
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Fast
+- Fly
+- Flame Charge
+- Low Sweep
+- Quick Attack
+
+/* Iceberg (2F) - Trainer 1 */
 
 === TRAINER_HOPE ===
-Name: HOPE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Basic Trainer
+Name: Fairies
+Class: Sr And Jr
+Pic: Sr And Jr
+Music: Twins
+Double Battle: Yes
+AI: Check Viability / Negate Unaware / Double Battle
 
-Roselia
-Level: 45
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Poppy Bros. Sr. (M)
+Level: 30
+Ability: Prankster
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Poke
+- Flatter
+- Encore
+- Fake Out
+- Jump Kick
+
+Pierre (F)
+Level: 30
+Ability: Skill Link
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Heal
+- Barrage
+- Arm Thrust
+- Reflect
+- Light Screen
+
+Cookin (M)
+Level: 30
+Ability: Aroma Veil
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Friend
+- Flame Burst
+- Disarming Voice
+- Salt Cure
+- Covet
+
+/* Iceberg (2F) - Trainer 2 */
 
 === TRAINER_SHANNON ===
-Name: SHANNON
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
+Name: Waddle Dee
+Class: Camper
+Pic: Camper
+Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Try To Faint / Check Viability / Double Battle
 
-Claydol
-Level: 45
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Glunk (M)
+Level: 29
+Ability: Storm Drain
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Net
+- Bubble Beam
+- Grass Knot
+- Amnesia
+- Electroweb
 
+Corori (F)
+Level: 29
+Ability: Slush Rush
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Heal
+- Snowscape
+- Ice Ball
+- Chilling Water
+- Icy Wind
+
+/* Iceberg (2F) - Trainer 3 */
 === TRAINER_MICHELLE ===
-Name: MICHELLE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
+Name: Waddle Dee
+Class: Hiker
+Pic: Hiker
+Music: Hiker
 Double Battle: No
-AI: Basic Trainer
+AI: Check Bad Move / Check Viability
 
-Torkoal
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Mogmole (M)
+Level: 29
+Ability: Earth Eater
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Net
+- Thief
+- Rock Throw
+- Mud-Slap
+- Dig
 
-Medicham
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Giant Rocky (M)
+Level: 29
+Ability: Sturdy
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Heal
+- Rock Tomb
+- Iron Defense
+- Gyro Ball
+- Flash
 
-Ludicolo
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
+/* Iceberg (2F) - Trainer 4 */
 === TRAINER_CAROLINE ===
-Name: CAROLINE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
+Name: Waddle Dee
+Class: Gentleman
+Pic: Gentleman
+Music: Rich
 Double Battle: No
-AI: Basic Trainer
+AI: Prefer Status Moves / Try To Faint / Check Bad Move / Double Battle
 
-Skarmory
-Level: 43
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Mr. Frosty (F) @ Oran Berry
+Level: 30
+Ability: Thick Fat
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Luxury
+- Stuff Cheeks
+- Powder Snow
+- Taunt
+- Take Down
 
-Sableye
-Level: 43
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
+/* Iceberg (2F) - Trainer 5 */
 === TRAINER_JULIE ===
-Name: JULIE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Full Restore
+Name: Waddle Dee
+Class: Lady
+Pic: Lady
+Music: Female
 Double Battle: No
-AI: Basic Trainer
+AI: Prefer Status Moves / Check Viability / Check Bad Move / Double Battle
 
-Sandslash
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Mr. Floaty (F)
+Level: 30
+Ability: Damp
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Luxury
+- Stockpile
+- Spit Up
+- Swallow
+- Dive
 
-Ninetales
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
-Tropius
-Level: 42
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-
+/* Iceberg (3F) - Trainer 1 */
 === TRAINER_BROOKE_2 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Hyper Potion
+Name: Fairy
+Class: Pkmn Breeder
+Pic: Pokemon Breeder M
+Music: Twins
 Double Battle: No
-AI: Basic Trainer
+AI: Check Viability / Check Bad Move / Double Battle
 
-Wingull
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
+Tick-Tock Jr. (M)
+Level: 31
+Ability: Early Bird
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Poke
+- Round
+- Wake-Up Slap
+- Rest
+- Sleep Talk
 
-Numel
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
-
-Roselia
-Level: 26
-IVs: 13 HP / 13 Atk / 13 Def / 13 SpA / 13 SpD / 13 Spe
-
+/* Iceberg (3F) - Trainer 2 */
 === TRAINER_BROOKE_3 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
-Music: Cool
-Items: Hyper Potion
+Name: Waddle Dee
+Class: Bug Catcher
+Pic: Bug Catcher
+Music: Male
 Double Battle: No
-AI: Basic Trainer
+AI: Check Viability / Try To Faint / Double Battle
 
-Pelipper
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Tookey (M)
+Level: 30
+Ability: Early Bird
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Nest
+- Round
+- Peck
+- Roost
+- Snarl
 
-Numel
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
-
-Roselia
-Level: 29
-IVs: 14 HP / 14 Atk / 14 Def / 14 SpA / 14 SpD / 14 Spe
+Walf (F)
+Level: 30
+Ability: Rattled
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Net
+- Round
+- Water Gun
+- Aqua Ring
+- Tearful Look
 
 === TRAINER_BROOKE_4 ===
 Name: BROOKE

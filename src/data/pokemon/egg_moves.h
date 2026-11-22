@@ -6521,9 +6521,11 @@ static const u16 sBrontoBurtEggMoveLearnset[] = {
 static const u16 sButterflyEggMoveLearnset[] = {
     MOVE_ATTACK_ORDER,
     MOVE_BEAT_UP,
+    MOVE_CURSE,
     MOVE_DEFEND_ORDER,
-    MOVE_FAIRY_WIND,
     MOVE_HEAL_ORDER,
+    MOVE_HURRICANE,
+    MOVE_PAIN_SPLIT,
     MOVE_RAGE_POWDER,
     MOVE_UNAVAILABLE,
 };

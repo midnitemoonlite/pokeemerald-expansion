@@ -844,6 +844,7 @@ script WaddleDeeArena_EventScript_TalkToMagolor
                 
                 Here, let me give you a little souvenir
                 to mark our battle.")
+        setspeaker(NULL)
         giveitem(ITEM_TM53)
         msgbox("{SPEAKER NAME_MAGOLOR}Trick is a move that swaps your Helper's
                 item with the target's.

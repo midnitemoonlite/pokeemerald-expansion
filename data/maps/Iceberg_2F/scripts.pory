@@ -1,0 +1,605 @@
+raw `
+Iceberg_2F_MapScripts::
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, Iceberg_2F_OnFrame
+	map_script MAP_SCRIPT_ON_RESUME, Iceberg_2F_OnResume
+	map_script MAP_SCRIPT_ON_LOAD, Iceberg_2F_OnLoad
+	map_script MAP_SCRIPT_ON_TRANSITION, Iceberg_2F_OnTransition
+	.byte 0
+
+Iceberg_2F_OnTransition:
+	setvar VAR_ICE_STEP_COUNT, 1
+	end
+
+Iceberg_2F_OnResume:
+	setstepcallback STEP_CB_SOOTOPOLIS_ICE
+	end
+
+Iceberg_2F_OnLoad:
+	call_if_eq VAR_ICEBERG_2F_STATE, 1, Iceberg_2F_ClearFirstPuzzle
+	call_if_eq VAR_ICEBERG_2F_STATE, 2, Iceberg_2F_ClearThreePuzzles
+	call_if_eq VAR_ICEBERG_2F_STATE, 3, Iceberg_2F_ClearAllPuzzles
+	call_if_eq VAR_ICEBERG_2F_STATE, 4, Iceberg_2F_ClearAllPuzzlesAndShortcut
+	call Iceberg_2F_EventScript_CheckSetStairMetatiles
+	special SetSootopolisGymCrackedIceMetatiles
+	end
+
+Iceberg_2F_EventScript_CheckSetStairMetatiles::
+	goto_if_lt VAR_ICE_STEP_COUNT, 37, Iceberg_2F_EventScript_StopCheckingStairs  @ All stairs ice
+	goto_if_lt VAR_ICE_STEP_COUNT, 74, Iceberg_2F_EventScript_OpenStairsOne
+	goto_if_lt VAR_ICE_STEP_COUNT, 133, Iceberg_2F_EventScript_OpenStairsTwo
+    goto_if_lt VAR_ICE_STEP_COUNT, 222, Iceberg_2F_EventScript_OpenStairsThree
+	setmetatile 38, 40, METATILE_SootopolisGym_Stairs, FALSE
+	setmetatile 38, 41, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 38, 42, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 38, 43, METATILE_SootopolisGym_Stairs, FALSE
+Iceberg_2F_EventScript_OpenStairsThree::
+	setmetatile 56, 18, METATILE_SootopolisGym_Stairs, FALSE
+	setmetatile 56, 19, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 56, 20, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 56, 21, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 56, 22, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 56, 23, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 56, 24, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 56, 25, METATILE_SootopolisGym_Stairs, FALSE
+Iceberg_2F_EventScript_OpenStairsTwo::
+	setmetatile 45, 5, METATILE_SootopolisGym_Stairs, FALSE
+	setmetatile 45, 6, METATILE_SootopolisGym_Stairs, FALSE
+    setmetatile 45, 7, METATILE_SootopolisGym_Stairs, FALSE
+Iceberg_2F_EventScript_OpenStairsOne::
+	setmetatile 15, 19, METATILE_SootopolisGym_Stairs, FALSE
+	setmetatile 15, 20, METATILE_SootopolisGym_Stairs, FALSE
+Iceberg_2F_EventScript_StopCheckingStairs::
+	return
+
+Iceberg_2F_OnFrame:
+	map_script_2 VAR_ICE_STEP_COUNT, 37, Iceberg_2F_EventScript_UnlockFirstStairs
+	map_script_2 VAR_ICE_STEP_COUNT, 74, Iceberg_2F_EventScript_UnlockSecondStairs
+	map_script_2 VAR_ICE_STEP_COUNT, 133, Iceberg_2F_EventScript_UnlockThirdStairs
+    map_script_2 VAR_ICE_STEP_COUNT, 222, Iceberg_2F_EventScript_UnlockFourthStairs
+	map_script_2 VAR_ICE_STEP_COUNT, 0, Iceberg_2F_EventScript_FallThroughIce
+	.2byte 0
+
+Iceberg_2F_EventScript_UnlockFirstStairs::
+	addvar VAR_ICE_STEP_COUNT, 1
+	delay 40
+	playse SE_ICE_STAIRS
+	call Iceberg_2F_EventScript_CheckSetStairMetatiles
+	special DrawWholeMapView
+	end
+
+Iceberg_2F_EventScript_UnlockSecondStairs::
+	addvar VAR_ICE_STEP_COUNT, 1
+	delay 40
+	playse SE_ICE_STAIRS
+	call Iceberg_2F_EventScript_CheckSetStairMetatiles
+	special DrawWholeMapView
+	end
+
+Iceberg_2F_EventScript_UnlockThirdStairs::
+	addvar VAR_ICE_STEP_COUNT, 1
+	delay 40
+	playse SE_ICE_STAIRS
+	call Iceberg_2F_EventScript_CheckSetStairMetatiles
+	special DrawWholeMapView
+	end
+
+Iceberg_2F_EventScript_UnlockFourthStairs::
+	addvar VAR_ICE_STEP_COUNT, 1
+	delay 40
+	playse SE_ICE_STAIRS
+	call Iceberg_2F_EventScript_CheckSetStairMetatiles
+	special DrawWholeMapView
+	end
+
+Iceberg_2F_EventScript_FallThroughIce::
+	lockall
+	delay 20
+	applymovement LOCALID_PLAYER, Iceberg_2F_Movement_FallThroughIce
+	waitmovement 0
+	playse SE_FALL
+	delay 60
+	warphole MAP_ICEBERG_1F
+	waitstate
+	end
+
+Iceberg_2F_Movement_FallThroughIce:
+	set_invisible
+	step_end
+`
+
+script Iceberg_2F_EventScript_UnlockFirstShortcut
+{
+    lockall
+    delay(40)
+	playse(SE_ICE_STAIRS)
+	setmetatile(25, 7, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 8, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(25, 9, METATILE_SootopolisGym_Stairs, FALSE)
+	special(DrawWholeMapView)
+    setvar(VAR_ICEBERG_2F_STATE, 1)
+    releaseall
+}
+
+script Iceberg_2F_EventScript_MarkFinalPuzzle
+{
+    if(var(VAR_ICE_STEP_COUNT) == 134)
+	{
+		setvar(VAR_ICEBERG_2F_STATE, 2)
+	}
+}
+
+script Iceberg_2F_EventScript_MarkCompletedFloor
+{
+    setvar(VAR_ICEBERG_2F_STATE, 3)
+}
+
+script Iceberg_2F_EventScript_UnlockSecondShortcut
+{
+    lockall
+    delay(40)
+	playse(SE_ICE_STAIRS)
+	setmetatile(30, 14, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(30, 15, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(30, 16, METATILE_SootopolisGym_Stairs, FALSE)
+	special(DrawWholeMapView)
+    setvar(VAR_ICEBERG_2F_STATE, 4)
+    releaseall
+}
+
+script Iceberg_2F_ClearFirstPuzzle
+{
+	setmetatile(15, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 19, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(15, 20, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 7, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 8, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(25, 9, METATILE_SootopolisGym_Stairs, FALSE)
+	setvar(VAR_ICE_STEP_COUNT, 38)
+	special(DrawWholeMapView)
+}
+
+script Iceberg_2F_ClearThreePuzzles
+{
+	setmetatile(15, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 21, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 22, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 23, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 24, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 25, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(16, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(17, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(18, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(19, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+    setmetatile(20, 26, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(41, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(42, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(43, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(45, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(46, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(47, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(41, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(42, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(43, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(44, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(45, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(46, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(47, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(41, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(42, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(43, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(44, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(45, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(46, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(47, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(41, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(42, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(43, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(44, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(45, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(46, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(47, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(41, 12, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(42, 12, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(44, 12, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(45, 12, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(46, 12, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(47, 12, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(41, 13, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(42, 13, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(43, 13, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(44, 13, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(45, 13, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(46, 13, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(47, 13, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(50, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(51, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(52, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(53, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(54, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(55, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(56, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(57, 8, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(50, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(51, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(52, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(53, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(54, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(56, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(57, 9, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(50, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(51, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(52, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(53, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(54, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(55, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(56, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(57, 10, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(50, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(51, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(52, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(54, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(55, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(56, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(57, 11, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(50, 14, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(51, 14, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(52, 14, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(53, 14, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(55, 14, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(56, 14, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(57, 14, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(50, 15, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(52, 15, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(53, 15, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(54, 15, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(55, 15, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(56, 15, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(57, 15, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(50, 16, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(51, 16, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(52, 16, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(53, 16, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(54, 16, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(55, 16, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(56, 16, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(57, 16, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(51, 17, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(52, 17, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(53, 17, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(54, 17, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(56, 17, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(57, 17, METATILE_SootopolisGym_Ice_Cracked, FALSE)
+	setmetatile(15, 19, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(15, 20, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 7, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 8, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(25, 9, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(45, 5, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(45, 6, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(45, 7, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(56, 18, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(56, 19, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 20, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 21, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 22, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 23, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 24, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 25, METATILE_SootopolisGym_Stairs, FALSE)
+	setvar(VAR_ICE_STEP_COUNT, 134)
+	special(DrawWholeMapView)
+}
+
+script Iceberg_2F_ClearAllPuzzles
+{
+	setmetatile(15, 19, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(15, 20, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 7, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 8, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(25, 9, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(45, 5, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(45, 6, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(45, 7, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(56, 18, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(56, 19, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 20, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 21, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 22, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 23, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 24, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 25, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(38, 40, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(38, 41, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(38, 42, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(38, 43, METATILE_SootopolisGym_Stairs, FALSE)
+	setvar(VAR_ICE_STEP_COUNT, 225)
+	special(DrawWholeMapView)
+}
+
+script Iceberg_2F_ClearAllPuzzlesAndShortcut
+{
+	setmetatile(15, 19, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(15, 20, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 7, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(25, 8, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(25, 9, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(45, 5, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(45, 6, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(45, 7, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(56, 18, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(56, 19, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 20, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 21, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 22, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 23, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 24, METATILE_SootopolisGym_Stairs, FALSE)
+    setmetatile(56, 25, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(38, 40, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(38, 41, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(38, 42, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(38, 43, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(30, 14, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(30, 15, METATILE_SootopolisGym_Stairs, FALSE)
+	setmetatile(30, 16, METATILE_SootopolisGym_Stairs, FALSE)
+	setvar(VAR_ICE_STEP_COUNT, 225)
+	special(DrawWholeMapView)
+}
+
+// NPCs
+
+script Iceberg_2F_EventScript_WaddleDee1
+{
+	lock
+	faceplayer
+	msgbox("The ice here isn't so slippery, but it's
+			really thin and cracks easily.
+			
+			I bet something cool would happen if
+			you crack all the ice without falling\.")
+	release
+}
+
+script Iceberg_2F_EventScript_WaddleDee2
+{
+	lock
+	faceplayer
+	msgbox("Huzzah! Did you see that? My stairs
+			magic opened a shortcut for you!
+			
+			What? You don't believe in my stairs
+			magic? You think I'm fooling you?
+			
+			Well, you might be a nonbeliever now,
+			but one day you'll understand\.")
+	release
+}
+
+script Iceberg_2F_EventScript_WaddleDee3
+{
+	lock
+	faceplayer
+	msgbox("I wonder what the Great King's trying
+			to test by stopping us from taking
+			shortcuts straight to the top\.
+			
+			Mmm\. it's gotta be our tolerance to
+			the cold, isn't it?")
+	release
+}
+
+script Iceberg_2F_EventScript_WaddleDee4
+{
+	lock
+	faceplayer
+	msgbox("Do you need some help figuring out this
+			next part? Here's some advice.
+			
+			Don't forget the really easy lane of ice
+			to the left here!
+			
+			\.
+			
+			To be honest, the stuff down there is
+			too hard for me to give tips on\.")
+	release
+}
+
+script Iceberg_2F_EventScript_WaddleDee5
+{
+	lock
+	faceplayer
+	msgbox("\.I'm too afraid of messing up to move.")
+	release
+}
+
+// Trainers
+
+script Iceberg_2F_EventScript_Trainer1
+{
+    trainerbattle_double(TRAINER_HOPE, Iceberg_2F_Text_Trainer1Intro, Iceberg_2F_Text_Trainer1Defeated, Generic_NotEnoughHelpers_Text)
+    msgbox(Iceberg_2F_Text_Trainer1Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_2F_Text_Trainer1Intro
+{
+    "I'm gonna beat you in battle, and then
+	celebrate by making a snow angel!"
+}
+
+text Iceberg_2F_Text_Trainer1Defeated
+{
+    "Nooooooo! My snow angel!!"
+}
+
+text Iceberg_2F_Text_Trainer1Post
+{
+    "Wait a minute\. I just realized I can
+	make a snow angel whenever I want!
+	Ha! I'm the winner after all!"
+}
+
+script Iceberg_2F_EventScript_Partner1
+{
+    trainerbattle_double(TRAINER_HOPE, Iceberg_2F_Text_Trainer1Intro, Iceberg_2F_Text_Trainer1Defeated, Generic_NotEnoughHelpers_Text)
+    msgbox(Iceberg_2F_Text_Partner1Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_2F_Text_Partner1Post
+{
+    "Rolling around in the snow sounds
+	pretty fun\."
+}
+
+script Iceberg_2F_EventScript_Trainer2
+{
+    trainerbattle_single(TRAINER_SHANNON, Iceberg_2F_Text_Trainer2Intro, Iceberg_2F_Text_Trainer2Defeated)
+    msgbox(Iceberg_2F_Text_Trainer1Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_2F_Text_Trainer2Intro
+{
+    "It's not really a mountain, but doesn't
+	being here make you want to yodel?"
+}
+
+text Iceberg_2F_Text_Trainer2Defeated
+{
+    "Yodelayheehoo! Yodelayheehoo\.!
+	Yodelayheehoo\."
+}
+
+text Iceberg_2F_Text_Trainer2Post
+{
+    "Whoa\. I wasn't expecting my voice to
+	echo so much! Time to yell a lot!"
+}
+
+script Iceberg_2F_EventScript_Trainer3
+{
+    trainerbattle_single(TRAINER_MICHELLE, Iceberg_2F_Text_Trainer3Intro, Iceberg_2F_Text_Trainer3Defeated)
+    msgbox(Iceberg_2F_Text_Trainer3Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_2F_Text_Trainer3Intro
+{
+    "This place is so pretty\. don't you think
+	winter is a beautiful season?"
+}
+
+text Iceberg_2F_Text_Trainer3Defeated
+{
+    "So pristine, and yet so delicate\."
+}
+
+text Iceberg_2F_Text_Trainer3Post
+{
+    "Maybe I should consider moving to the
+	Rainbow Islands."
+}
+
+script Iceberg_2F_EventScript_Trainer4
+{
+    trainerbattle_single(TRAINER_CAROLINE, Iceberg_2F_Text_Trainer4Intro, Iceberg_2F_Text_Trainer4Defeated)
+    msgbox(Iceberg_2F_Text_Trainer4Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_2F_Text_Trainer4Intro
+{
+    "You know what they say; the more the
+    merrier! Come, join us in battle!"
+}
+
+text Iceberg_2F_Text_Trainer4Defeated
+{
+    "Bravo, bravo!"
+}
+
+text Iceberg_2F_Text_Trainer4Post
+{
+    "Friendship with Helpers is grand, but
+    teaming up with others on top of that?
+    I haven't had this much fun in ages!"
+}
+
+script Iceberg_2F_EventScript_Trainer5
+{
+    trainerbattle_single(TRAINER_JULIE, Iceberg_2F_Text_Trainer5Intro, Iceberg_2F_Text_Trainer5Defeated)
+    msgbox(Iceberg_2F_Text_Trainer5Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_2F_Text_Trainer5Intro
+{
+    "Look at my necklace! It's made of ice!
+    Isn't it pretty?"
+}
+
+text Iceberg_2F_Text_Trainer5Defeated
+{
+    "Were you paying attention to me?"
+}
+
+text Iceberg_2F_Text_Trainer5Post
+{
+    "I do love my nice ice necklace, but
+    there's just one problem with it\.
+    it'll melt the moment I leave!"
+}

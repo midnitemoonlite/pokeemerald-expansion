@@ -1714,6 +1714,10 @@
     {
       "id": "MAPSEC_BLUE_REST_AREA",
       "name": "BLUE REST AREA"
+    },
+    {
+      "id": "MAPSEC_ICEBERG",
+      "name": "ICEBERG"
     }
   ]
 }

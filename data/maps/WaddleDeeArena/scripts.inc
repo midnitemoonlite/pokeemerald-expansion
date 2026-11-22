@@ -1108,7 +1108,7 @@ WaddleDeeArena_EventScript_TalkToMagolor::
 # 834 "data/maps/WaddleDeeArena/scripts.pory"
 	goto_if_unset FLAG_RECEIVED_TM_ROCK_TOMB, WaddleDeeArena_EventScript_TalkToMagolor_3
 WaddleDeeArena_EventScript_TalkToMagolor_1:
-# 858 "data/maps/WaddleDeeArena/scripts.pory"
+# 859 "data/maps/WaddleDeeArena/scripts.pory"
 	release
 	return
 
@@ -1121,10 +1121,12 @@ WaddleDeeArena_EventScript_TalkToMagolor_3:
 # 836 "data/maps/WaddleDeeArena/scripts.pory"
 	msgbox WaddleDeeArena_EventScript_TalkToMagolor_Text_1
 # 847 "data/maps/WaddleDeeArena/scripts.pory"
-	giveitem ITEM_TM53
+	setspeaker NULL
 # 848 "data/maps/WaddleDeeArena/scripts.pory"
+	giveitem ITEM_TM53
+# 849 "data/maps/WaddleDeeArena/scripts.pory"
 	msgbox WaddleDeeArena_EventScript_TalkToMagolor_Text_2
-# 856 "data/maps/WaddleDeeArena/scripts.pory"
+# 857 "data/maps/WaddleDeeArena/scripts.pory"
 	setflag FLAG_RECEIVED_TM_ROCK_TOMB
 	goto WaddleDeeArena_EventScript_TalkToMagolor_1
 
@@ -2387,7 +2389,7 @@ WaddleDeeArena_EventScript_TalkToMagolor_Text_1:
 	.string "to mark our battle.$"
 
 WaddleDeeArena_EventScript_TalkToMagolor_Text_2:
-# 848 "data/maps/WaddleDeeArena/scripts.pory"
+# 849 "data/maps/WaddleDeeArena/scripts.pory"
 	.string "{SPEAKER NAME_MAGOLOR}Trick is a move that swaps your Helper's\n"
 	.string "item with the target's.\p"
 	.string "You might find items on your journey\n"
@@ -2396,30 +2398,30 @@ WaddleDeeArena_EventScript_TalkToMagolor_Text_2:
 	.string "else's problem! Hee hee hee!$"
 
 WaddleDeeArena_Text_Challenger1::
-# 861 "data/maps/WaddleDeeArena/scripts.pory"
+# 862 "data/maps/WaddleDeeArena/scripts.pory"
 	.string "Not everyone who makes it to the Arena\n"
 	.string "will be able to win…$"
 
 WaddleDeeArena_Text_Challenger2::
-# 867 "data/maps/WaddleDeeArena/scripts.pory"
+# 868 "data/maps/WaddleDeeArena/scripts.pory"
 	.string "Oh no?! My darling Helpers!$"
 
 WaddleDeeArena_Text_Challenger3::
-# 872 "data/maps/WaddleDeeArena/scripts.pory"
+# 873 "data/maps/WaddleDeeArena/scripts.pory"
 	.string "So this is the strength of someone\n"
 	.string "who can reach grand finals…$"
 
 WaddleDeeArena_Text_Magolor::
-# 878 "data/maps/WaddleDeeArena/scripts.pory"
+# 879 "data/maps/WaddleDeeArena/scripts.pory"
 	.string "Bravo, Kirby! I'll admit, I didn't think\n"
 	.string "you had it in you to defeat me.\p"
 	.string "But I suppose bringing the best out of\n"
 	.string "your friends is what you do, right?$"
 
 WaddleDeeArena_Text_ToughItOut::
-# 887 "data/maps/WaddleDeeArena/scripts.pory"
+# 888 "data/maps/WaddleDeeArena/scripts.pory"
 	.string "TOUGH IT OUT$"
 
 WaddleDeeArena_Text_AcceptDefeat::
-# 892 "data/maps/WaddleDeeArena/scripts.pory"
+# 893 "data/maps/WaddleDeeArena/scripts.pory"
 	.string "ACCEPT DEFEAT$"

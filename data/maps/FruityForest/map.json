@@ -104,7 +104,7 @@
       "trainer_type": "TRAINER_TYPE_NONE",
       "trainer_sight_or_berry_tree_id": "0",
       "script": "FruityForest_EventScript_BandanaWaddleDee",
-      "flag": "FLAG_HIDE_FRUITY_FOREST_NPCS"
+      "flag": "FLAG_HIDE_FRUITY_FOREST_BWD"
     },
     {
       "local_id": "LOCALID_PITCH_MAMA",

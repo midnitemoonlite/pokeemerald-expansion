@@ -514,7 +514,11 @@
     "MallowCastle_1F",
     "MallowCastle_2F",
     "MallowCastle_3F",
-    "MallowCastle_4F"
+    "MallowCastle_4F",
+    "Iceberg_1F",
+    "Iceberg_2F",
+    "Iceberg_3F",
+    "Iceberg_B1F"
   ],
   "gMapGroup_IndoorDynamic": [
     "SecretBase_RedCave1",

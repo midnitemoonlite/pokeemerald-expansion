@@ -217,6 +217,14 @@ script WaddleDeeTown_EventScript_Fisherman
             applymovement(LOCALID_FISHERMAN_WADDLE_DEE, moves(jump_in_place_down))
             waitmovement()
         }
+        elif (var(VAR_RESULT) == DIR_EAST)
+        {
+            applymovement(LOCALID_FISHERMAN_WADDLE_DEE, moves(walk_in_place_fast_right * 4, walk_in_place_faster_right * 4))
+            waitmovement()
+            playse(SE_LEDGE)
+            applymovement(LOCALID_FISHERMAN_WADDLE_DEE, moves(jump_in_place_right))
+            waitmovement()
+        }
         msgbox("No! It c-can't be...! Kirby, you CAUGHT
                 the legendary golden fish?!
                 
@@ -248,7 +256,7 @@ script WaddleDeeTown_EventScript_Fisherman
         And fishing is already peaceful\. I
         couldn't be more relaxed if I tried!")
     }
-    turnobject(LOCALID_FISHERMAN_WADDLE_DEE, DIR_EAST)
+    turnobject(LOCALID_FISHERMAN_WADDLE_DEE, DIR_SOUTH)
     release
 }
 

@@ -95,22 +95,22 @@
 #define TRAINER_WARREN                       88 // Ripple Field - Trainer 6
 #define TRAINER_MARY                         89 // Ripple Field - Trainer 7
 #define TRAINER_ALEXIA                       90 // Ripple Field - Trainer 8
-#define TRAINER_JODY                         91 
-#define TRAINER_WENDY                        92
-#define TRAINER_KEIRA                        93
-#define TRAINER_BROOKE_1                     94
-#define TRAINER_JENNIFER                     95
-#define TRAINER_HOPE                         96
-#define TRAINER_SHANNON                      97
-#define TRAINER_MICHELLE                     98
-#define TRAINER_CAROLINE                     99
-#define TRAINER_JULIE                       100
-#define TRAINER_BROOKE_2                    101
-#define TRAINER_BROOKE_3                    102
-#define TRAINER_BROOKE_4                    103
-#define TRAINER_BROOKE_5                    104
-#define TRAINER_PATRICIA                    105
-#define TRAINER_KINDRA                      106
+#define TRAINER_JODY                         91 // Iceberg (1F) - Trainer 1
+#define TRAINER_WENDY                        92 // Iceberg (1F) - Trainer 2
+#define TRAINER_KEIRA                        93 // Iceberg (1F) - Trainer 3
+#define TRAINER_BROOKE_1                     94 // Iceberg (1F) - Trainer 4
+#define TRAINER_JENNIFER                     95 // Iceberg (1F) - Trainer 5
+#define TRAINER_HOPE                         96 // Iceberg (2F) - Trainer 1
+#define TRAINER_SHANNON                      97 // Iceberg (2F) - Trainer 2
+#define TRAINER_MICHELLE                     98 // Iceberg (2F) - Trainer 3
+#define TRAINER_CAROLINE                     99 // Iceberg (2F) - Trainer 4
+#define TRAINER_JULIE                       100 // Iceberg (2F) - Trainer 5
+#define TRAINER_BROOKE_2                    101 // Iceberg (3F) - Trainer 1
+#define TRAINER_BROOKE_3                    102 // Iceberg (3F) - Trainer 2
+#define TRAINER_BROOKE_4                    103 // Icecap Arena - Trainer 1
+#define TRAINER_BROOKE_5                    104 // Icecap Arena - Trainer 2
+#define TRAINER_PATRICIA                    105 // Icecap Arena - Trainer 3
+#define TRAINER_KINDRA                      106 // Icecap Arena - Trainer 4
 #define TRAINER_TAMMY                       107
 #define TRAINER_VALERIE_1                   108
 #define TRAINER_TASHA                       109

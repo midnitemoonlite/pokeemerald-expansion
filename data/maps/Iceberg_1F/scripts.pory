@@ -1,0 +1,237 @@
+raw `
+Iceberg_1F_MapScripts::
+	map_script MAP_SCRIPT_ON_LOAD, Iceberg_1F_OnLoad
+	.byte 0
+
+Iceberg_1F_OnLoad:
+	call_if_set FLAG_ICEBERG_HIT_BOMB_BLOCK, Iceberg_1F_EventScript_OpenShortcut
+	end
+`
+
+script Iceberg_1F_EventScript_OpenShortcut
+{
+    setmetatile(29, 27, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(30, 27, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(31, 27, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(29, 28, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(30, 28, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(31, 28, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(29, 29, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(30, 29, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(31, 29, METATILE_Cave_IcebergFloor, FALSE)
+    return
+}
+
+script Iceberg_1F_EventScript_BombBlock
+{
+    lockall
+    playse(SE_M_DIG)
+    removeobject(LOCALID_ICEBERG_BOMB_BLOCK)
+    setflag(FLAG_ICEBERG_HIT_BOMB_BLOCK)
+    setvar(VAR_0x8004, 1)  // vertical pan
+	setvar(VAR_0x8005, 0)  // horizontal pan
+	setvar(VAR_0x8006, 2) // num shakes
+	setvar(VAR_0x8007, 3)  // shake delay
+	special(ShakeCamera)
+    waitstate
+    playse(SE_M_DIG)
+    setmetatile(30, 27, METATILE_Cave_IcebergFloor, FALSE)
+    special(DrawWholeMapView)
+    setvar(VAR_0x8004, 1)  // vertical pan
+	setvar(VAR_0x8005, 0)  // horizontal pan
+	setvar(VAR_0x8006, 2) // num shakes
+	setvar(VAR_0x8007, 3)  // shake delay
+	special(ShakeCamera)
+    waitstate
+    playse(SE_M_DIG)
+    setmetatile(29, 27, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(31, 27, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(30, 28, METATILE_Cave_IcebergFloor, FALSE)
+    special(DrawWholeMapView)
+    setvar(VAR_0x8004, 1)  // vertical pan
+	setvar(VAR_0x8005, 0)  // horizontal pan
+	setvar(VAR_0x8006, 2) // num shakes
+	setvar(VAR_0x8007, 3)  // shake delay
+	special(ShakeCamera)
+    waitstate
+    playse(SE_M_DIG)
+    setmetatile(29, 28, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(31, 28, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(30, 29, METATILE_Cave_IcebergFloor, FALSE)
+    special(DrawWholeMapView)
+    setvar(VAR_0x8004, 1)  // vertical pan
+	setvar(VAR_0x8005, 0)  // horizontal pan
+	setvar(VAR_0x8006, 2) // num shakes
+	setvar(VAR_0x8007, 3)  // shake delay
+	special(ShakeCamera)
+    waitstate
+    playse(SE_M_DIG)
+    setmetatile(29, 29, METATILE_Cave_IcebergFloor, FALSE)
+    setmetatile(31, 29, METATILE_Cave_IcebergFloor, FALSE)
+    special(DrawWholeMapView)
+    setvar(VAR_0x8004, 1)  // vertical pan
+	setvar(VAR_0x8005, 0)  // horizontal pan
+	setvar(VAR_0x8006, 2) // num shakes
+	setvar(VAR_0x8007, 3)  // shake delay
+	special(ShakeCamera)
+    waitstate
+    release
+}
+
+script Iceberg_1F_EventScript_WaddleDee
+{
+    lock
+    faceplayer
+    msgbox("Brrrr!!! It's even c-c-colder inside
+            than it was outside\.
+            
+            Everyone else I've seen here's huddling
+            up to keep each other warm\.
+            
+            They've been battling together too, so
+            be careful not to get outnumbered!")
+    release
+}
+
+script Iceberg_1F_EventScript_WaddleDee2
+{
+    lock
+    faceplayer
+    msgbox("I tried climbing this ledge, but it's
+            too tall for me to get over\.
+            
+            Am I supposed to get to the other side
+            from the floor above somehow?")
+    release
+}
+
+// Trainers
+
+script Iceberg_1F_EventScript_Trainer1
+{
+    trainerbattle_single(TRAINER_JODY, Iceberg_1F_Text_Trainer1Intro, Iceberg_1F_Text_Trainer1Defeated)
+    msgbox(Iceberg_1F_Text_Trainer1Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_1F_Text_Trainer1Intro
+{
+    "Oh! Another traveller! Alright, let's all
+    huddle together for warmth!"
+}
+
+text Iceberg_1F_Text_Trainer1Defeated
+{
+    "Oh\. leaving so soon?"
+}
+
+text Iceberg_1F_Text_Trainer1Post
+{
+    "This hat's cozy, but I don't feel like
+    it's enough to keep me warm."
+}
+
+script Iceberg_1F_EventScript_Trainer2
+{
+    trainerbattle_single(TRAINER_WENDY, Iceberg_1F_Text_Trainer2Intro, Iceberg_1F_Text_Trainer2Defeated)
+    msgbox(Iceberg_1F_Text_Trainer2Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_1F_Text_Trainer2Intro
+{
+    "Do you think a Helper battle will make
+    everything feel less cold?"
+}
+
+text Iceberg_1F_Text_Trainer2Defeated
+{
+    "I'm all fired up now!\. but I'm still
+    mostly cold!"
+}
+
+text Iceberg_1F_Text_Trainer2Post
+{
+    "Maybe I shouldn't complain too much.
+    There's Waddle Dees here wearing less!"
+}
+
+script Iceberg_1F_EventScript_Trainer3
+{
+    trainerbattle_double(TRAINER_KEIRA, Iceberg_1F_Text_Trainer3Intro, Iceberg_1F_Text_Trainer3Defeated, Generic_NotEnoughHelpers_Text)
+    msgbox(Iceberg_1F_Text_Trainer3Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_1F_Text_Trainer3Intro
+{
+    "Whoa! You came sliding by so fast it
+    startled me!"
+}
+
+text Iceberg_1F_Text_Trainer3Defeated
+{
+    "Phew, caught my breath."
+}
+
+text Iceberg_1F_Text_Trainer3Post
+{
+    "Hey, is sliding on the ice fun? I haven't
+    tried it, given that I'm flying and all."
+}
+
+script Iceberg_1F_EventScript_Partner3
+{
+    trainerbattle_single(TRAINER_KEIRA, Iceberg_1F_Text_Trainer3Intro, Iceberg_1F_Text_Trainer3Defeated)
+    msgbox(Iceberg_1F_Text_Partner3Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_1F_Text_Partner3Post
+{
+    "Oh, hi! Thanks for stopping and taking
+    the time to talk to me! You're so nice!"
+}
+
+script Iceberg_1F_EventScript_Trainer4
+{
+    trainerbattle_single(TRAINER_BROOKE_1, Iceberg_1F_Text_Trainer4Intro, Iceberg_1F_Text_Trainer4Defeated)
+    msgbox(Iceberg_1F_Text_Trainer4Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_1F_Text_Trainer4Intro
+{
+    "Huh? You're expecting me to battle
+    alongside the Waddle Dee next to me?
+    No way! I hate that guy!"
+}
+
+text Iceberg_1F_Text_Trainer4Defeated
+{
+    "Just thinking about them makes me mad\."
+}
+
+text Iceberg_1F_Text_Trainer4Post
+{
+    "I'm willing to put aside my grudge, ONLY
+    to huddle up and keep myself warm."
+}
+
+script Iceberg_1F_EventScript_Trainer5
+{
+    trainerbattle_single(TRAINER_JENNIFER, Iceberg_1F_Text_Trainer5Intro, Iceberg_1F_Text_Trainer5Defeated)
+    msgbox(Iceberg_1F_Text_Trainer5Post, MSGBOX_AUTOCLOSE)
+}
+
+text Iceberg_1F_Text_Trainer5Intro
+{
+    "I'm a bit of a lone Dee\. I prefer doing
+    things by myself."
+}
+
+text Iceberg_1F_Text_Trainer5Defeated
+{
+    "This loss is entirely my own\."
+}
+
+text Iceberg_1F_Text_Trainer5Post
+{
+    "Do I know the Waddle Dee next to me? No,
+    not really\."
+}

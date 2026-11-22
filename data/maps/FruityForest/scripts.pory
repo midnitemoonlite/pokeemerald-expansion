@@ -1,12 +1,26 @@
 raw `
 FruityForest_MapScripts::
+    map_script MAP_SCRIPT_ON_LOAD, FruityForest_OnLoad
 	map_script MAP_SCRIPT_ON_FRAME_TABLE, FruityForest_OnFrame
 	.byte 0
+
+FruityForest_OnLoad::
+	call_if_set FLAG_HIDE_FRUITY_FOREST_NPCS, FruityForest_EventScript_HideNPCs
+	end
 
 FruityForest_OnFrame::
 	map_script_2 VAR_FRUITY_FOREST_STATE, 0, FruityForest_EventScript_FirstEntrance
 	.2byte 0
 `
+
+script FruityForest_EventScript_HideNPCs
+{
+    if(var(VAR_FRUITY_FOREST_STATE) >= 3)
+    {
+        setflag(FLAG_HIDE_FRUITY_FOREST_BWD)
+    }
+}
+
 script FruityForest_EventScript_Trainer1
 {
     trainerbattle_single(TRAINER_GRUNT_AQUA_HIDEOUT_6, FruityForest_Text_Trainer1Intro, FruityForest_Text_Trainer1Defeated)
@@ -232,8 +246,36 @@ script FruityForest_EventScript_WaddleDee
 script FruityForest_EventScript_BandanaWaddleDee
 {
     lock
-    faceplayer
-    msgbox("{SPEAKER NAME_BANDANA}\.well, I didn't expect to run into you
+    if(var(VAR_FRUITY_FOREST_STATE) >= 3)
+    {
+        msgbox("{SPEAKER NAME_BANDANA}Hm\. looks like this path's a dead end.")
+        closemessage
+        faceplayer
+        delay(30)
+        msgbox("{SPEAKER NAME_BANDANA}Did you follow me all the way back here
+                just to try and tell me that? Gee\.
+                
+                Well, thanks, Kirby. I'll find my way
+                around from here, I promise.")
+        closemessage
+        getobjectfacingdirection(LOCALID_BWD_FOREST, VAR_TEMP_7)
+        if(var(VAR_TEMP_7) == DIR_EAST)
+        {
+            applymovement(LOCALID_BWD_FOREST, moves(walk_up, walk_right * 4, walk_up * 8))
+        }
+        else
+        {
+            applymovement(LOCALID_BWD_FOREST, moves(walk_right * 4, walk_up * 9))
+        }
+        waitmovement
+        removeobject(LOCALID_BWD_FOREST)
+        setvar(VAR_FRUITY_FOREST_STATE, 4)
+        setflag(FLAG_HIDE_FRUITY_FOREST_BWD)
+    }
+    else
+    {
+        faceplayer
+        msgbox("{SPEAKER NAME_BANDANA}\.well, I didn't expect to run into you
             again so soon, Kirby!
             
             Do you think you can go deeper into the
@@ -241,6 +283,7 @@ script FruityForest_EventScript_BandanaWaddleDee
             
             I'm watching the exit on this end just
             in case he comes this way\.")
+    }
     release
 }
 
@@ -356,11 +399,14 @@ script FruityForest_EventScript_PitchMama
                 
                 Well, for real now, catch you later!")
         closemessage()
-        applymovement(LOCALID_BWD_FOREST, moves(walk_up * 2, walk_left * 11))
+        applymovement(LOCALID_BWD_FOREST, moves(walk_up * 2, walk_right * 11))
         waitmovement()
         removeobject(LOCALID_BWD_FOREST)
-        setvar(VAR_FRUITY_FOREST_STATE, 3)
+        setobjectxyperm(LOCALID_BWD_FOREST, 35, 31)
+        clearflag(FLAG_HIDE_FRUITY_FOREST_BWD)
+        addobject(LOCALID_BWD_FOREST)
         setflag(FLAG_HIDE_FRUITY_FOREST_NPCS)
+        setvar(VAR_FRUITY_FOREST_STATE, 3)
     }
     else
     {

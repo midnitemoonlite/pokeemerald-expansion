@@ -350,9 +350,9 @@
 #define FLAG_RECEIVED_OLD_SEA_MAP            0x13C
 #define FLAG_RECEIVED_HEAVY_DUTY_BOOTS       0x13D // Blue Rest Area - Animal Waddle Dee who gives Heavy-Duty Boots
 #define FLAG_BLUE_REST_AREA_ROCK_SMASH       0x13E // Blue Rest Area - Permanently destroyed Star Block at Iceberg entrance
-#define FLAG_WONDER_CARD_UNUSED_3            0x13F // Unused
-#define FLAG_WONDER_CARD_UNUSED_4            0x140 // Unused
-#define FLAG_WONDER_CARD_UNUSED_5            0x141 // Unused
+#define FLAG_HIDE_FRUITY_FOREST_BWD          0x13F // Fruity Forest - Hide Bandana Waddle Dee
+#define FLAG_ICEBERG_HIT_BOMB_BLOCK          0x140 // Iceberg (1F) - Hit Bomb Block shortcut
+#define FLAG_WONDER_CARD_UNUSED_5            0x141 // Iceberg (B1F) - Ice Dragon
 #define FLAG_WONDER_CARD_UNUSED_6            0x142 // Unused
 #define FLAG_WONDER_CARD_UNUSED_7            0x143 // Unused
 #define FLAG_WONDER_CARD_UNUSED_8            0x144 // Unused
@@ -469,7 +469,7 @@
 #define FLAG_REGISTERED_WALLACE              (TRAINER_REGISTERED_FLAGS_START + REMATCH_WALLACE)
 
 #define FLAG_BOUGHT_PRANK                    0x1AA // Mallow Courtyard - Vendor in right room
-#define FLAG_FOUND_NAGO                    0x1AB // Mallow Castle - obtained Nago
+#define FLAG_FOUND_NAGO                      0x1AB // Mallow Castle - obtained Nago
 
 #define FLAG_DEFEATED_DEOXYS                 0x1AC
 #define FLAG_BATTLED_DEOXYS                  0x1AD
@@ -583,10 +583,10 @@
 #define FLAG_HIDDEN_ITEM_MT_PYRE_EXTERIOR_ULTRA_BALL         (FLAG_HIDDEN_ITEMS_START + 0x1D) // Ripple Field - Hidden Item 2
 #define FLAG_HIDDEN_ITEM_ROUTE_113_TM_DOUBLE_TEAM            (FLAG_HIDDEN_ITEMS_START + 0x1E) // Ripple Field - Hidden Item 3
 #define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_1_KEY             (FLAG_HIDDEN_ITEMS_START + 0x1F) // Blue Rest Area - Hidden Item 1
-#define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_2_KEY             (FLAG_HIDDEN_ITEMS_START + 0x20)
-#define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_4_KEY             (FLAG_HIDDEN_ITEMS_START + 0x21)
-#define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY             (FLAG_HIDDEN_ITEMS_START + 0x22)
-#define FLAG_HIDDEN_ITEM_SS_TIDAL_LOWER_DECK_LEFTOVERS       (FLAG_HIDDEN_ITEMS_START + 0x23)
+#define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_2_KEY             (FLAG_HIDDEN_ITEMS_START + 0x20) // Iceberg (1F) - Hidden Item 1
+#define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_4_KEY             (FLAG_HIDDEN_ITEMS_START + 0x21) // Iceberg (1F) - Hidden Item 2
+#define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY             (FLAG_HIDDEN_ITEMS_START + 0x22) // Iceberg (B1F) - Hidden Item 1
+#define FLAG_HIDDEN_ITEM_SS_TIDAL_LOWER_DECK_LEFTOVERS       (FLAG_HIDDEN_ITEMS_START + 0x23) // Iceberg (3F) - Hidden Item 1
 #define FLAG_HIDDEN_ITEM_UNDERWATER_124_CALCIUM              (FLAG_HIDDEN_ITEMS_START + 0x24)
 #define FLAG_HIDDEN_ITEM_ROUTE_104_POTION                    (FLAG_HIDDEN_ITEMS_START + 0x25)
 #define FLAG_HIDDEN_ITEM_UNDERWATER_124_HEART_SCALE_2        (FLAG_HIDDEN_ITEMS_START + 0x26)
@@ -1114,13 +1114,13 @@
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_HARBOR_MAIL                  0x425 // Ripple Field - Item 7
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_2_WAVE_MAIL                    0x426 // Blue Rest Area - Item 1
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_SHADOW_MAIL                  0x427 // Blue Rest Area - Item 2
-#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_WOOD_MAIL                    0x428
-#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_4_MECH_MAIL                    0x429
-#define FLAG_ITEM_ROUTE_124_YELLOW_SHARD                            0x42A
-#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_6_GLITTER_MAIL                 0x42B
-#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_7_TROPIC_MAIL                  0x42C
-#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_8_BEAD_MAIL                    0x42D
-#define FLAG_ITEM_JAGGED_PASS_BURN_HEAL                             0x42E
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_3_WOOD_MAIL                    0x428 // Iceberg (1F) - Item 1
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_4_MECH_MAIL                    0x429 // Iceberg (1F) - Item 2
+#define FLAG_ITEM_ROUTE_124_YELLOW_SHARD                            0x42A // Iceberg (2F) - Item 1
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_6_GLITTER_MAIL                 0x42B // Iceberg (2F) - Item 2
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_7_TROPIC_MAIL                  0x42C // Iceberg (2F) - Item 3
+#define FLAG_ITEM_TRICK_HOUSE_PUZZLE_8_BEAD_MAIL                    0x42D // Iceberg (3F) - Item 1
+#define FLAG_ITEM_JAGGED_PASS_BURN_HEAL                             0x42E // Iceberg (3F) - Item 2
 #define FLAG_ITEM_AQUA_HIDEOUT_B1F_MAX_ELIXIR                       0x42F
 #define FLAG_ITEM_AQUA_HIDEOUT_B2F_NEST_BALL                        0x430
 #define FLAG_ITEM_MT_PYRE_EXTERIOR_MAX_POTION                       0x431

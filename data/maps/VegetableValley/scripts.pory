@@ -17,6 +17,23 @@ script VegetableValley_EventScript_ForestSign
     closemessage
 }
 
+script VegetableValley_EventScript_Nurse
+{
+    lock
+    faceplayer
+    msgbox("It's easy to get lost in the forest
+            ahead. Are your Helpers rested?")
+    closemessage
+	fadescreenswapbuffers(FADE_TO_BLACK)
+	playfanfare(MUS_HEAL)
+	waitfanfare()
+	special(HealPlayerParty)
+	fadescreenswapbuffers(FADE_FROM_BLACK)
+    msgbox("There you go! You and your Helpers look
+            like they could take on anything now!")
+    release
+}
+
 script VegetableValley_EventScript_OpenHALRoom
 {
     setvar(VAR_TEMP_6, 86)
