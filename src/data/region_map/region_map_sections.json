@@ -490,7 +490,7 @@
     },
     {
       "id": "MAPSEC_ABANDONED_SHIP",
-      "name": "ABANDONED SHIP",
+      "name": "SUMMIT ARENA",
       "x": 6,
       "y": 14,
       "width": 1,
@@ -1718,6 +1718,10 @@
     {
       "id": "MAPSEC_ICEBERG",
       "name": "ICEBERG"
+    },
+    {
+      "id": "MAPSEC_SUMMIT_ARENA",
+      "name": "SUMMIT ARENA"
     }
   ]
 }

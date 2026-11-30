@@ -1,0 +1,181 @@
+raw `
+SummitArena_Center_MapScripts::
+    map_script MAP_SCRIPT_ON_TRANSITION, SummitArena_Center_OnTransition
+	map_script MAP_SCRIPT_ON_RESUME, CableClub_OnResume
+	.byte 0
+
+SummitArena_Center_OnTransition:
+	setrespawn HEAL_LOCATION_SUMMIT_ARENA
+	end
+`
+
+script SummitArena_Center_EventScript_Nurse
+{
+    setvar(VAR_0x800B, LOCALID_SUMMIT_ARENA_NURSE)
+	call(Common_EventScript_PkmnCenterNurse)
+	waitmessage
+	waitbuttonpress
+	release
+	end
+}
+
+script SummitArena_Center_EventScript_Conductor
+{
+    lock
+    faceplayer
+    msgbox("Everyone here is warming up until it's
+            time to taken on the Arena. Join us!")
+    release
+}
+
+script SummitArena_Center_EventScript_Fluff
+{
+    lock
+    msgbox("Alright, my beautiful new Helper! We're
+            gonna win this Arena together, okay?")
+    release
+}
+
+script SummitArena_Center_EventScript_Animal
+{
+    lock
+    msgbox("I'm, uh\. not really sure this plan will
+            work the way I thought anymore\.
+            
+            I-I mean! Yip!")
+    release
+}
+
+script SummitArena_Center_EventScript_Fairy1
+{
+    lock
+    faceplayer
+    msgbox("There was a scary bunch of knights who
+            landed here not too long ago\.
+            
+            Nobody stood a chance against them in
+            the Arena, but it wasn't fair at all.
+            
+            I mean, they didn't even use Helpers!
+            They just started fighting like they
+            were trying to scare people!")
+    release
+}
+
+script SummitArena_Center_EventScript_Fairy2
+{
+    lock
+    faceplayer
+    msgbox("Hey, here's a tip for you if you ever end
+            up in a battle against two leaders.
+            
+            If you try to take down one side first,
+            then you can have a 2-on-1 battle.
+            It'll give you a big advantage!")
+    release
+}
+
+script SummitArena_Center_EventScript_WaddleDee
+{
+    lock
+    faceplayer
+    msgbox("I want to return to my home in Waddle
+            Dee Town, but the guards down south
+            won't let me pass no matter what\.
+            
+            I hope the situation clears up soon.
+            What could have happened there?")
+    release
+}
+
+script SummitArena_Center_EventScript_Camper
+{
+    lock
+    faceplayer
+    if(!flag(FLAG_RECEIVED_TM_FLING))
+    {
+        msgbox("I wanted to do a snowball fight outside,
+                but everyone says it's too cold out\.
+                
+                I'm teaching my Helpers how to toss
+                things instead. Here, try it out!")
+        giveitem(ITEM_TM68)
+        setflag(FLAG_RECEIVED_TM_FLING)
+        msgbox("Fling is a move that changes based on
+            the item your Helper is holding.
+            
+            Don't worry, though! Your Helper will
+            pick the item back up after battle.")
+    }
+    else
+    {
+        msgbox("I'll have to choose the items my Helpers
+                hold a bit more wisely, now\.
+                
+                A snowball fight wouldn't be fair if
+                they pelted me with plates or berries.")
+    }
+    release
+}
+
+script SummitArena_Center_EventScript_TradeNPC
+{
+    lock
+    faceplayer
+    if(flag(FLAG_PACIFIDLOG_NPC_TRADE_COMPLETED))
+    {
+        msgbox("I found that Tootlebam flying high over
+                Dream Land, and it became my friend.
+                
+                I'm not sure where else you would go
+                to find one. I told you it's special!")
+    }
+    elif(!flag(FLAG_PACIFIDLOG_NPC_TRADE_COMPLETED))
+    {
+        ingame_trade(INGAME_TRADE_TOOTLEBAM, SummitArena_Center_TradeMessage, SummitArena_Center_DeclineScript, SummitArena_Center_WrongScript, SummitArena_Center_CompleteMessage)
+        setflag(FLAG_PACIFIDLOG_NPC_TRADE_COMPLETED)
+    }
+    release
+}
+
+text SummitArena_Center_TradeMessage
+{
+    "It's freezing here\. I wish I had a
+    Fire-type Helper to keep me warm!
+    
+    Hmm\. hey, could you trade me, say,
+    a Jungle Bomb? That'd be nice!
+    
+    And I'll trade you a rare Helper in
+    exchange: Tootlebam! Is that okay?"
+}
+
+script SummitArena_Center_DeclineScript
+{
+    msgbox("You'd really deny this poor defenseless
+            fairy a trade? No fair\.")
+    release
+}
+
+script SummitArena_Center_WrongScript
+{
+    msgbox("Huh? That's not a Jungle Bomb. I won't
+            trade for anything else!
+            
+            Jungle Bombs are the Helpers that look
+            like pineapples. Bring me one, please!")
+    release
+}
+
+text SummitArena_Center_CompleteMessage
+{
+    "Thank you! Now I'll be able to stay
+    nice and cozy in the frigid cold!
+    
+    Huh? You're wondering why I wouldn't
+    settle for any Fire-type Helper?
+    
+    It's because I thought it could carry
+    me around like a bomb! Doesn't it sound
+    like having your own personal sauna?"
+}

@@ -121,7 +121,7 @@ script CastleArena_Mart_EventScript_Move1
 {
     setvar(VAR_0x8005, MOVE_MYSTICAL_FIRE)
     special(BufferBattleFrontierTutorMoveName)
-    checkmoney(1000)
+    checkmoney(1500)
     if(!var(VAR_RESULT))
     {
         goto(MoveTutor_EventScript_CantAfford)
@@ -133,7 +133,7 @@ script CastleArena_Mart_EventScript_Move2
 {
     setvar(VAR_0x8005, MOVE_POISON_TAIL)
     special(BufferBattleFrontierTutorMoveName)
-    checkmoney(1000)
+    checkmoney(1500)
     if(!var(VAR_RESULT))
     {
         goto(MoveTutor_EventScript_CantAfford)
@@ -145,7 +145,7 @@ script CastleArena_Mart_EventScript_Move3
 {
     setvar(VAR_0x8005, MOVE_STOMPING_TANTRUM)
     special(BufferBattleFrontierTutorMoveName)
-    checkmoney(1000)
+    checkmoney(1500)
     if(!var(VAR_RESULT))
     {
         goto(MoveTutor_EventScript_CantAfford)
@@ -157,7 +157,7 @@ script CastleArena_Mart_EventScript_Move4
 {
     setvar(VAR_0x8005, MOVE_PAYBACK)
     special(BufferBattleFrontierTutorMoveName)
-    checkmoney(1000)
+    checkmoney(1500)
     if(!var(VAR_RESULT))
     {
         goto(MoveTutor_EventScript_CantAfford)
@@ -169,7 +169,7 @@ script CastleArena_Mart_EventScript_Move5
 {
     setvar(VAR_0x8005, MOVE_HELPING_HAND)
     special(BufferBattleFrontierTutorMoveName)
-    checkmoney(1000)
+    checkmoney(1500)
     if(!var(VAR_RESULT))
     {
         goto(MoveTutor_EventScript_CantAfford)

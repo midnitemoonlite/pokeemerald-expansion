@@ -852,7 +852,7 @@ CastleArena_EventScript_GrandFinals_9:
 # 740 "data/maps/CastleArena/scripts.pory"
 	closemessage
 # 741 "data/maps/CastleArena/scripts.pory"
-	applymovement LOCALID_ARENA_COMMENTATOR, CastleArena_EventScript_GrandFinals_Movement_5
+	applymovement LOCALID_CASTLE_COMMENTATOR, CastleArena_EventScript_GrandFinals_Movement_5
 # 742 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_GrandFinals_Text_5
 # 746 "data/maps/CastleArena/scripts.pory"
@@ -1166,272 +1166,274 @@ CastleArena_EventScript_Victory::
 # 931 "data/maps/CastleArena/scripts.pory"
 	removeobject LOCALID_NAGO
 # 932 "data/maps/CastleArena/scripts.pory"
-	setobjectxyperm LOCALID_NAGO, 21, 28
+	clearflag FLAG_FOUND_NAGO
 # 933 "data/maps/CastleArena/scripts.pory"
-	addobject LOCALID_NAGO
+	setobjectxyperm LOCALID_NAGO, 21, 28
 # 934 "data/maps/CastleArena/scripts.pory"
+	addobject LOCALID_NAGO
+# 935 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 
 CastleArena_EventScript_Youngster::
-# 964 "data/maps/CastleArena/scripts.pory"
-	lock
 # 965 "data/maps/CastleArena/scripts.pory"
-	faceplayer
+	lock
 # 966 "data/maps/CastleArena/scripts.pory"
+	faceplayer
+# 967 "data/maps/CastleArena/scripts.pory"
 	goto_if_set FLAG_BADGE03_GET, CastleArena_EventScript_Youngster_2
-# 976 "data/maps/CastleArena/scripts.pory"
+# 977 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Youngster_Text_1
 CastleArena_EventScript_Youngster_1:
-# 982 "data/maps/CastleArena/scripts.pory"
+# 983 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_Youngster_2:
-# 968 "data/maps/CastleArena/scripts.pory"
+# 969 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Youngster_Text_0
 	goto CastleArena_EventScript_Youngster_1
 
 
 CastleArena_EventScript_Lumberjack::
-# 987 "data/maps/CastleArena/scripts.pory"
-	lock
 # 988 "data/maps/CastleArena/scripts.pory"
-	faceplayer
+	lock
 # 989 "data/maps/CastleArena/scripts.pory"
+	faceplayer
+# 990 "data/maps/CastleArena/scripts.pory"
 	goto_if_set FLAG_BADGE03_GET, CastleArena_EventScript_Lumberjack_2
-# 1000 "data/maps/CastleArena/scripts.pory"
+# 1001 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Lumberjack_Text_1
 CastleArena_EventScript_Lumberjack_1:
-# 1007 "data/maps/CastleArena/scripts.pory"
+# 1008 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_Lumberjack_2:
-# 991 "data/maps/CastleArena/scripts.pory"
+# 992 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Lumberjack_Text_0
 	goto CastleArena_EventScript_Lumberjack_1
 
 
 CastleArena_EventScript_Conductor::
-# 1012 "data/maps/CastleArena/scripts.pory"
-	lock
 # 1013 "data/maps/CastleArena/scripts.pory"
-	faceplayer
+	lock
 # 1014 "data/maps/CastleArena/scripts.pory"
+	faceplayer
+# 1015 "data/maps/CastleArena/scripts.pory"
 	goto_if_set FLAG_BADGE03_GET, CastleArena_EventScript_Conductor_2
-# 1027 "data/maps/CastleArena/scripts.pory"
+# 1028 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Conductor_Text_1
 CastleArena_EventScript_Conductor_1:
-# 1034 "data/maps/CastleArena/scripts.pory"
+# 1035 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_Conductor_2:
-# 1016 "data/maps/CastleArena/scripts.pory"
+# 1017 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Conductor_Text_0
 	goto CastleArena_EventScript_Conductor_1
 
 
 CastleArena_EventScript_ShortcutGuide::
-# 1039 "data/maps/CastleArena/scripts.pory"
-	lock
 # 1040 "data/maps/CastleArena/scripts.pory"
-	faceplayer
+	lock
 # 1041 "data/maps/CastleArena/scripts.pory"
+	faceplayer
+# 1042 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_ShortcutGuide_Text_0
-# 1043 "data/maps/CastleArena/scripts.pory"
+# 1044 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 
 CastleArena_EventScript_Wintry::
-# 1048 "data/maps/CastleArena/scripts.pory"
-	lock
 # 1049 "data/maps/CastleArena/scripts.pory"
+	lock
+# 1050 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Wintry_Text_0
-# 1053 "data/maps/CastleArena/scripts.pory"
+# 1054 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 
 CastleArena_EventScript_WaddleDee::
-# 1058 "data/maps/CastleArena/scripts.pory"
-	lock
 # 1059 "data/maps/CastleArena/scripts.pory"
-	faceplayer
+	lock
 # 1060 "data/maps/CastleArena/scripts.pory"
+	faceplayer
+# 1061 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_WaddleDee_Text_0
-# 1067 "data/maps/CastleArena/scripts.pory"
+# 1068 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 
 CastleArena_EventScript_Cafe::
-# 1072 "data/maps/CastleArena/scripts.pory"
-	lock
 # 1073 "data/maps/CastleArena/scripts.pory"
-	faceplayer
+	lock
 # 1074 "data/maps/CastleArena/scripts.pory"
+	faceplayer
+# 1075 "data/maps/CastleArena/scripts.pory"
 	goto_if_unset FLAG_BADGE03_GET, CastleArena_EventScript_Cafe_2
-# 1080 "data/maps/CastleArena/scripts.pory"
+# 1081 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_Text_CafeWin
 CastleArena_EventScript_Cafe_1:
-# 1082 "data/maps/CastleArena/scripts.pory"
+# 1083 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_Cafe_2:
-# 1076 "data/maps/CastleArena/scripts.pory"
+# 1077 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_Text_Cafe
 	goto CastleArena_EventScript_Cafe_1
 
 
 CastleArena_EventScript_Socialite::
-# 1087 "data/maps/CastleArena/scripts.pory"
-	lock
 # 1088 "data/maps/CastleArena/scripts.pory"
-	faceplayer
+	lock
 # 1089 "data/maps/CastleArena/scripts.pory"
+	faceplayer
+# 1090 "data/maps/CastleArena/scripts.pory"
 	goto_if_unset FLAG_BADGE03_GET, CastleArena_EventScript_Socialite_2
-# 1095 "data/maps/CastleArena/scripts.pory"
+# 1096 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_Text_SocialiteWin
 CastleArena_EventScript_Socialite_1:
-# 1097 "data/maps/CastleArena/scripts.pory"
+# 1098 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_Socialite_2:
-# 1091 "data/maps/CastleArena/scripts.pory"
+# 1092 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_Text_Socialite
 	goto CastleArena_EventScript_Socialite_1
 
 
 CastleArena_EventScript_TalkToCrowd1::
-# 1102 "data/maps/CastleArena/scripts.pory"
-	lockall
 # 1103 "data/maps/CastleArena/scripts.pory"
-	turnobject LOCALID_CASTLE_CROWD_1, DIR_EAST
+	lockall
 # 1104 "data/maps/CastleArena/scripts.pory"
+	turnobject LOCALID_CASTLE_CROWD_1, DIR_EAST
+# 1105 "data/maps/CastleArena/scripts.pory"
 	goto_if_unset FLAG_BADGE03_GET, CastleArena_EventScript_TalkToCrowd1_2
-# 1110 "data/maps/CastleArena/scripts.pory"
+# 1111 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_Text_CafeWin
 CastleArena_EventScript_TalkToCrowd1_1:
-# 1112 "data/maps/CastleArena/scripts.pory"
+# 1113 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_TalkToCrowd1_2:
-# 1106 "data/maps/CastleArena/scripts.pory"
+# 1107 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_Text_Cafe
 	goto CastleArena_EventScript_TalkToCrowd1_1
 
 
 CastleArena_EventScript_TalkToCrowd2::
-# 1117 "data/maps/CastleArena/scripts.pory"
-	lockall
 # 1118 "data/maps/CastleArena/scripts.pory"
-	turnobject LOCALID_CASTLE_CROWD_2, DIR_WEST
+	lockall
 # 1119 "data/maps/CastleArena/scripts.pory"
+	turnobject LOCALID_CASTLE_CROWD_2, DIR_WEST
+# 1120 "data/maps/CastleArena/scripts.pory"
 	goto_if_unset FLAG_BADGE03_GET, CastleArena_EventScript_TalkToCrowd2_2
-# 1125 "data/maps/CastleArena/scripts.pory"
+# 1126 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_Text_SocialiteWin
 CastleArena_EventScript_TalkToCrowd2_1:
-# 1127 "data/maps/CastleArena/scripts.pory"
+# 1128 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_TalkToCrowd2_2:
-# 1121 "data/maps/CastleArena/scripts.pory"
+# 1122 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_Text_Socialite
 	goto CastleArena_EventScript_TalkToCrowd2_1
 
 
 CastleArena_EventScript_TalkToVCrowd1::
-# 1132 "data/maps/CastleArena/scripts.pory"
-	lockall
 # 1133 "data/maps/CastleArena/scripts.pory"
-	turnvobject 0, DIR_SOUTH
+	lockall
 # 1134 "data/maps/CastleArena/scripts.pory"
+	turnvobject 0, DIR_SOUTH
+# 1135 "data/maps/CastleArena/scripts.pory"
 	goto_if_unset FLAG_BADGE03_GET, CastleArena_EventScript_TalkToVCrowd1_2
-# 1144 "data/maps/CastleArena/scripts.pory"
+# 1145 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_TalkToVCrowd1_Text_1
 CastleArena_EventScript_TalkToVCrowd1_1:
-# 1150 "data/maps/CastleArena/scripts.pory"
+# 1151 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_TalkToVCrowd1_2:
-# 1136 "data/maps/CastleArena/scripts.pory"
+# 1137 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_TalkToVCrowd1_Text_0
 	goto CastleArena_EventScript_TalkToVCrowd1_1
 
 
 CastleArena_EventScript_TalkToVCrowd2::
-# 1155 "data/maps/CastleArena/scripts.pory"
-	lockall
 # 1156 "data/maps/CastleArena/scripts.pory"
-	turnvobject 1, DIR_SOUTH
+	lockall
 # 1157 "data/maps/CastleArena/scripts.pory"
+	turnvobject 1, DIR_SOUTH
+# 1158 "data/maps/CastleArena/scripts.pory"
 	goto_if_unset FLAG_BADGE03_GET, CastleArena_EventScript_TalkToVCrowd2_2
-# 1170 "data/maps/CastleArena/scripts.pory"
+# 1171 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_TalkToVCrowd2_Text_1
 CastleArena_EventScript_TalkToVCrowd2_1:
-# 1182 "data/maps/CastleArena/scripts.pory"
+# 1183 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_TalkToVCrowd2_2:
-# 1159 "data/maps/CastleArena/scripts.pory"
+# 1160 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_TalkToVCrowd2_Text_0
 	goto CastleArena_EventScript_TalkToVCrowd2_1
 
 
 CastleArena_EventScript_TalkToVCrowd3::
-# 1187 "data/maps/CastleArena/scripts.pory"
-	lockall
 # 1188 "data/maps/CastleArena/scripts.pory"
-	turnvobject 2, DIR_SOUTH
+	lockall
 # 1189 "data/maps/CastleArena/scripts.pory"
+	turnvobject 2, DIR_SOUTH
+# 1190 "data/maps/CastleArena/scripts.pory"
 	goto_if_unset FLAG_BADGE03_GET, CastleArena_EventScript_TalkToVCrowd3_2
-# 1199 "data/maps/CastleArena/scripts.pory"
+# 1200 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_TalkToVCrowd3_Text_1
 CastleArena_EventScript_TalkToVCrowd3_1:
-# 1202 "data/maps/CastleArena/scripts.pory"
+# 1203 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_TalkToVCrowd3_2:
-# 1191 "data/maps/CastleArena/scripts.pory"
+# 1192 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_TalkToVCrowd3_Text_0
 	goto CastleArena_EventScript_TalkToVCrowd3_1
 
 
 CastleArena_EventScript_Soldier::
-# 1244 "data/maps/CastleArena/scripts.pory"
-	lock
 # 1245 "data/maps/CastleArena/scripts.pory"
-	faceplayer
+	lock
 # 1246 "data/maps/CastleArena/scripts.pory"
+	faceplayer
+# 1247 "data/maps/CastleArena/scripts.pory"
 	goto_if_set FLAG_BADGE03_GET, CastleArena_EventScript_Soldier_2
-# 1263 "data/maps/CastleArena/scripts.pory"
+# 1264 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Soldier_Text_1
 CastleArena_EventScript_Soldier_1:
-# 1269 "data/maps/CastleArena/scripts.pory"
+# 1270 "data/maps/CastleArena/scripts.pory"
 	release
 	return
 
 CastleArena_EventScript_Soldier_2:
-# 1248 "data/maps/CastleArena/scripts.pory"
+# 1249 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Soldier_Text_0
 	goto CastleArena_EventScript_Soldier_1
 
 
 CastleArena_EventScript_Sign::
-# 1276 "data/maps/CastleArena/scripts.pory"
+# 1277 "data/maps/CastleArena/scripts.pory"
 	msgbox CastleArena_EventScript_Sign_Text_0, MSGBOX_SIGN
-# 1278 "data/maps/CastleArena/scripts.pory"
+# 1279 "data/maps/CastleArena/scripts.pory"
 	closemessage
 	return
 
@@ -2622,7 +2624,7 @@ CastleArena_EventScript_GrandFinals_Text_5:
 CastleArena_EventScript_GrandFinals_Text_6:
 # 756 "data/maps/CastleArena/scripts.pory"
 	.string "Folks… the battle of bonds has ended…\n"
-	.string "The winner of this Castle Arena clash…\p"
+	.string "Our brand-new Castle Arena champion…\p"
 	.string "It's the pink puffball himself!\n"
 	.string "KIRBY WINS!$"
 
@@ -2703,21 +2705,21 @@ CastleArena_EventScript_Victory_Text_3:
 	.string "We'll strike up a little deal!$"
 
 CastleArena_EventScript_Youngster_Text_0:
-# 968 "data/maps/CastleArena/scripts.pory"
+# 969 "data/maps/CastleArena/scripts.pory"
 	.string "Wow, your Helpers must have been really\n"
 	.string "good to win at the Arena here!\p"
 	.string "I'm so inspired! I'm gonna go out and\n"
 	.string "try to befriend ones just like yours!$"
 
 CastleArena_EventScript_Youngster_Text_1:
-# 976 "data/maps/CastleArena/scripts.pory"
+# 977 "data/maps/CastleArena/scripts.pory"
 	.string "Is there any type of Helper that's good\n"
 	.string "against Ice, Fire, and Electric…?\p"
 	.string "Hmm… I'm not sure my team is diverse\n"
 	.string "enough for the job here…$"
 
 CastleArena_EventScript_Lumberjack_Text_0:
-# 991 "data/maps/CastleArena/scripts.pory"
+# 992 "data/maps/CastleArena/scripts.pory"
 	.string "It's really something how well those\n"
 	.string "girls work together in battle, huh?\p"
 	.string "Maybe I should be taking a closer listen\n"
@@ -2725,7 +2727,7 @@ CastleArena_EventScript_Lumberjack_Text_0:
 	.string "bringing us closer to paradise.$"
 
 CastleArena_EventScript_Lumberjack_Text_1:
-# 1000 "data/maps/CastleArena/scripts.pory"
+# 1001 "data/maps/CastleArena/scripts.pory"
 	.string "My Sandran and Digguh can hold their\n"
 	.string "own against the red and yellow girls…\p"
 	.string "But my luck usually leads me to get\n"
@@ -2733,7 +2735,7 @@ CastleArena_EventScript_Lumberjack_Text_1:
 	.string "Her team beats mine so easily!$"
 
 CastleArena_EventScript_Conductor_Text_0:
-# 1016 "data/maps/CastleArena/scripts.pory"
+# 1017 "data/maps/CastleArena/scripts.pory"
 	.string "You actually made it, huh? I guess this\n"
 	.string "Arena wasn't so unwinnable after all.\p"
 	.string "I shouldn't have let my worries stop\n"
@@ -2742,7 +2744,7 @@ CastleArena_EventScript_Conductor_Text_0:
 	.string "the Great King wanted us to take away?$"
 
 CastleArena_EventScript_Conductor_Text_1:
-# 1027 "data/maps/CastleArena/scripts.pory"
+# 1028 "data/maps/CastleArena/scripts.pory"
 	.string "There's a whole lot of hubbub about\n"
 	.string "this Arena being unwinnable.\p"
 	.string "Did I choose the wrong Arena to visit\n"
@@ -2750,18 +2752,18 @@ CastleArena_EventScript_Conductor_Text_1:
 	.string "the Icecap Arena instead…$"
 
 CastleArena_EventScript_ShortcutGuide_Text_0:
-# 1041 "data/maps/CastleArena/scripts.pory"
+# 1042 "data/maps/CastleArena/scripts.pory"
 	.string "If you need to leave back to the\n"
 	.string "courtyard, this path's a shortcut.$"
 
 CastleArena_EventScript_Wintry_Text_0:
-# 1049 "data/maps/CastleArena/scripts.pory"
+# 1050 "data/maps/CastleArena/scripts.pory"
 	.string "Wow! I can see my friend at the top of\n"
 	.string "the Icecap Arena all the way from here!\p"
 	.string "Heeeeeeey!!! Helloooooooooo!!!!!$"
 
 CastleArena_EventScript_WaddleDee_Text_0:
-# 1060 "data/maps/CastleArena/scripts.pory"
+# 1061 "data/maps/CastleArena/scripts.pory"
 	.string "I wonder whether the competitors who\n"
 	.string "won their Brooch here before that trio\l"
 	.string "showed up could have beat them?\p"
@@ -2770,21 +2772,21 @@ CastleArena_EventScript_WaddleDee_Text_0:
 	.string "Waddle Dee, and some artist girl…$"
 
 CastleArena_EventScript_TalkToVCrowd1_Text_0:
-# 1136 "data/maps/CastleArena/scripts.pory"
+# 1137 "data/maps/CastleArena/scripts.pory"
 	.string "I can't get enough of seeing Francisca\n"
 	.string "freeze her opponent's Helpers!\p"
 	.string "Being frozen sounds like so much fun…\n"
 	.string "Oh, Francisca, please let it be me next!$"
 
 CastleArena_EventScript_TalkToVCrowd1_Text_1:
-# 1144 "data/maps/CastleArena/scripts.pory"
+# 1145 "data/maps/CastleArena/scripts.pory"
 	.string "What? You managed to defeat the\n"
 	.string "wonderful Francisca? How could you!?\p"
 	.string "Oooh… this burning feeling in my heart…\n"
 	.string "is this what Flamberge always feels!?$"
 
 CastleArena_EventScript_TalkToVCrowd2_Text_0:
-# 1159 "data/maps/CastleArena/scripts.pory"
+# 1160 "data/maps/CastleArena/scripts.pory"
 	.string "My pals here are real big fans of\n"
 	.string "Francisca and Flamberge, so you'd think\l"
 	.string "you'd know what to expect from me.\p"
@@ -2793,7 +2795,7 @@ CastleArena_EventScript_TalkToVCrowd2_Text_0:
 	.string "whose name I can't even remember!$"
 
 CastleArena_EventScript_TalkToVCrowd2_Text_1:
-# 1170 "data/maps/CastleArena/scripts.pory"
+# 1171 "data/maps/CastleArena/scripts.pory"
 	.string "Whoa, you must be pretty talented if\n"
 	.string "you managed to beat… uhh…\p"
 	.string "Hold on, it's coming to me…\p"
@@ -2803,19 +2805,19 @@ CastleArena_EventScript_TalkToVCrowd2_Text_1:
 	.string "good job winning against her.$"
 
 CastleArena_EventScript_TalkToVCrowd3_Text_0:
-# 1191 "data/maps/CastleArena/scripts.pory"
+# 1192 "data/maps/CastleArena/scripts.pory"
 	.string "I think Flamberge puts up the best\n"
 	.string "performance of the three mage sisters.\p"
 	.string "I'd be okay watching her battle over\n"
 	.string "and over if nobody could defeat her…$"
 
 CastleArena_EventScript_TalkToVCrowd3_Text_1:
-# 1199 "data/maps/CastleArena/scripts.pory"
+# 1200 "data/maps/CastleArena/scripts.pory"
 	.string "No way… you managed to defeat\n"
 	.string "Flamberge? Who even are you?$"
 
 CastleArena_EventScript_Soldier_Text_0:
-# 1248 "data/maps/CastleArena/scripts.pory"
+# 1249 "data/maps/CastleArena/scripts.pory"
 	.string "Seems like those girls are ready to move\n"
 	.string "on elsewhere after you defeated them.\p"
 	.string "It's a good thing that challengers will\n"
@@ -2827,44 +2829,44 @@ CastleArena_EventScript_Soldier_Text_0:
 	.string "For now, keep doing your best, alright?$"
 
 CastleArena_EventScript_Soldier_Text_1:
-# 1263 "data/maps/CastleArena/scripts.pory"
+# 1264 "data/maps/CastleArena/scripts.pory"
 	.string "I'm keeping an eye on things here to see\n"
 	.string "just how unbeatable that trio really is.\p"
 	.string "It would be a problem if nobody could\n"
 	.string "win the Royal Royal because of them…$"
 
 CastleArena_EventScript_Sign_Text_0:
-# 1276 "data/maps/CastleArena/scripts.pory"
+# 1277 "data/maps/CastleArena/scripts.pory"
 	.string "Newly-opened: CASTLE ARENA\n"
 	.string "Conquer it and win the Castle Brooch!$"
 
 CastleArena_Text_Francisca::
-# 937 "data/maps/CastleArena/scripts.pory"
+# 938 "data/maps/CastleArena/scripts.pory"
 	.string "My, my… you and your Helpers are in top\n"
 	.string "form as always. How divine…$"
 
 CastleArena_Text_Flamberge::
-# 943 "data/maps/CastleArena/scripts.pory"
+# 944 "data/maps/CastleArena/scripts.pory"
 	.string "Jamblasted… JAMBLASTED!$"
 
 CastleArena_Text_ZanPartizanne::
-# 948 "data/maps/CastleArena/scripts.pory"
+# 949 "data/maps/CastleArena/scripts.pory"
 	.string "Janno… it can't be… are we really still\n"
 	.string "unable to overcome you?$"
 
 CastleArena_Text_Nago::
-# 954 "data/maps/CastleArena/scripts.pory"
+# 955 "data/maps/CastleArena/scripts.pory"
 	.string "There's no doubt about it. Your Helpers\n"
 	.string "are the real deal, mrrow!$"
 
 CastleArena_Text_Cafe::
-# 1205 "data/maps/CastleArena/scripts.pory"
+# 1206 "data/maps/CastleArena/scripts.pory"
 	.string "Arena seats seem like the perfect place\n"
 	.string "to sell snacks to hungry customers, so\l"
 	.string "I'm setting up a little food stand here!$"
 
 CastleArena_Text_CafeWin::
-# 1212 "data/maps/CastleArena/scripts.pory"
+# 1213 "data/maps/CastleArena/scripts.pory"
 	.string "That was some seriously incredible\n"
 	.string "Helper battling skill! Great work!\p"
 	.string "With hot shots like you, I bet this\n"
@@ -2872,7 +2874,7 @@ CastleArena_Text_CafeWin::
 	.string "and then I'll be busy, busy, busy!$"
 
 CastleArena_Text_Socialite::
-# 1222 "data/maps/CastleArena/scripts.pory"
+# 1223 "data/maps/CastleArena/scripts.pory"
 	.string "It's easy to see the results coming\n"
 	.string "when one group of competitors keep\l"
 	.string "dominating every single tournament.\p"
@@ -2880,7 +2882,7 @@ CastleArena_Text_Socialite::
 	.string "into this Arena, I wonder?$"
 
 CastleArena_Text_SocialiteWin::
-# 1232 "data/maps/CastleArena/scripts.pory"
+# 1233 "data/maps/CastleArena/scripts.pory"
 	.string "Bravo! You and your Helpers were really\n"
 	.string "something else!\p"
 	.string "Knowing there are strong competitors\n"

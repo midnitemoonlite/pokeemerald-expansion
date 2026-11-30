@@ -1,0 +1,1514 @@
+raw `
+SummitArena_MapScripts::
+    map_script MAP_SCRIPT_ON_FRAME_TABLE, SummitArena_OnFrame
+	.byte 0
+    
+SummitArena_OnFrame::
+	map_script_2 VAR_SUMMIT_ARENA_STATE, 0, SummitArena_EventScript_FirstEntrance
+	.2byte 0
+`
+
+script SummitArena_EventScript_FirstEntrance
+{
+    lockall
+    removeobject(LOCALID_ADELEINE)
+    removeobject(LOCALID_RIBBON)
+    setobjectxyperm(LOCALID_ADELEINE, 20, 18)
+    setobjectxyperm(LOCALID_RIBBON, 20, 18)
+    addobject(LOCALID_ADELEINE)
+    addobject(LOCALID_RIBBON)
+    applymovement(LOCALID_RIBBON, moves(walk_down * 3))
+    waitmovement
+    playse(SE_PIN)
+    applymovement(LOCALID_RIBBON, Common_Movement_ExclamationMark)
+    waitmovement
+    waitse
+    msgbox("{SPEAKER NAME_RIBBON}No way! Is that\.")
+    closemessage
+    applymovement(LOCALID_PLAYER, moves(face_up, delay_16, delay_8, face_left, delay_16, delay_8, face_down, delay_16, delay_8, face_right, delay_16, delay_8, face_up))
+    applymovement(LOCALID_RIBBON, moves(walk_fast_down * 2, walk_fast_left, walk_fast_down * 2, walk_fast_right * 2, walk_fast_up * 2, walk_fast_left * 2, walk_fast_down * 2, walk_fast_right * 2, walk_fast_up * 2, walk_fast_left, face_down))
+    waitmovement
+    playse(SE_LEDGE)
+    applymovement(LOCALID_RIBBON, moves(jump_in_place_down))
+    waitmovement
+    msgbox("{SPEAKER NAME_RIBBON}Kirbyyy! It's you! I'm so happy to see
+            you!")
+    closemessage
+    applymovement(LOCALID_RIBBON, moves(walk_in_place_up))
+    waitmovement
+    msgbox("{SPEAKER NAME_RIBBON}Adeleineeeee! Look! Kirby's here!")
+    closemessage
+    applymovement(LOCALID_ADELEINE, moves(walk_down * 4))
+    waitmovement
+    applymovement(LOCALID_ADELEINE, moves(walk_down))
+    applymovement(LOCALID_RIBBON, moves(walk_fast_right, walk_fast_down, face_left))
+    waitmovement
+    msgbox("{SPEAKER NAME_ADELEINE}Hey, Kirbs! It's been a while, huh?
+            I was wondering if I'd ever run into you.
+            
+            Did you come up here because you're
+            competing in the Royal Royale too?
+            I mean, why else would you, right?
+            
+            When I heard the news, I had to call up
+            Riri and let her know about it. Turns out
+            she came with a whole flock of fairies!
+            
+            We've all been having a blast playing
+            Mr. Dedede's game. Say, how's he doing?")
+    closemessage
+    applymovement(LOCALID_PLAYER, moves(walk_in_place_up * 3))
+    waitmovement
+    msgbox("{SPEAKER NAME_ADELEINE}Yeah, that sounds like him alright. I
+            dunno what's got him all secretive\.
+
+            But hey, even if he tries to act all
+            tough, he's a big softie underneath.
+
+            I'm sure the bossman'll loosen up if
+            you keep badgering him enough, haha!
+
+            Anyways, I've gotta run and get ready
+            for the next Arena tournament.
+
+            I have a feeling we'll be seeing each
+            other on opposite ends soon, Kirbs!")
+    closemessage
+    applymovement(LOCALID_ADELEINE, moves(walk_up * 8, walk_right * 3, face_left))
+    applymovement(LOCALID_RIBBON, moves(walk_up * 4, delay_16, face_down, delay_16, face_up, delay_16, walk_fast_left, walk_fast_down * 3))
+    waitmovement
+    playse(SE_PIN)
+    applymovement(LOCALID_RIBBON, moves(emote_heart, delay_16, delay_16, delay_16, delay_8, delay_4, walk_fast_up * 8, walk_fast_right * 2))
+    waitmovement
+    setobjectxyperm(LOCALID_ADELEINE, 23, 15)
+    setobjectxyperm(LOCALID_RIBBON, 22, 15)
+    setvar(VAR_SUMMIT_ARENA_STATE, 1)
+    releaseall
+}
+
+script SummitArena_EventScript_Sign
+{
+    msgbox("Newly-opened: SUMMIT ARENA
+            Conquer it and win the Summit Brooch!", MSGBOX_SIGN)
+    closemessage
+}
+
+script SummitArena_EventScript_IcebergSign
+{
+    msgbox("Now approaching: ICEBERG
+            Watch your footing on the icy floor.", MSGBOX_SIGN)
+    closemessage
+}
+
+script SummitArena_EventScript_Adeleine
+{
+    lock
+    faceplayer
+    if(flag(FLAG_BADGE04_GET))
+    {
+        if(flag(FLAG_RECEIVED_TM_AERIAL_ACE))
+        {
+            msgbox("{SPEAKER NAME_ADELEINE}It's a shame Mr. Dedede isn't here. It'd
+                    be nice to have a big reunion, y'know?
+                    
+                    I'm not too worried about him, honestly.
+                    Even if he acts all stuffy, I know his
+                    heart is usually in the right place.
+                    
+                    Anyways, I'm sure I'll see him once I get
+                    all my Brooches. He better watch out!")
+        }
+        else
+        {
+            msgbox("{SPEAKER NAME_ADELEINE}There you are! Congrats again! Guess
+                    I'll need to do a runback for my Brooch.
+                    
+                    Now, I'm probably not doing myself any
+                    favors helping out my competition, but\.
+                    we're all friends here, so take this!")
+            setspeaker(NULL)
+            giveitem(ITEM_TM100)
+            setflag(FLAG_RECEIVED_TM_AERIAL_ACE)
+            msgbox("{SPEAKER NAME_ADELEINE}That's the TM for Charm. It'll cut the
+                    target's Attack in half when you use it.
+                    
+                    Don't you think it's the perfect move
+                    for a real charmer like me? Ahaha!")
+        }
+    }
+    else
+    {
+        msgbox("{SPEAKER NAME_ADELEINE}Whatcha doing there, Kirbs? Trying to
+                sneak in on our secret strategy talk?
+                
+                Haha, just playing with you! I hope
+                you're getting ready for the Arena too.
+                
+                I know you're a toughie, but Riri and
+                I are no slouches either. I want us to
+                have a battle that we'll never forget!")
+    }
+    release
+}
+
+script SummitArena_EventScript_Ribbon
+{
+    lock
+    faceplayer
+    if(flag(FLAG_BADGE04_GET))
+    {
+        if(flag(FLAG_RECEIVED_TM_CALM_MIND))
+        {
+            msgbox("{SPEAKER NAME_RIBBON}Kirby\. it won't be too long before we
+                    get to see each other again, will it?
+                    
+                    Ripple Star is so far away\. I wish it
+                    was easier to visit you here.
+                    
+                    Still, I'm really grateful that the
+                    opportunity presented itself, even if
+                    we had to compete against each other.
+                    
+                    I'll have to thank King Dedede for the
+                    wonderful event that he's put on.
+                    
+                    Bringing so many people closer together
+                    is a really special thing, in my eyes\.")
+        }
+        else
+        {
+            msgbox("{SPEAKER NAME_RIBBON}Oh\. I'm sorry you had to see me like
+                    that, Kirby. I'm okay, I promise!
+                    
+                    You're as strong and kind as ever\.
+                    I should reward you for that.")
+            setspeaker(NULL)
+            giveitem(ITEM_TM97)
+            setflag(FLAG_RECEIVED_TM_CALM_MIND)
+            msgbox("{SPEAKER NAME_RIBBON}Draining Kiss isn't the strongest move,
+                    but it's great for healing back damage.
+                    
+                    Maybe I'll have to use it on you to mend
+                    my heart after you won our battle! Ehe\.")
+        }
+    }
+    else
+    {
+        msgbox("{SPEAKER NAME_RIBBON}You don't have a partner to team up
+                with for this Arena, do you, Kirby?
+                
+                You're usually all about working with
+                friends, so that must be difficult\.
+                Oh, don't look at me like that!
+                
+                I'd love to be your partner, but I'm
+                already committed to Adeleine! Hehe!")
+    }
+    release
+}
+
+script SummitArena_EventScript_HeartStarCamper
+{
+    lock
+    faceplayer
+    msgbox("All of my friends have left to play in
+            Dedede's Royal Royale\.
+            
+            I don't have any Helpers to join them,
+            so it's left me feeling a bit lonely.
+            
+            I'm spending my time trying to make a
+            snowman instead. Do you wanna help me?
+            
+            I would need 3 Snowballs in order to
+            build the body\.")
+    checkitem(ITEM_SNOWBALL, 3)
+    if(var(VAR_RESULT) == TRUE)
+    {
+        playse(SE_PIN)
+        applymovement(LOCALID_HEART_STAR_CAMPER, Common_Movement_ExclamationMark)
+        waitmovement
+        waitse
+        msgbox("You brought some Snowballs with you!
+                Can I use them to build a snowman?", MSGBOX_YESNO)
+        if(var(VAR_RESULT) == YES)
+        {
+            removeitem(ITEM_SNOWBALL, 3)
+            playfanfare(MUS_OBTAIN_TMHM)
+            message("Kirby handed over the 3 Snowballs to
+                    the snowman-building Waddle Dee!")
+            waitmessage
+            waitfanfare
+            getobjectfacingdirection(LOCALID_PLAYER, VAR_TEMP_1)
+            if(var(VAR_TEMP_1) == DIR_NORTH)
+            {
+                applymovement(LOCALID_PLAYER, moves(walk_right, walk_up, walk_in_place_left))
+                waitmovement
+            }
+            elif(var(VAR_TEMP_1) == DIR_EAST)
+            {
+                applymovement(LOCALID_PLAYER, moves(walk_down, walk_right * 2, walk_up, walk_in_place_left))
+                waitmovement
+            }
+            elif(var(VAR_TEMP_1) == DIR_SOUTH)
+            {
+                applymovement(LOCALID_PLAYER, moves(walk_right, walk_down, walk_in_place_left))
+                waitmovement
+            }
+            turnobject(LOCALID_HEART_STAR_CAMPER, DIR_NORTH)
+            turnobject(LOCALID_PLAYER, DIR_NORTH)
+            msgbox("Okay, let's stack the Snowballs on top
+                    of each other\. add some accessories\.")
+            playse(SE_M_HEAL_BELL)
+            waitse
+            playse(SE_M_HEAL_BELL)
+            waitse
+            playse(SE_M_MEGA_KICK)
+            fadescreenswapbuffers(FADE_TO_WHITE)
+            addobject(LOCALID_SUMMIT_CHILLY)
+            waitse
+            fadescreenswapbuffers(FADE_FROM_WHITE)
+            playse(SE_PIN)
+            applymovement(LOCALID_HEART_STAR_CAMPER, Common_Movement_ExclamationMark)
+            applymovement(LOCALID_PLAYER, Common_Movement_ExclamationMark)
+            waitmovement
+            waitse
+            msgbox("What? My snowman\. it became a Helper?
+                    I\. I can't believe it\.")
+            closemessage()
+            delay(16)
+            turnobject(LOCALID_HEART_STAR_CAMPER, DIR_EAST)
+            turnobject(LOCALID_PLAYER, DIR_WEST)
+            msgbox("It's a miracle, isn't it? After wishing
+                    for a Helper for so long\.
+
+                    Thank you, Kirby! Thank you so much!
+                    Please take this token of my gratitude.")
+            giveitem(ITEM_MOON_STONE)
+            setflag(FLAG_SUMMIT_ARENA_SNOWBALL_QUEST)
+            turnobject(LOCALID_HEART_STAR_CAMPER, DIR_NORTH)
+            msgbox("Helper! Let's go explore Dream Land,
+                    and have lots of fun along the way!")
+            closemessage
+            playmoncry(SPECIES_CHILLY, CRY_MODE_NORMAL)
+            waitmoncry
+            applymovement(LOCALID_HEART_STAR_CAMPER, moves(walk_down * 4, walk_right * 10))
+            applymovement(LOCALID_SUMMIT_CHILLY, moves(walk_down * 5, walk_right * 10))
+            waitmovement
+            removeobject(LOCALID_HEART_STAR_CAMPER)
+            removeobject(LOCALID_SUMMIT_CHILLY)
+            setflag(FLAG_SUMMIT_ARENA_SNOWBALL_QUEST)
+        }
+        else
+        {
+            msgbox("After you went through all the trouble
+                    of gathering them, you won't share\.?")
+            release
+        }
+    }
+    else
+    {
+        msgbox("I'll gather the accessories, so could I
+                ask you to gather up some Snowballs?")
+        release
+    }
+}
+
+script SummitArena_EventScript_Gentleman
+{
+    lock
+    faceplayer
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_Text_GentlemanPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_Text_GentlemanPostBrooch)
+    }
+    release
+}
+
+script SummitArena_EventScript_TalkToGentleman
+{
+    lock
+    turnobject(LOCALID_SUMMIT_CROWD_1, DIR_SOUTH)
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_Text_GentlemanPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_Text_GentlemanPostBrooch)
+    }
+    release
+}
+
+text SummitArena_Text_GentlemanPreBrooch
+{
+    "It's a miracle these waterfalls haven't
+                frozen over, what with how cold it is.
+                
+                Put on a good show so I don't regret
+                attending this unforgiving venue, hm?"
+}
+
+text SummitArena_Text_GentlemanPostBrooch
+{
+    "Ho ho ho! That was splendid! You've made
+    every minute here worth the price!"
+}
+
+script SummitArena_EventScript_Camper
+{
+    lock
+    faceplayer
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_Text_CamperPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_Text_CamperPostBrooch)
+    }
+    release
+}
+
+script SummitArena_EventScript_TalkToCamper
+{
+    lock
+    turnobject(LOCALID_SUMMIT_CROWD_2, DIR_EAST)
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_Text_CamperPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_Text_CamperPostBrooch)
+    }
+    release
+}
+
+text SummitArena_Text_CamperPreBrooch
+{
+    "There's a few early contenders for the
+    Royal Royale's crown so far, and I
+    heard they're all gathering here now.
+                
+    This is going to be a really packed
+    Arena lineup, no doubt about it!"
+}
+
+text SummitArena_Text_CamperPostBrooch
+{
+    "Wow, you were awesome! You went up
+    against so many strong opponents!
+                
+    You really might have what it takes to
+    win the entire Royal Royale!"
+}
+
+script SummitArena_EventScript_Soldier
+{
+    lock
+    faceplayer
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_EventScript_SoldierPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_EventScript_SoldierPostBrooch)
+    }
+    release
+}
+
+script SummitArena_EventScript_TalkToSoldier
+{
+    lock
+    turnobject(LOCALID_SUMMIT_CROWD_3, DIR_EAST)
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_EventScript_SoldierPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_EventScript_SoldierPostBrooch)
+    }
+    release
+}
+
+text SummitArena_EventScript_SoldierPreBrooch
+{
+    "I should be at my post in Quiet Forest,
+    but us soldiers need breaks too.
+            
+    I'm looking forward to seeing your
+    battles in the Arena!"
+}
+
+text SummitArena_EventScript_SoldierPostBrooch
+{
+    "That was great! Congratulations on
+    winning your fourth Brooch!
+                
+    I should be getting back to my post
+    soon. Don't want any trouble\."
+}
+
+script SummitArena_EventScript_GreenFairy
+{
+    lock
+    faceplayer
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_EventScript_GreenFairyPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_EventScript_GreenFairyPostBrooch)
+    }
+    release
+}
+
+script SummitArena_EventScript_TalkToGreenFairy
+{
+    lock
+    turnobject(LOCALID_SUMMIT_CROWD_4, DIR_WEST)
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_EventScript_GreenFairyPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_EventScript_GreenFairyPostBrooch)
+    }
+    release
+}
+
+text SummitArena_EventScript_GreenFairyPreBrooch
+{
+    "Apparently, another arena was having
+    trouble with a group of competitors
+    teaming up to rig the Arena.
+                
+    This Arena's solution was to let teams
+    battle in tandem against each other.
+    Ain't that smart?"
+}
+
+text SummitArena_EventScript_GreenFairyPostBrooch
+{
+    "You're pretty devilish to go up against
+    a bunch of teams all by yourself!
+                
+    And the most astonishing thing? You
+    actually won the whole Arena!"
+}
+
+script SummitArena_EventScript_TalkToBlueFairy
+{
+    lock
+    turnobject(LOCALID_SUMMIT_CROWD_5, DIR_NORTH)
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_Text_FairyPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_Text_FairyPostBrooch)
+    }
+    release
+}
+
+script SummitArena_EventScript_BlueFairy
+{
+    lock
+    faceplayer
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_Text_FairyPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_Text_FairyPostBrooch)
+    }
+    release
+}
+
+script SummitArena_EventScript_TalkToYoungster
+{
+    lock
+    turnobject(LOCALID_SUMMIT_CROWD_6, DIR_NORTH)
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_Text_YoungsterPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_Text_YoungsterPostBrooch)
+    }
+    release
+}
+
+script SummitArena_EventScript_Youngster
+{
+    lock
+    faceplayer
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(SummitArena_Text_YoungsterPreBrooch)
+    }
+    else
+    {
+        msgbox(SummitArena_Text_YoungsterPostBrooch)
+    }
+    release
+}
+
+text SummitArena_Text_FairyPreBrooch
+{
+    "Ribbon and Adeleine are the ultimate
+    duo in my eyes. No one else comes close!
+    
+    They both love to use Fairy-type
+    Helpers, and their moves are so in sync!"
+}
+
+text SummitArena_Text_FairyPostBrooch
+{
+    "If you beat both Adeleine AND Ribbon on
+    your own, you must be pretty good\.
+    
+    Guess I should've expected that from
+    such a close friend of theirs, huh?"
+}
+
+text SummitArena_Text_YoungsterPreBrooch
+{
+    "Why did they make the arena seats out
+    of ice? I'm shivering sitting here\."
+}
+
+text SummitArena_Text_YoungsterPostBrooch
+{
+    "You put up a really good fight! Some of
+    those battles had me glued to my seat!
+    
+    \.it's definitely not that I froze over
+    sitting here for so long, right?"
+}
+
+script SummitArena_EventScript_Commentator
+{
+    lock
+    faceplayer
+    if(flag(FLAG_BADGE04_GET))
+    {
+        msgbox("Once more: congraaaaatulations on your
+                fantaaaaabulous win, Kirby!
+                
+                Your triumph over the duo of Adeleine
+                and Ribbon was nothing short of art!
+                
+                I'll be rooting for you at the other
+                Arenas! Good luck, Kirby of the Stars!")
+    }
+    elif(!flag(FLAG_BADGE04_GET))
+    {
+        lock
+        faceplayer
+        msgbox("Wwwwwelcome to the Summit
+                Arenaaaaa!
+                
+                I'm your host, Commentator Waddle Dee,
+                here to officiate heated Helper brawls!")
+        if(!flag(FLAG_GRAND_FINALS_ACTIVE))
+        {
+            goto(SummitArena_EventScript_CommentatorChoice)
+        }
+        elif(flag(FLAG_GRAND_FINALS_ACTIVE))
+        {
+            msgbox("Next up: grand finals!
+                    Are you prepared for the last battle?", MSGBOX_YESNO)
+            if(var(VAR_RESULT))
+            {
+                closemessage
+                goto(SummitArena_EventScript_GrandFinalsPreparation)
+            }
+            elif(!var(VAR_RESULT))
+            {
+                closemessage
+                goto(SummitArena_EventScript_CommentatorBye)
+            }
+        }
+	}
+    release
+}
+
+script SummitArena_EventScript_CommentatorChoice
+{
+    message("Today's challenge: a spicy adventure!
+            How can I help you?")
+    waitmessage
+    multichoice(20, 6, MULTI_CHALLENGEINFO, FALSE)
+    switch(var(VAR_RESULT)) {
+	case 0:
+		goto(SummitArena_EventScript_BeginChallenge)
+	case 1:
+		goto(SummitArena_EventScript_CommentatorInfo)
+	case 2:
+		goto(SummitArena_EventScript_CommentatorBye)
+    case MULTI_B_PRESSED:
+        goto(SummitArena_EventScript_CommentatorBye)
+    }
+}
+
+script SummitArena_EventScript_CommentatorBye
+{
+    if(flag(FLAG_GRAND_FINALS_ACTIVE))
+    {
+        msgbox("When you're ready for the grand finals,
+                you know the Waddle Dee to talk to!")
+    }
+    else
+    {
+        msgbox("If you ever want to brave the Arena,
+                you know the Waddle Dee to talk to!")
+    }
+    release
+}
+
+script SummitArena_EventScript_CommentatorInfo
+{
+    msgbox("Arenas host gauntlet-styled
+            tournaments of Helper battles.
+            
+            Eager challengers are first pooled into
+            a preliminary bracket. Win more battles
+            to climb up the ranks!
+            
+            In between bouts, leaders are offered
+            the chance to rest their Helpers\.
+            
+            But beware! You only get a limited
+            number of heals per attempt!
+            
+            In this Arena, you'll be using the
+            {COLOR RED}double battle{COLOR DARK_GRAY} format.
+
+            I'd recommend bringing at least 2
+            Helpers with you into this Arena!
+            
+            To start off, you'll have to survive
+            {COLOR BLUE}4 rounds{COLOR DARK_GRAY} with {COLOR RED}2 full-party heals{COLOR DARK_GRAY}.
+            
+            If you top the preliminary bracket,
+            you'll be entered into grand finals!
+            
+            You'll have the chance to adjust your
+            team and save before the last fight.
+            
+            Defeat the final opponent, and you'll
+            be awarded one Summit Brooch!
+            
+            Now then\.")
+    goto(SummitArena_EventScript_CommentatorChoice)
+}
+
+script SummitArena_EventScript_BeginChallenge
+{
+    msgbox("Alright, you've been signed up.
+            Come with me onto the stage, please!")
+    closemessage
+    setvar(VAR_ARENA_HEALS, 2)
+    setvar(VAR_ARENA_BATTLES, 0)
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    getobjectfacingdirection(LOCALID_PLAYER, VAR_TEMP_0)
+	if(var(VAR_TEMP_0) == DIR_SOUTH)
+	{
+        applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_down))
+		applymovement(LOCALID_PLAYER, moves(walk_left, walk_down * 2, walk_right, walk_in_place_up))
+		waitmovement()
+	}
+	elif(var(VAR_TEMP_0) == DIR_WEST)
+	{
+		applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_down))
+		applymovement(LOCALID_PLAYER, moves(walk_down, walk_left, walk_in_place_up))
+		waitmovement()
+	}
+	elif(var(VAR_TEMP_0) == DIR_EAST)
+	{
+		applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_down))
+		applymovement(LOCALID_PLAYER, moves(walk_down, walk_right, walk_in_place_up))
+		waitmovement()
+	}
+    special(SpawnCameraObject)
+    applymovement(LOCALID_CAMERA, moves(walk_up * 6))
+    applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_up * 7, walk_in_place_down))
+    applymovement(LOCALID_PLAYER, moves(walk_up * 6, walk_left * 3, walk_in_place_right))
+    waitmovement()
+    applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_down * 2))
+    if(!flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("Welcome, one and all, to the chilly  
+            Summit Arena!
+            
+            We've got some exciting battles today!
+            Featuring a three-time Brooch winner\.
+            It's the bubblegum brawler, Kirbyyy!!!")
+    }
+    elif(flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("Welcome, one and all, to the chilly
+            Summit Arena!
+            
+            Our hero Kirby returns for another shot
+            at the Summit Brooch! Can he defeat the
+            teams in his way and reach the peak?")
+    }
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(face_left, delay_16, face_up, delay_16, face_down))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(jump_in_place_right))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(face_down, delay_16, delay_16, face_right))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(face_up, delay_16, face_right, delay_16, face_down, delay_16, face_left))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(jump_in_place_up * 2))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(face_left, delay_16, face_right, delay_16, face_up))
+    delay(60)
+    call(SummitArena_EventScript_Challenger1)
+}
+
+script SummitArena_EventScript_Challenger1
+{
+    msgbox("Let's have our first team, please!")
+    closemessage
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(face_right, delay_16, face_left, delay_16, face_down))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(walk_in_place_right * 3))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(face_down, delay_16, face_up, delay_16, face_right))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(walk_in_place_left * 5))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(walk_right, delay_16, delay_16, walk_left, face_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(face_left, delay_16, delay_16, face_up))
+    addobject(LOCALID_SUMMIT_CHALLENGER_1)
+    addobject(LOCALID_SUMMIT_CHALLENGER_2)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_1, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_2, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    waitmovement()
+    delay(30)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_1, moves(walk_in_place_left * 2))
+    waitmovement()
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    if(!flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("My Helper can handle battling in the
+                cold, no problem!")
+    }
+    elif(flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("The longer we spend in the cold, the
+                more we keep powering up!")
+    }
+    closemessage
+    applymovement(LOCALID_SUMMIT_CHALLENGER_2, moves(walk_in_place_left * 2))
+    waitmovement()
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    if(!flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("My Ice-types were born to shine here,
+                at the top of this iceberg\.!")
+    }
+    elif(flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("Don't stick around too long, or else
+                you'll end up buried by the snow!")
+    }
+    closemessage
+    setflag(FLAG_ARENA_RETRY)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_1, moves(walk_left * 2))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_2, moves(walk_left * 2))
+    applymovement(LOCALID_PLAYER, moves(walk_right * 2))
+    waitmovement()
+    special(RemoveCameraObject)
+    trainerbattle_two_trainers(TRAINER_BROOKE_4, SummitArena_Text_Challenger1, TRAINER_BROOKE_5, SummitArena_Text_Partner1)
+    msgbox("Victory was all but assured!
+            Kirby takes the first win!")
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(walk_in_place_down * 4))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(jump_in_place_right * 2))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(walk_in_place_right * 3))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(jump_in_place_left, walk_in_place_left * 5))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(jump_in_place_up * 3))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(walk_in_place_up * 2))
+    playse(SE_APPLAUSE)
+    closemessage
+    setvar(VAR_ARENA_BATTLES, 1)
+    special(SpawnCameraObject)
+    applymovement(LOCALID_PLAYER, moves(walk_left * 2, walk_in_place_right))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_2, moves(walk_left, walk_down * 7))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_1, moves(walk_left, walk_down * 7))
+    waitmovement()
+    special(RemoveCameraObject)
+    removeobject(LOCALID_SUMMIT_CHALLENGER_1)
+    removeobject(LOCALID_SUMMIT_CHALLENGER_2)
+    goto(SummitArena_EventScript_Break)
+}
+
+text SummitArena_Text_Challenger1
+{
+    "You broke right through our Ice-type
+    combination\."
+}
+
+text SummitArena_Text_Partner1
+{
+    "No, I'm not sad\. I just have snowdrops
+    falling from my eyes\."
+}
+
+script SummitArena_EventScript_Challenger2
+{
+    msgbox("Team number two, step right up!")
+    closemessage
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(face_right, delay_16, face_left, delay_16, face_up, delay_16, face_down))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(face_down, delay_16, delay_16, face_right))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(walk_in_place_right * 3))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(face_up, delay_8, face_right, delay_8, face_down, delay_8, face_left, delay_8, face_up, delay_8, face_right, delay_8, face_down, delay_8, face_left))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(walk_right, delay_16, delay_16, jump_left, face_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(face_left, delay_16, face_up, delay_8, face_down, delay_8, face_left, delay_16, face_up))
+    addobject(LOCALID_SUMMIT_CHALLENGER_3)
+    addobject(LOCALID_SUMMIT_CHALLENGER_4)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_3, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_4, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    waitmovement()
+    delay(30)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_3, moves(walk_in_place_left * 2))
+    waitmovement()
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    msgbox("Haah\. aah\. a-CHOO!!
+            Sorry, the weather gave me a cold\.")
+    closemessage
+    applymovement(LOCALID_SUMMIT_CHALLENGER_4, moves(walk_in_place_left * 2))
+    waitmovement()
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    msgbox("We're working together to bring spring
+            back to this miserable wintry world!")
+    closemessage
+    special(SpawnCameraObject)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_3, moves(walk_left * 2))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_4, moves(walk_left * 2))
+    applymovement(LOCALID_PLAYER, moves(walk_right * 2))
+    waitmovement()
+    special(RemoveCameraObject)
+    trainerbattle_two_trainers(TRAINER_PATRICIA, SummitArena_Text_Challenger2, TRAINER_KINDRA, SummitArena_Text_Partner2)
+    msgbox("Another decisive finish has arrived!
+            Kirby has scored a second victory!")
+    closemessage
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(walk_in_place_down * 5))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(face_down, delay_16, face_up, delay_16, face_down, delay_16, face_up, delay_16, face_right))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(face_down, delay_16, delay_16, face_right))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(walk_up, walk_down * 2, walk_up, face_left))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(walk_in_place_up * 6))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(walk_in_place_up * 3))
+    setvar(VAR_ARENA_BATTLES, 2)
+    special(SpawnCameraObject)
+    applymovement(LOCALID_PLAYER, moves(walk_left * 2, walk_in_place_right))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_4, moves(walk_left, walk_down * 7))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_3, moves(walk_left, walk_down * 7))
+    waitmovement()
+    special(RemoveCameraObject)
+    removeobject(LOCALID_SUMMIT_CHALLENGER_3)
+    removeobject(LOCALID_SUMMIT_CHALLENGER_4)
+    goto(SummitArena_EventScript_Break)
+}
+
+text SummitArena_Text_Challenger2
+{
+    "Great jah\. ahh\. aaaaah-CHOO!!!"
+}
+
+text SummitArena_Text_Partner2
+{
+    "I need to get out of this awful
+    snow\."
+}
+
+script SummitArena_EventScript_Challenger3
+{
+    msgbox("Give it up for team number three!")
+    closemessage
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(jump_in_place_down))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(walk_in_place_right * 4))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(walk_in_place_right * 3, face_up, delay_16, face_right))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(jump_in_place_left * 4))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(jump_in_place_right * 5, jump_in_place_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(face_down, delay_16, face_right, delay_16, face_up))
+    addobject(LOCALID_SUMMIT_CHALLENGER_5)
+    addobject(LOCALID_SUMMIT_CHALLENGER_6)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_5, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_6, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    waitmovement()
+    delay(30)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_5, moves(walk_in_place_left * 2))
+    waitmovement()
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    msgbox("Don't underestimate us fairies just
+            because we're small!")
+    closemessage
+    applymovement(LOCALID_SUMMIT_CHALLENGER_6, moves(walk_in_place_left * 2))
+    waitmovement()
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    msgbox("We'll show you that fairy power is the
+            best kind of power!")
+    closemessage
+    special(SpawnCameraObject)
+    applymovement(LOCALID_SUMMIT_CHALLENGER_5, moves(walk_left * 2))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_6, moves(walk_left * 2))
+    applymovement(LOCALID_PLAYER, moves(walk_right * 2))
+    waitmovement()
+    special(RemoveCameraObject)
+    trainerbattle_two_trainers(TRAINER_TAMMY, SummitArena_Text_Challenger3, TRAINER_VALERIE_1, SummitArena_Text_Partner3)
+    msgbox("These results are starting to snowball!
+            Kirby nets his third victory!")
+    closemessage
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(jump_in_place_down * 3))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(face_up, delay_16, face_left, delay_16, face_down, delay_16, face_right))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(walk_in_place_right * 5))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(jump_2_up, jump_2_down, jump_2_down, jump_2_up))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(walk_left * 3, walk_right * 4, walk_left, face_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(face_left, delay_16, face_down, delay_16, face_up))
+    setvar(VAR_ARENA_BATTLES, 3)
+    special(SpawnCameraObject)
+    applymovement(LOCALID_PLAYER, moves(walk_left * 2, walk_in_place_right))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_6, moves(walk_left, walk_down * 7))
+    applymovement(LOCALID_SUMMIT_CHALLENGER_5, moves(walk_left, walk_down * 7))
+    waitmovement()
+    special(RemoveCameraObject)
+    removeobject(LOCALID_SUMMIT_CHALLENGER_5)
+    removeobject(LOCALID_SUMMIT_CHALLENGER_6)
+    goto(SummitArena_EventScript_Break)
+}
+
+text SummitArena_Text_Challenger3
+{
+    "You're giving us fairies a bad rep!
+    The Waddle Dees will think we're weak!"
+}
+
+text SummitArena_Text_Partner3
+{
+    "I thought fairies were supposed to be
+    the best at playing games\."
+}
+
+script SummitArena_EventScript_Challenger4
+{
+    msgbox("Everyone welcome our final challenger!")
+    closemessage
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(walk_in_place_down * 6))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(jump_in_place_right * 3))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(emote_exclamation_mark))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(walk_in_place_fast_left * 9))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(jump_right, delay_16, jump_left, jump_left, jump_right, face_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(walk_in_place_up * 5))
+    addobject(LOCALID_SUMMIT_BWD)
+    applymovement(LOCALID_SUMMIT_BWD, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    waitmovement()
+    delay(30)
+    applymovement(LOCALID_SUMMIT_BWD, moves(walk_in_place_left * 2))
+    waitmovement()
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    msgbox("{SPEAKER NAME_BANDANA}Kirby! It's been a while, hasn't it?
+    
+            Even though we started this adventure
+            together, I never imagined that we
+            might cross paths in an Arena like this.
+            
+            I don't know how I managed to get ahead
+            of you, but what I do know is this\.
+            
+            My team has been through a lot, and I
+            feel we've really come into our own.
+            
+            You're going to see the results of our
+            time together! We'll finally win!")
+    closemessage
+    special(SpawnCameraObject)
+    applymovement(LOCALID_SUMMIT_BWD, moves(walk_left * 2))
+    applymovement(LOCALID_PLAYER, moves(walk_right * 2))
+    waitmovement()
+    special(RemoveCameraObject)
+    switch(var(VAR_STARTER_MON)) {
+		case 0:
+			trainerbattle_no_intro(TRAINER_TASHA, SummitArena_Text_BandanaWaddleDee)
+		case 1:
+			trainerbattle_no_intro(TRAINER_VALERIE_2, SummitArena_Text_BandanaWaddleDee)
+		case 2:
+			trainerbattle_no_intro(TRAINER_VALERIE_3, SummitArena_Text_BandanaWaddleDee)
+	}
+    msgbox("What an amazing battle! Kirby has swept
+            the preliminary bracket!!")
+    closemessage
+    clearflag(FLAG_ARENA_RETRY)
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(jump_in_place_down * 3))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(walk_in_place_fast_right * 8))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(walk_in_place_right * 6))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(walk_up, walk_down * 2, walk_up * 2, walk_down))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(walk_in_place_fast_up * 5, jump_in_place_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(walk_in_place_up * 5))
+    setvar(VAR_ARENA_BATTLES, 4)
+    setflag(FLAG_GRAND_FINALS_ACTIVE)
+    special(SpawnCameraObject)
+    applymovement(LOCALID_PLAYER, moves(walk_left * 2, walk_in_place_right))
+    applymovement(LOCALID_SUMMIT_BWD, moves(walk_left, walk_down * 2, walk_slow_down, delay_16, delay_16, walk_in_place_up, delay_16, delay_16, delay_16, walk_fast_down * 6))
+    waitmovement()
+    special(RemoveCameraObject)
+    removeobject(LOCALID_SUMMIT_BWD)
+    msgbox("All that's left now is the grand finals!
+    
+            Now that you've conquered the bracket,
+            your options have changed slightly.
+
+            We'll give you a complimentary
+            full-party heal if you choose {COLOR RED}HEAL{COLOR DARK_GRAY}.
+            
+            Alternatively, choose {COLOR RED}RETIRE{COLOR DARK_GRAY} if you
+            want to take a break and save first.
+            
+            Don't worry! Talk to me again, and we'll
+            set up the grand finals immediately.
+            
+            Of course, if you're feeling confident,
+            we can get started right now!")
+    goto(SummitArena_EventScript_Break)
+}
+
+text SummitArena_Text_BandanaWaddleDee
+{
+    "Am I ever going to catch up to you\.?"
+}
+
+script SummitArena_EventScript_Break
+{
+    if(var(VAR_ARENA_BATTLES) == 1)
+    {
+        message("There's still three rounds to go.
+                 Are you ready for the next battle?")
+    }
+    elif(var(VAR_ARENA_BATTLES) == 2)
+    {
+        message("There's just two rounds to go now.
+                 Are you ready for the next battle?")
+    }
+    elif(var(VAR_ARENA_BATTLES) == 3)
+    {
+        message("The last battle in the preliminary
+                bracket awaits! Are you prepared?")
+    }
+    elif(var(VAR_ARENA_BATTLES) == 4)
+    {
+        message("Now then, Kirby: the grand finals await!
+                Are you ready for the TRUE final bout?")
+    }
+    waitmessage()
+    multichoice(20, 6, MULTI_GO_ON_REST_RETIRE, 0)
+    switch(var(VAR_RESULT)) {
+	case 0:
+        if(var(VAR_ARENA_BATTLES) == 1)
+        {
+            goto(SummitArena_EventScript_Challenger2)
+        }
+		elif(var(VAR_ARENA_BATTLES) == 2)
+        {
+            goto(SummitArena_EventScript_Challenger3)
+        }
+        elif(var(VAR_ARENA_BATTLES) == 3)
+        {
+            goto(SummitArena_EventScript_Challenger4)
+        }
+        elif(var(VAR_ARENA_BATTLES) == 4)
+        {
+            goto(SummitArena_EventScript_GrandFinals)
+        }
+	case 1:
+		goto(SummitArena_EventScript_ArenaHeal)
+	case 2:
+		goto(SummitArena_EventScript_ForfeitConfirmation)
+    case MULTI_B_PRESSED:
+        goto(SummitArena_EventScript_ForfeitConfirmation)
+    }
+}
+
+script SummitArena_EventScript_ArenaHeal
+{
+    if(!flag(FLAG_GRAND_FINALS_ACTIVE))
+    {
+        if(!flag(FLAG_ARENA_HEALED_THIS_ROUND))
+        {
+            if(var(VAR_ARENA_HEALS) > 0)
+            {
+                if(var(VAR_ARENA_HEALS) > 1)
+                {
+                    msgbox("You have {COLOR RED}two full-party heals{COLOR DARK_GRAY} left.
+                        Would you like to use one now?", MSGBOX_YESNO)
+                }
+                else
+                {
+                    msgbox("You have {COLOR RED}one full-party heal{COLOR DARK_GRAY} left.
+                        Would you like to use it now?", MSGBOX_YESNO)
+                }
+                if(var(VAR_RESULT))
+                {
+                    special(HealPlayerParty)
+                    playse(SE_USE_ITEM)
+                    subvar(VAR_ARENA_HEALS, 1)
+                    setflag(FLAG_ARENA_HEALED_THIS_ROUND)
+                    message("Your party has been fully healed!")
+                    waitmessage()
+                    delay(60)
+                    goto(SummitArena_EventScript_Break)
+                }
+                if(!var(VAR_RESULT))
+                {
+                    goto(SummitArena_EventScript_Break)
+                }
+            }
+            else
+            {
+                msgbox("Unfortunately, you've already used up
+                        all of your heals, Kirby.
+                        
+                        You'll have to tough out the remaining
+                        battles with your party as they are!")
+                goto(SummitArena_EventScript_Break)
+            }
+        }
+        elif(flag(FLAG_ARENA_HEALED_THIS_ROUND))
+        {
+            msgbox("You already healed up this round, Kirby!
+                    If you have any heals remaining,
+                    let's save them for future rounds, OK?")
+            goto(SummitArena_EventScript_Break)
+        }
+    }
+    elif(flag(FLAG_GRAND_FINALS_ACTIVE))
+        {
+            msgbox("Alright, one complimentary full-party
+                    heal for our floaty fighter, coming up!")
+            special(HealPlayerParty)
+                    playse(SE_USE_ITEM)
+                    message("Your party has been fully healed!")
+                    waitmessage()
+                    delay(60)
+                    goto(SummitArena_EventScript_Break)
+        }
+}
+
+script SummitArena_EventScript_ForfeitConfirmation
+{
+    if(!flag(FLAG_GRAND_FINALS_ACTIVE))
+    {
+        msgbox("Are you really sure you want to
+            throw in the towel now?
+            
+            Just a heads up; {COLOR RED}you'll have to start
+            the tournament anew if you do{COLOR DARK_GRAY}!")
+        message("Are you absolutely, positively sure
+                you want to retire now?")
+        waitmessage
+        dynmultichoice(20, 8, FALSE, 2, 0, DYN_MULTICHOICE_CB_NONE, WaddleDeeArena_Text_ToughItOut, WaddleDeeArena_Text_AcceptDefeat)
+        if(var(VAR_RESULT) == 1)
+        {
+            msgbox("Well, sorry, folks! Looks like this
+                    promising run is being cut short!")
+            closemessage
+            special(SpawnCameraObject)
+            applymovement(LOCALID_PLAYER, moves(walk_right * 3, walk_down * 6, walk_in_place_up))
+            delay(60)
+            applymovement(LOCALID_CAMERA, moves(walk_down * 6))
+            applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_down * 7))
+            waitmovement()
+            special(RemoveCameraObject)
+            goto(SummitArena_EventScript_CommentatorBye)
+        }
+        else
+        {
+            goto(SummitArena_EventScript_Break)
+        }
+    }
+    elif(flag(FLAG_GRAND_FINALS_ACTIVE))
+    {
+            msgbox("Alright, folks! Stay tuned! The grand
+                    finals will begin after a short break!")
+            closemessage
+            special(SpawnCameraObject)
+            applymovement(LOCALID_PLAYER, moves(walk_right * 3, walk_down * 6, walk_in_place_up))
+            delay(60)
+            applymovement(LOCALID_CAMERA, moves(walk_down * 6))
+            applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_down * 7))
+            waitmovement()
+            special(RemoveCameraObject)
+            goto(SummitArena_EventScript_CommentatorBye)
+            release
+    }
+}
+
+script SummitArena_EventScript_GrandFinalsPreparation
+{
+    getobjectfacingdirection(LOCALID_PLAYER, VAR_TEMP_0)
+	if(var(VAR_TEMP_0) == DIR_SOUTH)
+	{
+        applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_down))
+		applymovement(LOCALID_PLAYER, moves(walk_left, walk_down * 2, walk_right, walk_in_place_up))
+		waitmovement()
+	}
+	elif(var(VAR_TEMP_0) == DIR_WEST)
+	{
+		applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_down))
+		applymovement(LOCALID_PLAYER, moves(walk_down, walk_left, walk_in_place_up))
+		waitmovement()
+	}
+	elif(var(VAR_TEMP_0) == DIR_EAST)
+	{
+		applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_down))
+		applymovement(LOCALID_PLAYER, moves(walk_down, walk_right, walk_in_place_up))
+		waitmovement()
+	}
+    special(SpawnCameraObject)
+    applymovement(LOCALID_CAMERA, moves(walk_up * 6))
+    applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_up * 7, walk_in_place_down))
+    applymovement(LOCALID_PLAYER, moves(walk_up * 6, walk_left * 3, walk_in_place_right))
+    waitmovement()
+    special(RemoveCameraObject)
+    goto(SummitArena_EventScript_GrandFinals)
+}
+
+script SummitArena_EventScript_GrandFinals
+{
+    fadeoutbgm(1)
+    applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_down * 2))
+    waitmovement()
+    if(!flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("Can you feel it? The tension in the air?
+            The electric buzz from the crowd?
+            
+            That can only mean one thing:
+            it's GRAND FINALS time!
+            
+            On my right, the hero of Dream Land
+            who conquers Arena after Arena\.
+            
+            Everyone give it up for Kirbyyyyy!!!")
+    }
+    elif(flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("Can you feel it? The tension in the air?
+            The electric buzz from the crowd?
+            
+            That can only mean one thing:
+            it's GRAND FINALS time!
+            
+            On my right, the hero of Dream Land
+            who never stays down for long\.
+            
+            Everyone give it up for Kirbyyyyy!!!")
+    }
+    closemessage()
+    applymovement(LOCALID_PLAYER, moves(jump_in_place_right * 5))
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(walk_in_place_fast_down * 7))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(jump_in_place_right * 5))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(walk_in_place_right * 5))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(walk_in_place_fast_left * 6, jump_in_place_left))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(walk_left, walk_right * 2, walk_left, face_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(face_left, delay_16, face_down, delay_16, face_right, delay_16, face_up))
+    removeobject(LOCALID_ADELEINE)
+    setobjectxyperm(LOCALID_ADELEINE, 20, 15)
+    addobject(LOCALID_ADELEINE)
+    removeobject(LOCALID_RIBBON)
+    setobjectxyperm(LOCALID_RIBBON, 20, 16)
+    addobject(LOCALID_RIBBON)
+    delay(60)
+    msgbox("And to my left, the other undefeated
+            challengers who made it to grand finals!
+            
+            One, an artist always on the travel.
+            The other, a fairy from Ripple Star.
+
+            Together, this reunited duo possesses
+            the strength to contend for the crown!
+            
+            Everyone welcome {COLOR GREEN}Adeleine{COLOR DARK_GRAY} and {COLOR RED}Ribbon{COLOR DARK_GRAY}
+            to the stage!")
+    closemessage()
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(face_left, delay_16, face_right, delay_16, face_down))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(face_down, delay_8, face_left, delay_8, face_up, delay_8, face_right, delay_8, face_down, delay_8, face_left, delay_8, face_up, delay_8, face_right))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(face_down, delay_16, face_right, delay_16, walk_in_place_right * 2))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(jump_up, jump_up, jump_down, jump_down, jump_down, jump_up, face_left))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(jump_in_place_up * 2, jump_right, jump_in_place_right * 3, jump_left, jump_in_place_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(face_right, delay_16, face_up, delay_16, face_left, delay_16, face_up))
+    applymovement(LOCALID_ADELEINE, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    applymovement(LOCALID_RIBBON, moves(walk_up * 7, walk_right * 3, walk_in_place_left))
+    waitmovement()
+    delay(60)
+    applymovement(LOCALID_ADELEINE, moves(walk_in_place_left * 2))
+    waitmovement()
+    playbgm(MUS_ENCOUNTER_ELITE_FOUR, FALSE)
+    if(!flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("{SPEAKER NAME_ADELEINE}We both knew this was how things were
+                going to play out, right, Kirbs?
+                
+                Standing against you like this\. it's got
+                me all pumped up! You already know, but
+                commanding Helpers is kind of my thing.
+                
+                I'm not expecting to lose, even to you!
+                Alright, Riri, anything to add?")
+    }
+    if(flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("{SPEAKER NAME_ADELEINE}I'll be honest, I haven't really thought
+                too hard about the Royal Royale's prize.
+                
+                Being king just isn't my style, y'know?
+                I don't stick to one place for too long.
+                
+                I'm in it to win it for the sake of it.
+                I can't just let my rivals escape and
+                get ahead of me, now, can I?
+                
+                Well, that, and also that Riri wasn't
+                ready to say goodbye to you yet\.")
+    }
+    closemessage
+    applymovement(LOCALID_RIBBON, moves(walk_in_place_left * 2))
+    waitmovement()
+    if(!flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("{SPEAKER NAME_RIBBON}Umm\. I'm a little nervous\. I've never
+                had to face Kirby in anything before\.
+                
+                Usually, he's the one always helping me
+                out and putting a smile on my face\.
+                
+                Um, um! But just because you're so kind
+                doesn't mean I'll go easy on you!
+                
+                I'm gonna give it my best, just like
+                Adeleine, and we're gonna win!")
+    }
+    if(flag(FLAG_ARENA_RETRY))
+    {
+        msgbox("{SPEAKER NAME_RIBBON}Umm!! Excuse me!! Don't speak for me!!!
+        
+                We don't need a good reason to be here!
+                We don't have to explain anything!
+                
+                Adeleine and I are gonna win now so you
+                can forget what you just heard!!")
+    }
+    closemessage()
+    applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_in_place_fast_down * 5))
+    msgbox("It's come down to Kirby vs. Adeleine &
+            Ribbon!
+
+            Who will reign supreme in the Arena?!
+
+            Everyone make some noiseeeee!!!!!")
+    closemessage
+    setflag(FLAG_ARENA_RETRY)
+    special(SpawnCameraObject)
+    applymovement(LOCALID_ADELEINE, moves(walk_slow_right, walk_fast_left * 2))
+    applymovement(LOCALID_RIBBON, moves(walk_slow_right, walk_fast_left * 2))
+    applymovement(LOCALID_PLAYER, moves(walk_slow_left, walk_fast_right * 2))
+    waitmovement()
+    special(RemoveCameraObject)
+    trainerbattle_two_trainers(TRAINER_VALERIE_5, SummitArena_Text_Ribbon, TRAINER_VALERIE_4, SummitArena_Text_Adeleine)
+    fadeoutbgm(1)
+    delay(60)
+    msgbox("Folks\. the winds of change are blowing.
+            The first to clear half of the Arenas\.
+            
+            It's the pink puffball himself!
+            KIRBY WINS!")
+    closemessage()
+    playbgm(MUS_B_FRONTIER, TRUE)
+    playse(SE_APPLAUSE)
+    applymovement(LOCALID_SUMMIT_CROWD_1, moves(jump_in_place_down * 5))
+    applymovement(LOCALID_SUMMIT_CROWD_2, moves(jump_up, jump_down, jump_down, jump_up))
+    applymovement(LOCALID_SUMMIT_CROWD_3, moves(walk_in_place_right * 8))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(jump_2_up, jump_2_down, jump_2_down, jump_2_up))
+    applymovement(LOCALID_SUMMIT_CROWD_5, moves(walk_in_place_fast_up * 3, walk_fast_right * 4, walk_in_place_fast_right * 5, walk_fast_left * 4, face_up))
+    applymovement(LOCALID_SUMMIT_CROWD_6, moves(walk_in_place_up * 4, face_left, delay_16, delay_16, face_up))
+    applymovement(LOCALID_PLAYER, moves(jump_in_place_right, jump_in_place_down, jump_in_place_left, jump_in_place_up, jump_in_place_right, jump_in_place_down, jump_in_place_left, jump_in_place_up, jump_in_place_right))
+    waitmovement()
+    message("KIRBY! KIRBY! KIRBY! KIRBY!")
+    waitmessage()
+    delay(60)
+    closemessage()
+    applymovement(LOCALID_RIBBON, moves(walk_in_place_slow_left * 2))
+    waitmovement()
+    msgbox("{SPEAKER NAME_RIBBON}Sniffle\. we tried so hard\.")
+    closemessage()
+    applymovement(LOCALID_ADELEINE, moves(walk_in_place_slow_left * 2))
+    waitmovement()
+    msgbox("{SPEAKER NAME_ADELEINE}Hey, don't cry, Riri\. sorry, Kirbs,
+            but let's catch up afterwards, okay?")
+    closemessage()
+    applymovement(LOCALID_RIBBON, moves(walk_left * 2, walk_down * 6, walk_right * 2))
+    applymovement(LOCALID_ADELEINE, moves(walk_left * 2, walk_down * 7, walk_right * 3, face_left))
+    waitmovement()
+    setobjectxyperm(LOCALID_ADELEINE, 23, 15)
+    setobjectxyperm(LOCALID_RIBBON, 22, 15)
+    waitmovement()
+    clearflag(FLAG_ARENA_HEALED_THIS_ROUND)
+    clearflag(FLAG_ARENA_RETRY)
+    clearflag(FLAG_GRAND_FINALS_ACTIVE)
+    setvar(VAR_ARENA_BATTLES, 0)
+    special(SpawnCameraObject)
+    applymovement(LOCALID_PLAYER, moves(walk_right * 2, walk_down * 6, walk_in_place_up))
+    delay(60)
+    applymovement(LOCALID_CAMERA, moves(walk_down * 6))
+    applymovement(LOCALID_SUMMIT_COMMENTATOR, moves(walk_down * 7))
+    waitmovement()
+    special(RemoveCameraObject)
+    goto(SummitArena_EventScript_Victory)
+}
+
+text SummitArena_Text_Adeleine
+{
+    "Haha\. I can't help but laugh, even when
+    I lost. You're amazing, Kirbs!"
+}
+
+text SummitArena_Text_Ribbon
+{
+    "\.\.uwahh!!!"
+}
+
+script SummitArena_EventScript_Victory
+{
+    msgbox("Congratulations again on conquering
+            the Summit Arena, Kirby!
+            
+            Here's your reward to commemorate the
+            occasion: the Summit Brooch!")
+    message("Kirby received the Summit Brooch
+            from Commentator Waddle Dee!")
+	waitmessage
+	call(Common_EventScript_PlayGymBadgeFanfare)
+    setflag(FLAG_BADGE04_GET)
+    msgbox("This Brooch certifies that you'll be
+            able to safely train stronger Helpers.
+            
+            I'm sure we'll see each other again
+            at the next Arena. Until then!")
+    release
+}

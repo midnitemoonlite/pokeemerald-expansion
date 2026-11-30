@@ -60,15 +60,15 @@
       "x": 7,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_CASTLE_ARENA",
-      "dest_warp_id": "4"
+      "dest_map": "MAP_SUMMIT_ARENA",
+      "dest_warp_id": "0"
     },
     {
       "x": 6,
       "y": 8,
       "elevation": 0,
-      "dest_map": "MAP_CASTLE_ARENA",
-      "dest_warp_id": "4"
+      "dest_map": "MAP_SUMMIT_ARENA",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

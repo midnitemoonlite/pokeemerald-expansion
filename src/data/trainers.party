@@ -1236,7 +1236,7 @@ Ball: Luxury
 - Double Team
 - Teleport
 
-SPECIES_GOLEM_KIRBY (M) @ Berry Juice
+SPECIES_GOLEM_KIRBY (M)
 Level: 19
 Ability: Iron Fist
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -1246,7 +1246,7 @@ Ball: Luxury
 - Harden
 - Bide
 
-Gemaine (M) @ Eviolite
+Gemaine (M) @ Berry Juice
 Level: 21
 Ability: Tera Shell
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
@@ -2473,7 +2473,7 @@ Name: Waddle Dee
 Class: Camper
 Pic: Camper
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Check Viability / Double Battle
 
 Chilly (M)
@@ -2492,7 +2492,7 @@ Name: Waddle Dee
 Class: Camper
 Pic: Camper
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Check Viability / Double Battle
 
 Chilly (F)
@@ -2649,7 +2649,7 @@ Name: Waddle Dee
 Class: Camper
 Pic: Camper
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Try To Faint / Check Viability / Double Battle
 
 Glunk (M)
@@ -2678,7 +2678,7 @@ Name: Waddle Dee
 Class: Hiker
 Pic: Hiker
 Music: Hiker
-Double Battle: No
+Double Battle: Yes
 AI: Check Bad Move / Check Viability
 
 Mogmole (M)
@@ -2707,7 +2707,7 @@ Name: Waddle Dee
 Class: Gentleman
 Pic: Gentleman
 Music: Rich
-Double Battle: No
+Double Battle: Yes
 AI: Prefer Status Moves / Try To Faint / Check Bad Move / Double Battle
 
 Mr. Frosty (F) @ Oran Berry
@@ -2726,7 +2726,7 @@ Name: Waddle Dee
 Class: Lady
 Pic: Lady
 Music: Female
-Double Battle: No
+Double Battle: Yes
 AI: Prefer Status Moves / Check Viability / Check Bad Move / Double Battle
 
 Mr. Floaty (F)
@@ -2745,7 +2745,7 @@ Name: Fairy
 Class: Pkmn Breeder
 Pic: Pokemon Breeder M
 Music: Twins
-Double Battle: No
+Double Battle: Yes
 AI: Check Viability / Check Bad Move / Double Battle
 
 Tick-Tock Jr. (M)
@@ -2764,7 +2764,7 @@ Name: Waddle Dee
 Class: Bug Catcher
 Pic: Bug Catcher
 Music: Male
-Double Battle: No
+Double Battle: Yes
 AI: Check Viability / Try To Faint / Double Battle
 
 Tookey (M)
@@ -2787,198 +2787,358 @@ Ball: Net
 - Aqua Ring
 - Tearful Look
 
+/* Summit Arena - Trainer 1 */
 === TRAINER_BROOKE_4 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
+Name: Waddle Dee
+Class: Camper
+Pic: Camper
 Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Basic Trainer
+Double Battle: Yes
+AI: Check Viability / Check Bad Move / Double Battle
 
-Pelipper
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+Gemaine (M) @ Light Clay
+Level: 31
+Ability: Tera Shell
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Dusk
+- Aurora Veil
+- Cosmic Power
+- Power Gem
+- Icy Wind
 
-Numel
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
-
-Roselia
-Level: 32
-IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
+/* Summit Arena - Partner 1 */
 
 === TRAINER_BROOKE_5 ===
-Name: BROOKE
-Class: Cooltrainer
-Pic: Cooltrainer F
-Gender: Female
+Name: Waddle Dee
+Class: Camper
+Pic: Camper
 Music: Cool
-Items: Full Restore
-Double Battle: No
-AI: Basic Trainer
+Double Battle: Yes
+AI: Check Viability / Check Bad Move / Stall / Double Battle
 
-Pelipper
-Level: 34
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+Corori (F)
+Level: 31
+Ability: Fluffy
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Heal
+- Barrier
+- Charm
+- Freeze-Dry
+- Headbutt
 
-Camerupt
-Level: 34
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
+Frigis (F)
+Level: 31
+Ability: Snow Cloak
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Great
+- Aurora Beam
+- Roost
+- Feather Dance
+- Aerial Ace
 
-Roselia
-Level: 34
-IVs: 17 HP / 17 Atk / 17 Def / 17 SpA / 17 SpD / 17 Spe
-
+/* Summit Arena - Trainer 2 */
 === TRAINER_PATRICIA ===
-Name: PATRICIA
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
-Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Name: Waddle Dee
+Class: Black Belt
+Pic: Black Belt
+Music: Cool
+Double Battle: Yes
+AI: Try To Faint / Check Viability / Double Battle
 
-Banette
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jungle Bomb (M)
+Level: 31
+Ability: Solar Power
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Great
+- Sunny Day
+- Razor Leaf
+- Synthesis
+- Sucker Punch
 
-Lunatone
-Level: 41
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Big Kabu (F)
+Level: 31
+Ability: Rock Head
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Great
+- Rototiller
+- Rock Tomb
+- Stockpile
+- Zen Headbutt
 
+/* Summit Arena - Partner 2*/
 === TRAINER_KINDRA ===
-Name: KINDRA
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
-Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Name: Waddle Dee
+Class: Aroma Lady
+Pic: Aroma Lady
+Music: Cool
+Double Battle: Yes
+AI: Check Bad Move / Check Viability / Double Battle
 
-Duskull
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bulby (F)
+Level: 31
+Ability: Flower Gift
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Heal
+- Flower Shield
+- Pollen Puff
+- Razor Leaf
+- Sunny Day
 
-Shuppet
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Big Mummbon (M)
+Level: 31
+Ability: Mummy
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Great
+- Leech Seed
+- Bullet Seed
+- Hex
+- Protect
+
+/* Summit Arena - Trainer 3*/
 
 === TRAINER_TAMMY ===
-Name: TAMMY
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
+Name: Fairy
+Class: Pkmn Breeder
+Pic: Pokemon Breeder F
 Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Double Battle: Yes
+AI: Negate Unaware / Check Bad Move / Check Viability / Double Battle
 
-Duskull
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Clown Acrobot (M) @ Sitrus Berry
+Level: 32
+Ability: Unburden
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Great
+- Follow Me
+- Flame Wheel
+- Acrobatics
+- Protect
 
-Shuppet
-Level: 29
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+/* Summit Arena - Partner 3 */
 
 === TRAINER_VALERIE_1 ===
-Name: VALERIE
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
+Name: Fairy
+Class: Pkmn Breeder
+Pic: Pokemon Breeder M
 Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Double Battle: Yes
+AI: Check Bad Move / Check Viability / Negate Unaware / Double Battle
 
-Sableye
+Squibby (F) @ Big Root
 Level: 32
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ability: Healer
+IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
+Ball: Great
+- Quiver Dance
+- Revival Blessing
+- Draining Kiss
+- Water Gun
 
+/* Summit Arena - Bandana Waddle Dee (Lovely) */
 === TRAINER_TASHA ===
-Name: TASHA
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
-Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Name: Waddle Dee
+Class: Rival
+Pic: Wally
+Music: Male
+Double Battle: Yes
+AI: Basic Trainer / Know Opponent Party / Double Battle
 
-Shuppet
+Waddle Doo (M)
+Level: 31
+Ability: Frisk
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Electro Ball
+- Hex
+- Mystical Fire
+- Charge
+
+Mr. P. Umpkin (M)
+Level: 31
+Ability: Intimidate
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Bullet Seed
+- Bite
+- Shadow Sneak
+- Super Fang
+
+Bang-Bang (F)
+Level: 31
+Ability: Speed Boost
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Iron Head
+- Heat Crash
+- Clear Smog
+- Magnet Rise
+
+Squister (M)
 Level: 32
-IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
+Ability: Torrent
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Dive
+- Electro Ball
+- Aerial Ace
+- Aqua Jet
+
+/* Summit Arena - Bandana Waddle Dee (Burning Leo) */
 
 === TRAINER_VALERIE_2 ===
-Name: VALERIE
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
-Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Name: Waddle Dee
+Class: Rival
+Pic: Wally
+Music: Male
+Double Battle: Yes
+AI: Basic Trainer / Know Opponent Party / Double Battle
 
-Sableye
+Waddle Doo (M)
 Level: 31
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Ability: Frisk
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Electro Ball
+- Hex
+- Mystical Fire
+- Charge
 
-Spoink
+Bang-Bang (F)
 Level: 31
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Ability: Speed Boost
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Iron Head
+- Heat Crash
+- Clear Smog
+- Magnet Rise
 
+Blipper (F)
+Level: 30
+Ability: Tinted Lens
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Brine
+- Helping Hand
+- Icy Wind
+- Charm
+
+Rosely (F)
+Level: 32
+Ability: Overgrow
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Razor Leaf
+- Lovely Kiss
+- Draining Kiss
+- Ingrain
+
+/* Summit Arena - Bandana Waddle Dee (Squishy) */
 === TRAINER_VALERIE_3 ===
-Name: VALERIE
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
-Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Name: Waddle Dee
+Class: Rival
+Pic: Wally
+Music: Male
+Double Battle: Yes
+AI: Basic Trainer / Know Opponent Party / Double Battle
 
-Spoink
-Level: 35
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Waddle Doo (M)
+Level: 31
+Ability: Frisk
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Electro Ball
+- Hex
+- Mystical Fire
+- Charge
 
-Sableye
-Level: 35
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Mr. P. Umpkin (M)
+Level: 31
+Ability: Intimidate
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Bullet Seed
+- Bite
+- Shadow Sneak
+- Super Fang
 
+Blipper (F)
+Level: 30
+Ability: Tinted Lens
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Brine
+- Helping Hand
+- Icy Wind
+- Charm
+
+Acchi (M)
+Level: 32
+Ability: Blaze
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Poke
+- Flame Burst
+- Yawn
+- Stomping Tantrum
+- Payback
+
+/* Summit Arena - Adeleine */
 === TRAINER_VALERIE_4 ===
-Name: VALERIE
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
-Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Name: Adeleine
+Class: Salon Maiden
+Pic: Leader Tate And Liza
+Music: Male
+Double Battle: Yes
+AI: Basic Trainer / Ace Pokemon / Assume STAB / Double Battle
 
-Spoink
-Level: 40
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Bouncy Sis (F) @ Silk Scarf
+Level: 33
+Ability: Own Tempo
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Moon
+- Body Slam
+- Heart Stamp
+- Teeter Dance
+- Charm
 
-Sableye
-Level: 40
-IVs: 3 HP / 3 Atk / 3 Def / 3 SpA / 3 SpD / 3 Spe
+Vividria (F) @ Sitrus Berry
+Level: 34
+Ability: Trace
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Moon
+- Play Rough
+- Temper Flare
+- Misty Terrain
+- Charm
 
+/* Summit Arena - Ribbon */
 === TRAINER_VALERIE_5 ===
-Name: VALERIE
-Class: Hex Maniac
-Pic: Hex Maniac
-Gender: Female
-Music: Suspicious
-Double Battle: No
-AI: Check Bad Move
+Name: Ribbon
+Class: Salon Maiden
+Pic: Leader Winona
+Music: Male
+Double Battle: Yes
+AI: Basic Trainer / Ace Pokemon / Assume Status Moves / Prefer Status Moves / Double Battle
 
-Duskull
-Level: 42
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+Tootlebam (F) @ Lum Berry
+Level: 33
+Ability: Friend Guard
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Moon
+- Draining Kiss
+- Protect
+- Decorate
+- Bestow
 
-Sableye
-Level: 42
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
-
-Grumpig
-Level: 42
-IVs: 4 HP / 4 Atk / 4 Def / 4 SpA / 4 SpD / 4 Spe
+Angel (F) @ Fairy Feather
+Level: 34
+Ability: Fairy Aura
+IVs: 16 HP / 16 Atk / 16 Def / 16 SpA / 16 SpD / 16 Spe
+Ball: Moon
+- Draining Kiss
+- Helping Hand
+- Heal Pulse
+- Tailwind
 
 === TRAINER_CINDY_1 ===
 Name: CINDY

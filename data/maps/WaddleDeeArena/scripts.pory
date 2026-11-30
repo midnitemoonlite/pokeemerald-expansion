@@ -754,7 +754,7 @@ script WaddleDeeArena_EventScript_ArenaHeal
     elif(flag(FLAG_GRAND_FINALS_ACTIVE))
         {
             msgbox("Alright, one complimentary full-party
-                    heal for our pink warrior, coming up!")
+                    heal for our floaty fighter, coming up!")
             special(HealPlayerParty)
                     playse(SE_USE_ITEM)
                     message("Your party has been fully healed!")

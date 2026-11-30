@@ -86,7 +86,8 @@
     "gMapGroup_IndoorFloatIslands",
     "gMapGroup_IndoorMallowGardens",
     "gMapGroup_IndoorCastleArena",
-    "gMapGroup_IndoorBlueRestArea"
+    "gMapGroup_IndoorBlueRestArea",
+    "gMapGroup_IndoorSummitArena"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -162,7 +163,8 @@
     "MallowGardens",
     "CastleArena",
     "RippleField",
-    "BlueRestArea"
+    "BlueRestArea",
+    "SummitArena"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",
@@ -1264,5 +1266,9 @@
     "BlueRestArea_Center",
     "BlueRestArea_Mart",
     "BlueRestArea_House"
+  ],
+  "gMapGroup_IndoorSummitArena": [
+    "SummitArena_Center",
+    "SummitArena_Mart"
   ]
 }

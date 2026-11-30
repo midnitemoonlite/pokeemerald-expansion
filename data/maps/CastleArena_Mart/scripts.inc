@@ -176,7 +176,7 @@ CastleArena_Mart_EventScript_Move1::
 # 123 "data/maps/CastleArena_Mart/scripts.pory"
 	special BufferBattleFrontierTutorMoveName
 # 124 "data/maps/CastleArena_Mart/scripts.pory"
-	checkmoney 1000
+	checkmoney 1500
 # 125 "data/maps/CastleArena_Mart/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq CastleArena_Mart_EventScript_Move1_2
@@ -197,7 +197,7 @@ CastleArena_Mart_EventScript_Move2::
 # 135 "data/maps/CastleArena_Mart/scripts.pory"
 	special BufferBattleFrontierTutorMoveName
 # 136 "data/maps/CastleArena_Mart/scripts.pory"
-	checkmoney 1000
+	checkmoney 1500
 # 137 "data/maps/CastleArena_Mart/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq CastleArena_Mart_EventScript_Move2_2
@@ -218,7 +218,7 @@ CastleArena_Mart_EventScript_Move3::
 # 147 "data/maps/CastleArena_Mart/scripts.pory"
 	special BufferBattleFrontierTutorMoveName
 # 148 "data/maps/CastleArena_Mart/scripts.pory"
-	checkmoney 1000
+	checkmoney 1500
 # 149 "data/maps/CastleArena_Mart/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq CastleArena_Mart_EventScript_Move3_2
@@ -239,7 +239,7 @@ CastleArena_Mart_EventScript_Move4::
 # 159 "data/maps/CastleArena_Mart/scripts.pory"
 	special BufferBattleFrontierTutorMoveName
 # 160 "data/maps/CastleArena_Mart/scripts.pory"
-	checkmoney 1000
+	checkmoney 1500
 # 161 "data/maps/CastleArena_Mart/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq CastleArena_Mart_EventScript_Move4_2
@@ -260,7 +260,7 @@ CastleArena_Mart_EventScript_Move5::
 # 171 "data/maps/CastleArena_Mart/scripts.pory"
 	special BufferBattleFrontierTutorMoveName
 # 172 "data/maps/CastleArena_Mart/scripts.pory"
-	checkmoney 1000
+	checkmoney 1500
 # 173 "data/maps/CastleArena_Mart/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq CastleArena_Mart_EventScript_Move5_2

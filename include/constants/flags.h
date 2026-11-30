@@ -181,7 +181,7 @@
 #define FLAG_RECEIVED_CASTFORM               0x97
 #define FLAG_RECEIVED_SUPER_ROD              0x98
 #define FLAG_RUSTBORO_NPC_TRADE_COMPLETED    0x99 // Mallow Courtyard - Chef in left room
-#define FLAG_PACIFIDLOG_NPC_TRADE_COMPLETED  0x9A
+#define FLAG_PACIFIDLOG_NPC_TRADE_COMPLETED  0x9A // Summit Arena - Fairy in break room
 #define FLAG_FORTREE_NPC_TRADE_COMPLETED     0x9B
 #define FLAG_BATTLE_FRONTIER_TRADE_DONE      0x9C
 #define FLAG_FORCE_MIRAGE_TOWER_VISIBLE      0x9D
@@ -197,8 +197,8 @@
 #define FLAG_RECEIVED_TM_SHOCK_WAVE          0xA7 // Castle Arena - Francisca's TM
 #define FLAG_RECEIVED_TM_OVERHEAT            0xA8 // Castle Arena - Flamberge's TM
 #define FLAG_RECEIVED_TM_FACADE              0xA9 // Castle Arena - Zan Partizanne's TM
-#define FLAG_RECEIVED_TM_AERIAL_ACE          0xAA
-#define FLAG_RECEIVED_TM_CALM_MIND           0xAB
+#define FLAG_RECEIVED_TM_AERIAL_ACE          0xAA // Summit Arena - Adeleine's TM
+#define FLAG_RECEIVED_TM_CALM_MIND           0xAB // Summit Arena - Ribbon's TM
 #define FLAG_RECEIVED_TM_WATER_PULSE         0xAC
 #define FLAG_HIDE_SECRET_BASE_TRAINER        0xAD
 #define FLAG_DECORATION_1                    0xAE
@@ -353,7 +353,7 @@
 #define FLAG_HIDE_FRUITY_FOREST_BWD          0x13F // Fruity Forest - Hide Bandana Waddle Dee
 #define FLAG_ICEBERG_HIT_BOMB_BLOCK          0x140 // Iceberg (1F) - Hit Bomb Block shortcut
 #define FLAG_WONDER_CARD_UNUSED_5            0x141 // Iceberg (B1F) - Ice Dragon
-#define FLAG_WONDER_CARD_UNUSED_6            0x142 // Unused
+#define FLAG_SUMMIT_ARENA_SNOWBALL_QUEST     0x142 // Summit Arena - Camper who wants to build snowman
 #define FLAG_WONDER_CARD_UNUSED_7            0x143 // Unused
 #define FLAG_WONDER_CARD_UNUSED_8            0x144 // Unused
 #define FLAG_WONDER_CARD_UNUSED_9            0x145 // Unused
@@ -518,7 +518,7 @@
 #define FLAG_ENABLE_TATE_AND_LIZA_MATCH_CALL 0x1D8
 #define FLAG_ENABLE_JUAN_MATCH_CALL          0x1D9
 
-#define FLAG_UNUSED_0x1DA                    0x1DA // Unused Flag
+#define FLAG_RECEIVED_TM_FLING               0x1DA // Summit Arena - Camper who gives Fling TM
 
 #define FLAG_SHOWN_MYSTIC_TICKET             0x1DB
 #define FLAG_DEFEATED_HO_OH                  0x1DC
@@ -1121,7 +1121,7 @@
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_7_TROPIC_MAIL                  0x42C // Iceberg (2F) - Item 3
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_8_BEAD_MAIL                    0x42D // Iceberg (3F) - Item 1
 #define FLAG_ITEM_JAGGED_PASS_BURN_HEAL                             0x42E // Iceberg (3F) - Item 2
-#define FLAG_ITEM_AQUA_HIDEOUT_B1F_MAX_ELIXIR                       0x42F
+#define FLAG_ITEM_AQUA_HIDEOUT_B1F_MAX_ELIXIR                       0x42F // Summit Arena - Item 1
 #define FLAG_ITEM_AQUA_HIDEOUT_B2F_NEST_BALL                        0x430
 #define FLAG_ITEM_MT_PYRE_EXTERIOR_MAX_POTION                       0x431
 #define FLAG_ITEM_MT_PYRE_EXTERIOR_TM_SKILL_SWAP                    0x432

@@ -1,0 +1,181 @@
+raw `
+SummitArena_Mart_MapScripts::
+	.byte 0
+`
+script SummitArena_Mart_EventScript_Clerk
+{
+	lock
+	faceplayer
+	message(gText_HowMayIServeYou)
+	waitmessage
+	pokemart(SummitArena_Mart)
+	msgbox(gText_PleaseComeAgain)
+	release
+	end
+}
+
+mart SummitArena_Mart
+{
+    ITEM_POKE_BALL
+    ITEM_GREAT_BALL
+    ITEM_MOON_BALL
+    ITEM_POTION
+    ITEM_SUPER_POTION
+    ITEM_REVIVE
+    ITEM_ANTIDOTE
+    ITEM_PARALYZE_HEAL
+    ITEM_AWAKENING
+    ITEM_BURN_HEAL
+    ITEM_ICE_HEAL
+    ITEM_REPEL
+    ITEM_SUPER_REPEL
+    ITEM_POKE_DOLL
+    ITEM_X_SPEED
+    ITEM_DIRE_HIT
+}
+
+script SummitArena_Mart_EventScript_Employee
+{
+    lock
+    faceplayer
+    msgbox("It's so crowded in the break room\. why
+            didn't more people take shelter in here?
+            Maybe we need to advertise better\. Hm\.
+
+            \qoDeals so hot, they beat the cold!\qc
+            What do you think of a slogan like that?")
+    release
+}
+
+script SummitArena_Mart_EventScript_Ribbon
+{
+    lock
+    faceplayer
+    msgbox("Love-Love Hearts are the best choice
+            for Helpers that evolve by Heart Star.
+            
+            You can check your info cards to see
+            what Helpers those are!")
+    release
+}
+
+script SummitArena_Mart_EventScript_MoveTutor
+{
+    lock
+    faceplayer
+    if(!flag(FLAG_BADGE04_GET))
+    {
+        msgbox(MoveTutor_Text_MoveTutorNotEnabled, MSGBOX_DEFAULT)
+    }
+    else
+    {
+        goto(SummitArena_Mart_EventScript_MoveTutorEnabled)
+    }
+    release   
+}
+
+script SummitArena_Mart_EventScript_MoveTutorEnabled
+{
+    msgbox("Having heard of your recent victory\.
+            I feel so invigorated! Wroaaar!
+            
+            I know some special moves that can
+            be taught to your Helpers.
+            
+            For the price of ¥2000, I'll train
+            them these new techniques.")
+    message("What do you say?
+            Which move are you interested in?")
+    waitmessage()
+    showmoneybox(0, 0)
+    multichoice(20, 0, MULTI_ICECAP_MOVELIST, FALSE)
+    copyvar(VAR_TEMP_FRONTIER_TUTOR_SELECTION, VAR_RESULT)
+    switch(var(VAR_RESULT)) {
+	case 0:
+		goto(SummitArena_Mart_EventScript_Move1)
+	case 1:
+		goto(SummitArena_Mart_EventScript_Move2)
+	case 2:
+		goto(SummitArena_Mart_EventScript_Move3)
+    case 3:
+		goto(SummitArena_Mart_EventScript_Move4)
+    case 4:
+		goto(SummitArena_Mart_EventScript_Move5)
+    case MULTI_B_PRESSED:
+        goto(MoveTutor_EventScript_MoveTutorLeave)
+    }
+}
+
+script SummitArena_Mart_EventScript_Move1
+{
+    setvar(VAR_0x8005, MOVE_GRASSY_TERRAIN)
+    special(BufferBattleFrontierTutorMoveName)
+    checkmoney(2000)
+    if(!var(VAR_RESULT))
+    {
+        goto(MoveTutor_EventScript_CantAfford)
+    }
+    move_tutor(MOVE_GRASSY_TERRAIN, MoveTutor_Text_TeachMove, MoveTutor_Text_SelectMon, MoveTutor_EventScript_MoveTutorLeave, SummitArena_Mart_EventScript_TaughtMove)
+}
+
+script SummitArena_Mart_EventScript_Move2
+{
+    setvar(VAR_0x8005, MOVE_ELECTRIC_TERRAIN)
+    special(BufferBattleFrontierTutorMoveName)
+    checkmoney(2000)
+    if(!var(VAR_RESULT))
+    {
+        goto(MoveTutor_EventScript_CantAfford)
+    }
+    move_tutor(MOVE_ELECTRIC_TERRAIN, MoveTutor_Text_TeachMove, MoveTutor_Text_SelectMon, MoveTutor_EventScript_MoveTutorLeave, SummitArena_Mart_EventScript_TaughtMove)
+}
+
+script SummitArena_Mart_EventScript_Move3
+{
+    setvar(VAR_0x8005, MOVE_MISTY_TERRAIN)
+    special(BufferBattleFrontierTutorMoveName)
+    checkmoney(2000)
+    if(!var(VAR_RESULT))
+    {
+        goto(MoveTutor_EventScript_CantAfford)
+    }
+    move_tutor(MOVE_MISTY_TERRAIN, MoveTutor_Text_TeachMove, MoveTutor_Text_SelectMon, MoveTutor_EventScript_MoveTutorLeave, SummitArena_Mart_EventScript_TaughtMove)
+}
+
+script SummitArena_Mart_EventScript_Move4
+{
+    setvar(VAR_0x8005, MOVE_PSYCHIC_TERRAIN)
+    special(BufferBattleFrontierTutorMoveName)
+    checkmoney(2000)
+    if(!var(VAR_RESULT))
+    {
+        goto(MoveTutor_EventScript_CantAfford)
+    }
+    move_tutor(MOVE_PSYCHIC_TERRAIN, MoveTutor_Text_TeachMove, MoveTutor_Text_SelectMon, MoveTutor_EventScript_MoveTutorLeave, SummitArena_Mart_EventScript_TaughtMove)
+}
+
+script SummitArena_Mart_EventScript_Move5
+{
+    setvar(VAR_0x8005, MOVE_TERRAIN_PULSE)
+    special(BufferBattleFrontierTutorMoveName)
+    checkmoney(2000)
+    if(!var(VAR_RESULT))
+    {
+        goto(MoveTutor_EventScript_CantAfford)
+    }
+    move_tutor(MOVE_TERRAIN_PULSE, MoveTutor_Text_TeachMove, MoveTutor_Text_SelectMon, MoveTutor_EventScript_MoveTutorLeave, SummitArena_Mart_EventScript_TaughtMove)
+}
+
+script SummitArena_Mart_EventScript_TaughtMove
+{
+    showmoneybox(0,0)
+    delay(16)
+    removemoney(2000)
+    updatemoneybox()
+    playse(SE_SHOP)
+    msgbox("All done! I hope you and your Helper will
+            make the most of this new technique!")
+	copyvar(VAR_0x8004, VAR_0x8008)
+    hidemoneybox()
+    release
+}

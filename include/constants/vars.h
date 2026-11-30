@@ -119,7 +119,7 @@
 #define VAR_MALLOW_COURTYARD_STATE                       0x4061 // Mallow Courtyard - Keep track of progress state
 #define VAR_ICEBERG_2F_STATE                             0x4062 // Iceberg 2F - Keep track of progress state
 #define VAR_ROUTE104_STATE                               0x4063
-#define VAR_ROUTE105_STATE                               0x4064 // Unused Var
+#define VAR_SUMMIT_ARENA_STATE                           0x4064 // Summit Arena - Keep track of progress state
 #define VAR_ROUTE106_STATE                               0x4065 // Unused Var
 #define VAR_ROUTE107_STATE                               0x4066 // Unused Var
 #define VAR_ROUTE108_STATE                               0x4067 // Unused Var

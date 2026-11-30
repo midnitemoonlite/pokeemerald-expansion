@@ -10004,6 +10004,36 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/Iceberg_3F/border.bin",
       "blockdata_filepath": "data/layouts/Iceberg_3F/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUMMIT_ARENA",
+      "name": "SummitArena_Layout",
+      "width": 41,
+      "height": 33,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_SootopolisGym",
+      "border_filepath": "data/layouts/SummitArena/border.bin",
+      "blockdata_filepath": "data/layouts/SummitArena/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUMMIT_ARENA_CENTER",
+      "name": "SummitArena_Center_Layout",
+      "width": 14,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_PokemonCenter",
+      "border_filepath": "data/layouts/SummitArena_Center/border.bin",
+      "blockdata_filepath": "data/layouts/SummitArena_Center/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUMMIT_ARENA_MART",
+      "name": "SummitArena_Mart_Layout",
+      "width": 11,
+      "height": 8,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Shop",
+      "border_filepath": "data/layouts/SummitArena_Mart/border.bin",
+      "blockdata_filepath": "data/layouts/SummitArena_Mart/map.bin"
     }
   ]
 }

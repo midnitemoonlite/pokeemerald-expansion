@@ -822,7 +822,7 @@ script ResortArena_EventScript_Challenger4
     waitmovement()
     special(RemoveCameraObject)
     trainerbattle_no_intro(TRAINER_FOSTER, ResortArena_Text_Challenger4)
-    msgbox("The stakes are steadily climbing!
+    msgbox("The hype just keeps building!
             Kirby has gone up to four wins!")
     closemessage
     playse(SE_APPLAUSE)
@@ -1023,7 +1023,7 @@ script ResortArena_EventScript_ArenaHeal
     elif(flag(FLAG_GRAND_FINALS_ACTIVE))
         {
             msgbox("Alright, one complimentary full-party
-                    heal for our pink warrior, coming up!")
+                    heal for our floaty fighter, coming up!")
             special(HealPlayerParty)
                     playse(SE_USE_ITEM)
                     message("Your party has been fully healed!")
@@ -1213,7 +1213,7 @@ script ResortArena_EventScript_GrandFinals
                 Now, let's duel! Winner take all!")
     }
     closemessage()
-    applymovement(LOCALID_ARENA_COMMENTATOR, moves(walk_in_place_fast_down * 5))
+    applymovement(LOCALID_RESORT_COMMENTATOR, moves(walk_in_place_fast_down * 5))
     msgbox("It's come down to Kirby vs. Daroach!
             Who will reign supreme in the Arena?!
             

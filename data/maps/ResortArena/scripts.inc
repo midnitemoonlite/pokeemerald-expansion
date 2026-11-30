@@ -1437,7 +1437,7 @@ ResortArena_EventScript_GrandFinals_9:
 # 1215 "data/maps/ResortArena/scripts.pory"
 	closemessage
 # 1216 "data/maps/ResortArena/scripts.pory"
-	applymovement LOCALID_ARENA_COMMENTATOR, ResortArena_EventScript_GrandFinals_Movement_7
+	applymovement LOCALID_RESORT_COMMENTATOR, ResortArena_EventScript_GrandFinals_Movement_7
 # 1217 "data/maps/ResortArena/scripts.pory"
 	msgbox ResortArena_EventScript_GrandFinals_Text_5
 # 1221 "data/maps/ResortArena/scripts.pory"
@@ -3037,7 +3037,7 @@ ResortArena_EventScript_Challenger4_Text_1:
 
 ResortArena_EventScript_Challenger4_Text_2:
 # 825 "data/maps/ResortArena/scripts.pory"
-	.string "The stakes are steadily climbing!\n"
+	.string "The hype just keeps building!\n"
 	.string "Kirby has gone up to four wins!$"
 
 ResortArena_EventScript_Challenger5_Text_0:
@@ -3122,7 +3122,7 @@ ResortArena_EventScript_ArenaHeal_Text_4:
 ResortArena_EventScript_ArenaHeal_Text_5:
 # 1025 "data/maps/ResortArena/scripts.pory"
 	.string "Alright, one complimentary full-party\n"
-	.string "heal for our pink warrior, coming up!$"
+	.string "heal for our floaty fighter, coming up!$"
 
 ResortArena_EventScript_ForfeitConfirmation_Text_0:
 # 1040 "data/maps/ResortArena/scripts.pory"

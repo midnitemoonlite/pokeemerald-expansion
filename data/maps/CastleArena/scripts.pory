@@ -738,7 +738,7 @@ script CastleArena_EventScript_GrandFinals
                 face against the generals of magic!")
     }
     closemessage()
-    applymovement(LOCALID_ARENA_COMMENTATOR, moves(walk_in_place_fast_down * 5))
+    applymovement(LOCALID_CASTLE_COMMENTATOR, moves(walk_in_place_fast_down * 5))
     msgbox("It's come down to Kirby vs.\. uh\. Zan!
             Who will reign supreme in the Arena?!
             
@@ -754,7 +754,7 @@ script CastleArena_EventScript_GrandFinals
     fadeoutbgm(1)
     delay(60)
     msgbox("Folks\. the battle of bonds has ended\.
-            The winner of this Castle Arena clash\.
+            Our brand-new Castle Arena champion\.
             
             It's the pink puffball himself!
             KIRBY WINS!")
@@ -929,6 +929,7 @@ script CastleArena_EventScript_Victory
     applymovement(LOCALID_NAGO, moves(walk_down * 6))
     waitmovement
     removeobject(LOCALID_NAGO)
+    clearflag(FLAG_FOUND_NAGO)
     setobjectxyperm(LOCALID_NAGO, 21, 28)
     addobject(LOCALID_NAGO)
     release

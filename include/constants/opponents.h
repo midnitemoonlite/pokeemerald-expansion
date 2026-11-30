@@ -107,17 +107,17 @@
 #define TRAINER_JULIE                       100 // Iceberg (2F) - Trainer 5
 #define TRAINER_BROOKE_2                    101 // Iceberg (3F) - Trainer 1
 #define TRAINER_BROOKE_3                    102 // Iceberg (3F) - Trainer 2
-#define TRAINER_BROOKE_4                    103 // Icecap Arena - Trainer 1
-#define TRAINER_BROOKE_5                    104 // Icecap Arena - Trainer 2
-#define TRAINER_PATRICIA                    105 // Icecap Arena - Trainer 3
-#define TRAINER_KINDRA                      106 // Icecap Arena - Trainer 4
-#define TRAINER_TAMMY                       107
-#define TRAINER_VALERIE_1                   108
-#define TRAINER_TASHA                       109
-#define TRAINER_VALERIE_2                   110
-#define TRAINER_VALERIE_3                   111
-#define TRAINER_VALERIE_4                   112
-#define TRAINER_VALERIE_5                   113
+#define TRAINER_BROOKE_4                    103 // Summit Arena - Trainer 1
+#define TRAINER_BROOKE_5                    104 // Summit Arena - Partner 1
+#define TRAINER_PATRICIA                    105 // Summit Arena - Trainer 2
+#define TRAINER_KINDRA                      106 // Summit Arena - Partner 2
+#define TRAINER_TAMMY                       107 // Summit Arena - Trainer 3
+#define TRAINER_VALERIE_1                   108 // Summit Arena - Partner 3
+#define TRAINER_TASHA                       109 // Summit Arena - Bandana Waddle Dee (Lovely)
+#define TRAINER_VALERIE_2                   110 // Summit Arena - Bandana Waddle Dee (Burning Leo)
+#define TRAINER_VALERIE_3                   111 // Summit Arena - Bandana Waddle Dee (Squishy)
+#define TRAINER_VALERIE_4                   112 // Summit Arena - Adeleine
+#define TRAINER_VALERIE_5                   113 // Summit Arena - Ribbon
 #define TRAINER_CINDY_1                     114
 #define TRAINER_DAPHNE                      115
 #define TRAINER_GRUNT_SPACE_CENTER_2        116

@@ -2342,7 +2342,7 @@ WaddleDeeArena_EventScript_ArenaHeal_Text_3:
 WaddleDeeArena_EventScript_ArenaHeal_Text_4:
 # 756 "data/maps/WaddleDeeArena/scripts.pory"
 	.string "Alright, one complimentary full-party\n"
-	.string "heal for our pink warrior, coming up!$"
+	.string "heal for our floaty fighter, coming up!$"
 
 WaddleDeeArena_EventScript_ForfeitConfirmation_Text_0:
 # 771 "data/maps/WaddleDeeArena/scripts.pory"

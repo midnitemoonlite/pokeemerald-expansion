@@ -1271,10 +1271,10 @@ static const struct InGameTrade sIngameTrades[] =
         .personality = 0xce1eb,
         .heldItem = ITEM_FAIRY_FEATHER,
         .mailNum = MAIL_NONE,
-        .otName = _("Knitcap"),
+        .otName = _("Fairy"),
         .otGender = FEMALE,
         .sheen = 10,
-        .requestedSpecies = SPECIES_SNOOTER
+        .requestedSpecies = SPECIES_JUNGLE_BOMB
     },
     [INGAME_TRADE_BOOLER] =
     {

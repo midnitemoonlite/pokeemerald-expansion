@@ -1871,3 +1871,8 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Iceberg_B1F/scripts.inc"
 
 	.include "data/maps/Iceberg_3F/scripts.inc"
+
+	.include "data/maps/SummitArena/scripts.inc"
+	.include "data/maps/SummitArena_Center/scripts.inc"
+
+	.include "data/maps/SummitArena_Mart/scripts.inc"

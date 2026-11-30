@@ -1071,8 +1071,8 @@ static void TilesetAnim_MauvilleGym(u16 timer)
 
 static void TilesetAnim_SootopolisGym(u16 timer)
 {
-    if (timer % 8 == 0)
-        QueueAnimTiles_SootopolisGym_Waterfalls(timer / 8);
+    if (timer % 16 == 0) // 8 originally
+        QueueAnimTiles_SootopolisGym_Waterfalls(timer / 16); // 8 originally
 }
 
 static void TilesetAnim_EliteFour(u16 timer)
@@ -1119,7 +1119,7 @@ static void QueueAnimTiles_Building_TVTurnedOn(u16 timer)
 static void QueueAnimTiles_SootopolisGym_Waterfalls(u16 timer)
 {
     u16 i = timer % min(ARRAY_COUNT(gTilesetAnims_SootopolisGym_SideWaterfall), ARRAY_COUNT(gTilesetAnims_SootopolisGym_FrontWaterfall));
-    AppendTilesetAnimToBuffer(gTilesetAnims_SootopolisGym_SideWaterfall[i], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 496)), 12 * TILE_SIZE_4BPP);
+    AppendTilesetAnimToBuffer(gTilesetAnims_SootopolisGym_SideWaterfall[i], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 464)), 12 * TILE_SIZE_4BPP); // 496 originally
     AppendTilesetAnimToBuffer(gTilesetAnims_SootopolisGym_FrontWaterfall[i], (u16 *)(BG_VRAM + TILE_OFFSET_4BPP(NUM_TILES_IN_PRIMARY + 464)), 20 * TILE_SIZE_4BPP);
 }
 
