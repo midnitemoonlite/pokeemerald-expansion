@@ -204,34 +204,36 @@ VegetableValley_EventScript_BandanaWaddleDee_1:
 # 270 "data/maps/VegetableValley/scripts.pory"
 	msgbox VegetableValley_EventScript_BandanaWaddleDee_Text_1
 # 272 "data/maps/VegetableValley/scripts.pory"
-	giveitem_msg VegetableValley_Text_ReceivedEscapeRope, ITEM_ESCAPE_ROPE, 1, MUS_RG_OBTAIN_KEY_ITEM
+	setspeaker NULL
 # 273 "data/maps/VegetableValley/scripts.pory"
+	giveitem_msg VegetableValley_Text_ReceivedEscapeRope, ITEM_ESCAPE_ROPE, 1, MUS_RG_OBTAIN_KEY_ITEM
+# 274 "data/maps/VegetableValley/scripts.pory"
 	msgbox VegetableValley_EventScript_BandanaWaddleDee_Text_2
-# 281 "data/maps/VegetableValley/scripts.pory"
-	closemessage
 # 282 "data/maps/VegetableValley/scripts.pory"
-	checkobjectat 59, 9
+	closemessage
 # 283 "data/maps/VegetableValley/scripts.pory"
+	checkobjectat 59, 9
+# 284 "data/maps/VegetableValley/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_ne VegetableValley_EventScript_BandanaWaddleDee_7
-# 290 "data/maps/VegetableValley/scripts.pory"
-	applymovement LOCALID_BWD_VEGETABLE, VegetableValley_EventScript_BandanaWaddleDee_Movement_1
 # 291 "data/maps/VegetableValley/scripts.pory"
+	applymovement LOCALID_BWD_VEGETABLE, VegetableValley_EventScript_BandanaWaddleDee_Movement_1
+# 292 "data/maps/VegetableValley/scripts.pory"
 	waitmovement
 VegetableValley_EventScript_BandanaWaddleDee_6:
-# 293 "data/maps/VegetableValley/scripts.pory"
-	removeobject LOCALID_BWD_VEGETABLE
 # 294 "data/maps/VegetableValley/scripts.pory"
-	playse SE_EXIT
+	removeobject LOCALID_BWD_VEGETABLE
 # 295 "data/maps/VegetableValley/scripts.pory"
-	waitse
+	playse SE_EXIT
 # 296 "data/maps/VegetableValley/scripts.pory"
-	setvar VAR_VEGETABLE_VALLEY_STATE, 1
+	waitse
 # 297 "data/maps/VegetableValley/scripts.pory"
-	savebgm MUS_DUMMY
+	setvar VAR_VEGETABLE_VALLEY_STATE, 1
 # 298 "data/maps/VegetableValley/scripts.pory"
-	fadedefaultbgm
+	savebgm MUS_DUMMY
 # 299 "data/maps/VegetableValley/scripts.pory"
+	fadedefaultbgm
+# 300 "data/maps/VegetableValley/scripts.pory"
 	release
 	return
 
@@ -251,9 +253,9 @@ VegetableValley_EventScript_BandanaWaddleDee_5:
 	goto VegetableValley_EventScript_BandanaWaddleDee_1
 
 VegetableValley_EventScript_BandanaWaddleDee_7:
-# 285 "data/maps/VegetableValley/scripts.pory"
-	applymovement LOCALID_BWD_VEGETABLE, VegetableValley_EventScript_BandanaWaddleDee_Movement_0
 # 286 "data/maps/VegetableValley/scripts.pory"
+	applymovement LOCALID_BWD_VEGETABLE, VegetableValley_EventScript_BandanaWaddleDee_Movement_0
+# 287 "data/maps/VegetableValley/scripts.pory"
 	waitmovement
 	goto VegetableValley_EventScript_BandanaWaddleDee_6
 
@@ -308,31 +310,31 @@ VegetableValley_EventScript_TriggerRight_Movement_0:
 	walk_up
 	step_end
 
-# 285 "data/maps/VegetableValley/scripts.pory"
+# 286 "data/maps/VegetableValley/scripts.pory"
 VegetableValley_EventScript_BandanaWaddleDee_Movement_0:
-# 285 "data/maps/VegetableValley/scripts.pory"
+# 286 "data/maps/VegetableValley/scripts.pory"
 	walk_right
-# 285 "data/maps/VegetableValley/scripts.pory"
+# 286 "data/maps/VegetableValley/scripts.pory"
 	walk_up
-# 285 "data/maps/VegetableValley/scripts.pory"
+# 286 "data/maps/VegetableValley/scripts.pory"
 	walk_up
-# 285 "data/maps/VegetableValley/scripts.pory"
+# 286 "data/maps/VegetableValley/scripts.pory"
 	walk_up
-# 285 "data/maps/VegetableValley/scripts.pory"
+# 286 "data/maps/VegetableValley/scripts.pory"
 	walk_up
 	step_end
 
-# 290 "data/maps/VegetableValley/scripts.pory"
+# 291 "data/maps/VegetableValley/scripts.pory"
 VegetableValley_EventScript_BandanaWaddleDee_Movement_1:
-# 290 "data/maps/VegetableValley/scripts.pory"
+# 291 "data/maps/VegetableValley/scripts.pory"
 	walk_left
-# 290 "data/maps/VegetableValley/scripts.pory"
+# 291 "data/maps/VegetableValley/scripts.pory"
 	walk_up
-# 290 "data/maps/VegetableValley/scripts.pory"
+# 291 "data/maps/VegetableValley/scripts.pory"
 	walk_up
-# 290 "data/maps/VegetableValley/scripts.pory"
+# 291 "data/maps/VegetableValley/scripts.pory"
 	walk_up
-# 290 "data/maps/VegetableValley/scripts.pory"
+# 291 "data/maps/VegetableValley/scripts.pory"
 	walk_up
 	step_end
 
@@ -382,7 +384,7 @@ VegetableValley_EventScript_BandanaWaddleDee_Text_1:
 	.string "this is for you!$"
 
 VegetableValley_EventScript_BandanaWaddleDee_Text_2:
-# 273 "data/maps/VegetableValley/scripts.pory"
+# 274 "data/maps/VegetableValley/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}Gooey came all the way over to town to\n"
 	.string "give this to me. I guess he could tell\l"
 	.string "you'll be gone for a while.\p"
@@ -483,10 +485,10 @@ VegetableValley_Text_Trainer6Post::
 	.string "in there who punishes trespassers!$"
 
 VegetableValley_Text_ReceivedEscapeRope::
-# 302 "data/maps/VegetableValley/scripts.pory"
-	.string "{SPEAKER NAME_NONE}Obtained the {COLOR BLUE}Cell Phone{COLOR DARK_GRAY}!$"
+# 303 "data/maps/VegetableValley/scripts.pory"
+	.string "Obtained the {COLOR BLUE}Cell Phone{COLOR DARK_GRAY}!$"
 
 VegetableValley_Text_BandanaWaddleDeeDefeat::
-# 307 "data/maps/VegetableValley/scripts.pory"
+# 308 "data/maps/VegetableValley/scripts.pory"
 	.string "Aww… I thought things would be\n"
 	.string "different this time. Good battle, Kirby!$"

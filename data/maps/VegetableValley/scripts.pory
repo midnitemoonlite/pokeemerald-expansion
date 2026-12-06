@@ -269,6 +269,7 @@ script VegetableValley_EventScript_BandanaWaddleDee
 	}
     msgbox("{SPEAKER NAME_BANDANA}Oh yeah, I almost forgot. Here, Kirby,
             this is for you!")
+    setspeaker(NULL)
     giveitem_msg(VegetableValley_Text_ReceivedEscapeRope, ITEM_ESCAPE_ROPE, 1, MUS_RG_OBTAIN_KEY_ITEM)
     msgbox("{SPEAKER NAME_BANDANA}Gooey came all the way over to town to
             give this to me. I guess he could tell
@@ -301,7 +302,7 @@ script VegetableValley_EventScript_BandanaWaddleDee
 
 text VegetableValley_Text_ReceivedEscapeRope
 {
-    "{SPEAKER NAME_NONE}Obtained the {COLOR BLUE}Cell Phone{COLOR DARK_GRAY}!"
+    "Obtained the {COLOR BLUE}Cell Phone{COLOR DARK_GRAY}!"
 }
 
 text VegetableValley_Text_BandanaWaddleDeeDefeat

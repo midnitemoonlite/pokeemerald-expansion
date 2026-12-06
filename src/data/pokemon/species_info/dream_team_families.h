@@ -27,7 +27,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LOVELY,
         .categoryName = _("Dandelion"),
         .height = 470, // Final
-        .weight = 2,
+        .weight = 4,
         .description = COMPOUND_STRING(
             "Lovely sways back and forth with a cute\n"
             "face to beguile onlookers. If that doesn't\n"
@@ -95,7 +95,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ROSELY,
         .categoryName = _("Rose Thorn"),
         .height = 473, // Final
-        .weight = 2,
+        .weight = 5,
         .description = COMPOUND_STRING(
             "Rosely's head is covered in a veil of\n"
             "vivid rose petals. Anyone who tries to\n"
@@ -155,7 +155,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SECTONIA_VINE,
         .categoryName = _("Dreamstalk"),
         .height = 2005, // Final
-        .weight = 89,
+        .weight = 568,
         .description = COMPOUND_STRING(
             "A parasitic influence on the flowers of\n"
             "a Floralian tree brought this Helper to\n"
@@ -212,7 +212,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BURNING_LEO,
         .categoryName = _("Fire Mane"),
         .height = 291, // Final
-        .weight = 15, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "Proud and kind-hearted, Burning Leo\n"
             "will share its warmth with others in\n"
@@ -270,7 +270,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ACCHI,
         .categoryName = _("Flame"),
         .height = 344, // Final
-        .weight = 81,
+        .weight = 196,
         .description = COMPOUND_STRING(
             "A reclusive Helper that makes its home\n"
             "around active volcanoes. It belches\n"
@@ -328,7 +328,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PYRIBBIT,
         .categoryName = _("Eruption"),
         .height = 929, // Final
-        .weight = 435,
+        .weight = 1032,
         .description = COMPOUND_STRING(
             "A hot-tempered toad that derives comfort\n"
             "from harsh environmental conditions. It\n"
@@ -385,7 +385,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SQUISHY,
         .categoryName = _("Sea Squid"),
         .height = 231, // Final
-        .weight = 10, //temp
+        .weight = 150, //temp
         .description = COMPOUND_STRING(
             "Usually seen underwater, it can also\n"
             "occasionally be seen surfacing or even\n"
@@ -443,7 +443,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SQUISTER,
         .categoryName = _("Torpedo"),
         .height = 276, // Final
-        .weight = 11,
+        .weight = 182,
         .description = COMPOUND_STRING(
             "By twisting and uncoiling its body,\n"
             "it rockets through the ocean at high\n"
@@ -503,7 +503,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CLAYKKEN,
         .categoryName = _("Pirate"),
         .height = 1469, // Final
-        .weight = 818,
+        .weight = 6800,
         .description = COMPOUND_STRING(
             "This nefarious troublemaker of the sea\n"
             "attacks with spiked tentacles. The wooden\n"
@@ -562,7 +562,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHIP,
         .categoryName = _("Fox Tail"),
         .height = 211, // Final
-        .weight = 16, //temp
+        .weight = 19, //temp
         .description = COMPOUND_STRING(
             "It loves nothing more than spending\n"
             "its days leaping and bouncing around.\n"
@@ -621,7 +621,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHIPPURUS,
         .categoryName = _("Grandiose"),
         .height = 377, // Final
-        .weight = 16, //temp
+        .weight = 281, //temp
         .description = COMPOUND_STRING(
             "Evolution changed its size and weight\n"
             "dramatically, but not its instinctual\n"
@@ -680,7 +680,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BRONTO_BURT,
         .categoryName = _("Soaring"),
         .height = 202, // Final
-        .weight = 16, //temp
+        .weight = 8, //temp
         .description = COMPOUND_STRING(
             "A common sight in the skies of Dream\n"
             "Land. It enjoys the thrill of dive-\n"
@@ -738,7 +738,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HALCANTO_BURT,
         .categoryName = _("Gray Sky"),
         .height = 236, // Final
-        .weight = 16, //temp
+        .weight = 14, //temp
         .description = COMPOUND_STRING(
             "Halcanto Burt's similar build to Bronto\n"
             "Burt despite hailing from the distant\n"
@@ -796,7 +796,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CAPILLER,
         .categoryName = _("Caterpillar"),
         .height = 273, // Final
-        .weight = 16, //temp
+        .weight = 23, //temp
         .description = COMPOUND_STRING(
             "Capillers have a habit of falling from\n"
             "trees or burrowing out of fruit when\n"
@@ -854,7 +854,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PUPA,
         .categoryName = _("Chrysalis"),
         .height = 170, // Final
-        .weight = 16, //temp
+        .weight = 41, //temp
         .description = COMPOUND_STRING(
             "Pupa's body is completely immobile.\n"
             "It spews string from its rear to\n"
@@ -913,7 +913,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUTTERFLY,
         .categoryName = _("Papillon"),
         .height = 145, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "The sight of butterflies is often\n"
             "viewed as a symbol of peace in Dream\n"
@@ -973,7 +973,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUTTERFLY,
         .categoryName = _("Kaleidoscope"),
         .height = 145, // Final
-        .weight = 16, //temp
+        .weight = 4, //temp
         .description = COMPOUND_STRING(
             "The sight of a butterfly was once\n"
             "believed to be an omen of approaching\n"
@@ -1033,7 +1033,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHICK,
         .categoryName = _("Eggshell"),
         .height = 163, // Final
-        .weight = 16, //temp
+        .weight = 6, //temp
         .description = COMPOUND_STRING(
             "A newborn chick that stays inside\n"
             "its egg for comfort. It is highly\n"
@@ -1093,7 +1093,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TWIZZY,
         .categoryName = _("Chirping"),
         .height = 173, // Final
-        .weight = 16, //temp
+        .weight = 6, //temp
         .description = COMPOUND_STRING(
             "They spend most of their time roosting\n"
             "rather than flying. It's said to be\n"
@@ -1153,7 +1153,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TOOKEY,
         .categoryName = _("Chicken"),
         .height = 200, // Final
-        .weight = 16, //temp
+        .weight = 29, //temp
         .description = COMPOUND_STRING(
             "Tookeys communicate to Twizzies and\n"
             "one another with melodious clucks,\n"
@@ -1211,7 +1211,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PICHIKURI,
         .categoryName = _("Bad Egg"),
         .height = 559, // Final?
-        .weight = 16, //temp
+        .weight = 184, //temp
         .description = COMPOUND_STRING(
             "The helmet Pichikuri wears is actually\n"
             "a remnant of its old eggshell; toxic\n"
@@ -1270,7 +1270,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WADDLE_DOO,
         .categoryName = _("Single Eye"),
         .height = 189, // Final
-        .weight = 16, //temp
+        .weight = 55, //temp
         .description = COMPOUND_STRING(
             "A close relative of the Waddle Dee,\n"
             "distinguished by its one round eye.\n"
@@ -1329,7 +1329,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KING_DOO,
         .categoryName = _("Cycloptic"),
         .height = 421, // Final
-        .weight = 16, //temp
+        .weight = 181, //temp
         .description = COMPOUND_STRING(
             "This self-proclaimed king of Waddle\n"
             "Doos has a grudge against the much\n"
@@ -1387,7 +1387,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BEANBON,
         .categoryName = _("Sprout"),
         .height = 257, // Final
-        .weight = 16, //temp
+        .weight = 13, //temp
         .description = COMPOUND_STRING(
             "An adaptable species that hails from\n"
             "the Popopo Islands on the southern\n"
@@ -1448,7 +1448,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BEANBON,
         .categoryName = _("Sprout"),
         .height = 277, // Final
-        .weight = 16, //temp
+        .weight = 2, //temp
         .description = COMPOUND_STRING(
             "The type of Beanbon seen inhabiting\n"
             "deserts and caves are known as Mummbons.\n"
@@ -1509,7 +1509,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BEANBON,
         .categoryName = _("Sprout"),
         .height = 267, // Final
-        .weight = 16, //temp
+        .weight = 13, //temp
         .description = COMPOUND_STRING(
             "The type of Beanbon seen inhabiting\n"
             "graveyards and buildings are known as\n"
@@ -1570,7 +1570,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BIG_BEANBON,
         .categoryName = _("Seedbearing"),
         .height = 505, // Final
-        .weight = 16, //temp
+        .weight = 343, //temp
         .description = COMPOUND_STRING(
             "In the right conditions, Beanbons can\n"
             "grow to quite a large size. They use\n"
@@ -1629,7 +1629,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BIGGER_BEANBON,
         .categoryName = _("Overgrown"),
         .height = 924, // Final
-        .weight = 16, //temp
+        .weight = 1214, //temp
         .description = COMPOUND_STRING(
             "A hypertrophic specimen among Beanbon,\n"
             "its constant growth seems to wear on it.\n"
@@ -1688,7 +1688,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BIG_MUMMBON,
         .categoryName = _("Mummified"),
         .height = 505, // Final
-        .weight = 16, //temp
+        .weight = 6, //temp
         .description = COMPOUND_STRING(
             "Big Mummbon's bandages lose shape and\n"
             "unravel upon defeat. Though it appears\n"
@@ -1747,7 +1747,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BIG_ZOMBON,
         .categoryName = _("Zombified"),
         .height = 524, // Final
-        .weight = 16, //temp
+        .weight = 242, //temp
         .description = COMPOUND_STRING(
             "Big Zombons live deep underground, only\n"
             "rising up when stirred by noise. The\n"
@@ -1805,7 +1805,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GAW_GAW,
         .categoryName = _("Feral"),
         .height = 256, // Final
-        .weight = 16, //temp
+        .weight = 42, //temp
         .description = COMPOUND_STRING(
             "It digs through soil with large claws\n"
             "in search of food. Gaw Gaw is very\n"
@@ -1864,7 +1864,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GAO_GAO,
         .categoryName = _("Wild Animal"),
         .height = 378, // Final
-        .weight = 16, //temp
+        .weight = 376, //temp
         .description = COMPOUND_STRING(
             "Gao Gao's claws are powerful enough to\n"
             "tear through solid rock. Its signature\n"
@@ -1923,7 +1923,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CAPPY,
         .categoryName = _("Mushroom"),
         .height = 196, // Final
-        .weight = 16, //temp
+        .weight = 36, //temp
         .description = COMPOUND_STRING(
             "It's unclear whether Cappy is really a\n"
             "walking mushroom, or if it just looks\n"
@@ -1984,7 +1984,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_POISON_MASH,
         .categoryName = _("Mushroom"),
         .height = 218, // Final
-        .weight = 16, //temp
+        .weight = 44, //temp
         .description = COMPOUND_STRING(
             "As it hops, it scatters spores that\n"
             "propagate other mushrooms. The vivid\n"
@@ -2041,7 +2041,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_POPPY_BROS_JR,
         .categoryName = _("Pyrotechnics"),
         .height = 232, // Final
-        .weight = 16, //temp
+        .weight = 13, //temp
         .description = COMPOUND_STRING(
             "A fun-loving Helper, Poppy Bros. Jr.\n"
             "tries to bring smiles through circus\n"
@@ -2099,7 +2099,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_POPPY_BROS_SR,
         .categoryName = _("Jester"),
         .height = 382, // Final
-        .weight = 16, //temp
+        .weight = 33, //temp
         .description = COMPOUND_STRING(
             "Poppy Bros. Sr. performs best in\n"
             "pairs with one another. The younger\n"
@@ -2158,7 +2158,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_UFO,
         .categoryName = _("Unidentified"),
         .height = 256, // Final?
-        .weight = 427, //temp
+        .weight = 274, //temp
         .description = COMPOUND_STRING(
             "Consider yourself lucky if you recruit\n"
             "a UFO! These mysterious flying saucers\n"
@@ -2216,7 +2216,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BLADE_KNIGHT,
         .categoryName = _("Sword-Swing"),
         .height = 288, // Final
-        .weight = 16,
+        .weight = 80,
         .description = COMPOUND_STRING(
             "Blade Knight is a Helper of few words,\n"
             "instead communicating its feelings\n"
@@ -2276,7 +2276,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GIGANT_EDGE,
         .categoryName = _("Greatsword"),
         .height = 496, // Final
-        .weight = 16,
+        .weight = 943,
         .description = COMPOUND_STRING(
             "What should be a two-handed sword is\n"
             "effortlessly swung in one hand by the\n"
@@ -2336,7 +2336,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_IGNITE_EDGE,
         .categoryName = _("Sizzle Sword"),
         .height = 698, // Final?
-        .weight = 16,
+        .weight = 1462,
         .description = COMPOUND_STRING(
             "Pillars of flame erupt from the earth\n"
             "where Ignite Edge's sword strikes. The\n"
@@ -2393,7 +2393,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SIR_KIBBLE,
         .categoryName = _("Cutter Blade"),
         .height = 250, // Final
-        .weight = 16,
+        .weight = 64,
         .description = COMPOUND_STRING(
             "It wields a bladed boomerang known as a\n"
             "cutter, wearing it like a helmet crest.\n"
@@ -2452,7 +2452,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KIBBLE_BLADE,
         .categoryName = _("Armor Crest"),
         .height = 492, // Final
-        .weight = 16,
+        .weight = 393,
         .description = COMPOUND_STRING(
             "While cutters are best known as throwable\n"
             "weapons, Kibble Blade is skilled at using\n"
@@ -2511,7 +2511,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FROST_KIBBLE_BLADE,
         .categoryName = _("Blizz Cutter"),
         .height = 529, // Final?
-        .weight = 16,
+        .weight = 1087,
         .description = COMPOUND_STRING(
             "Frost Kibble Blade's ice-coated cutter\n"
             "freezes anything it hits. To toughen\n"
@@ -2569,7 +2569,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NEEDLOUS,
         .categoryName = _("Larval"),
         .height = 176, // Final
-        .weight = 16, //temp
+        .weight = 14, //temp
         .description = COMPOUND_STRING(
             "Don't be fooled by the sight of Needlous\n"
             "inching slowly along the ground. It can\n"
@@ -2627,7 +2627,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PUNC,
         .categoryName = _("Cocoon"),
         .height = 252, // Final
-        .weight = 16, //temp
+        .weight = 25, //temp
         .description = COMPOUND_STRING(
             "Its plated shell functions like a\n"
             "cocoon, shielding the vulnerable\n"
@@ -2686,7 +2686,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PIERCE,
         .categoryName = _("Bee"),
         .height = 200, // Final
-        .weight = 16, //temp
+        .weight = 21, //temp
         .description = COMPOUND_STRING(
             "It has no stinger, but this diligent\n"
             "Helper carries a spear at all times,\n"
@@ -2742,7 +2742,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BROOM_HATTER,
         .categoryName = _("Cleaning"),
         .height = 205, // Final
-        .weight = 16, //temp
+        .weight = 11, //temp
         .description = COMPOUND_STRING(
             "It spends day and night sweeping up\n"
             "everything it sees. It's so busy\n"
@@ -2801,7 +2801,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KEKE,
         .categoryName = _("Witch"),
         .height = 233, // Final
-        .weight = 16, //temp
+        .weight = 26, //temp
         .description = COMPOUND_STRING(
             "Keke spends its days lazily flying\n"
             "around in search of places to clean.\n"
@@ -2859,7 +2859,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GRYLL,
         .categoryName = _("Broom Flier"),
         .height = 307, // Final
-        .weight = 16, //temp
+        .weight = 129, //temp
         .description = COMPOUND_STRING(
             "Gryll's motives and origins are unknown.\n"
             "They fly through the vast reaches of\n"
@@ -2916,7 +2916,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_AWOOFY,
         .categoryName = _("Tame"),
         .height = 266, // Final
-        .weight = 16, //temp
+        .weight = 38, //temp
         .description = COMPOUND_STRING(
             "A beast that came from another world.\n"
             "Awoofies get along so well with Waddle\n"
@@ -2976,7 +2976,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PRIMAL_AWOOFY,
         .categoryName = _("Primeval"),
         .height = 452, // Final?
-        .weight = 16, //temp
+        .weight = 244, //temp
         .description = COMPOUND_STRING(
             "Normally residing in far-off deserts\n"
             "and craglands, Primal Awoofies\n"
@@ -3034,7 +3034,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KABU,
         .categoryName = _("Stone Head"),
         .height = 213, // Final
-        .weight = 16, //temp
+        .weight = 128, //temp
         .description = COMPOUND_STRING(
             "A stone sculpture with mysterious\n"
             "powers. Legends say that a mighty\n"
@@ -3093,7 +3093,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BIG_KABU,
         .categoryName = _("Stone Tower"),
         .height = 454, // Final?
-        .weight = 16, //temp
+        .weight = 805, //temp
         .description = COMPOUND_STRING(
             "Those who watch Big Kabu open its\n"
             "mouth and release Kabus from inside\n"
@@ -3151,7 +3151,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BLIPPER,
         .categoryName = _("Goggles"),
         .height = 198, // Final
-        .weight = 16, //temp
+        .weight = 10, //temp
         .description = COMPOUND_STRING(
             "The most common resident of Dream Land's\n"
             "waters. Some think Blipper's goggles\n"
@@ -3211,7 +3211,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MAMATEE,
         .categoryName = _("Maternal"),
         .height = 403, // Final
-        .weight = 16, //temp
+        .weight = 368, //temp
         .description = COMPOUND_STRING(
             "Mamatee has earned the nickname of\n"
             "'Mother of the Blippers' for its\n"
@@ -3269,7 +3269,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BLING_BLIPPER,
         .categoryName = _("Big Catch"),
         .height = 710, // Final
-        .weight = 16, //temp
+        .weight = 3958, //temp
         .description = COMPOUND_STRING(
             "This oversized golden Blipper has\n"
             "become the stuff of legends in Waddle\n"
@@ -3326,7 +3326,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LEAFAN,
         .categoryName = _("Leaf"),
         .height = 223, // Final
-        .weight = 16, //temp
+        .weight = 5, //temp
         .description = COMPOUND_STRING(
             "Leafan is so light the wind is able to\n"
             "carry it. It floats like a propeller,\n"
@@ -3385,7 +3385,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BULBY,
         .categoryName = _("Flowering"),
         .height = 452, // Final
-        .weight = 16, //temp
+        .weight = 52, //temp
         .description = COMPOUND_STRING(
             "Bulby spends most of its day buried\n"
             "underground, with its flower above\n"
@@ -3442,7 +3442,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BEETLEY,
         .categoryName = _("Insectoid"),
         .height = 205, // Final
-        .weight = 16, //temp
+        .weight = 22, //temp
         .description = COMPOUND_STRING(
             "It was recently crowned the new king\n"
             "of insects for its incredible\n"
@@ -3502,7 +3502,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HORNHEAD,
         .categoryName = _("Rhino Horn"),
         .height = 361, // Final
-        .weight = 16, //temp
+        .weight = 584, //temp
         .description = COMPOUND_STRING(
             "Hornhead's horn is stronger than\n"
             "Beetley's several times over, but it\n"
@@ -3560,7 +3560,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUGZZY,
         .categoryName = _("Mandibles"),
         .height = 522, // Final
-        .weight = 16, //temp
+        .weight = 427, //temp
         .description = COMPOUND_STRING(
             "The former king of insects passed\n"
             "on its title due to its old age.\n"
@@ -3618,7 +3618,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MR_ANGLEP,
         .categoryName = _("Bad Apple"),
         .height = 255, // Final
-        .weight = 16, //temp
+        .weight = 5, //temp
         .description = COMPOUND_STRING(
             "What appears to be a friendly apple\n"
             "will show off its scary side when\n"
@@ -3676,7 +3676,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MR_P_UMPKIN,
         .categoryName = _("Bad Pumpkin"),
         .height = 220, // Final
-        .weight = 16, //temp
+        .weight = 15, //temp
         .description = COMPOUND_STRING(
             "Mr. P. Umpkin masquerades itself to\n"
             "scare others. It rests on walls like\n"
@@ -3732,7 +3732,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SULKWORM,
         .categoryName = _("Sluggish"),
         .height = 828, // Final
-        .weight = 16, //temp
+        .weight = 2, //temp
         .description = COMPOUND_STRING(
             "Sulkworm develops at a much slower\n"
             "rate than other bugs due to its\n"
@@ -3792,7 +3792,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FANGORA,
         .categoryName = _("Draconic"),
         .height = 1515, // Final
-        .weight = 16, //temp
+        .weight = 7, //temp
         .description = COMPOUND_STRING(
             "Fangora is said to be the guardian\n"
             "of a world made of yarn. With hot\n"
@@ -3849,7 +3849,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUTTONFLY,
         .categoryName = _("Craft Bug"),
         .height = 159, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "Buttonfly and its relatives come in a\n"
             "variety of colors. Their dream is\n"
@@ -3907,7 +3907,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ORBITFLY,
         .categoryName = _("Space Bug"),
         .height = 212, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "At last, the Buttonfly's dream is\n"
             "achieved; Orbitflies travel in\n"
@@ -3963,7 +3963,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MAIGA,
         .categoryName = _("Blob"),
         .height = 167, // Final
-        .weight = 16, //temp
+        .weight = 4, //temp
         .description = COMPOUND_STRING(
             "Once Maiga sticks to something, it's\n"
             "difficult to remove it. Though it's\n"
@@ -4021,7 +4021,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_POPON,
         .categoryName = _("Glob"),
         .height = 700, // Final
-        .weight = 16, //temp
+        .weight = 90, //temp
         .description = COMPOUND_STRING(
             "Popon is capable of stretching and\n"
             "collapsing its body. It can even\n"
@@ -4079,7 +4079,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CONER,
         .categoryName = _("Hermit Crab"),
         .height = 219, // Final
-        .weight = 16, //temp
+        .weight = 123, //temp
         .description = COMPOUND_STRING(
             "Coner is said to be one of the oldest\n"
             "residents of Dream Land. Thanks to\n"
@@ -4138,7 +4138,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DRIFTER,
         .categoryName = _("Parasol"),
         .height = 212, // Final
-        .weight = 16, //temp
+        .weight = 12, //temp
         .description = COMPOUND_STRING(
             "Also known as Floaty the Drifter,\n"
             "this living parasol disguises itself\n"
@@ -4197,7 +4197,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_JUMPER_SHOOT,
         .categoryName = _("Kasa-obake"),
         .height = 422, // Final
-        .weight = 16, //temp
+        .weight = 75, //temp
         .description = COMPOUND_STRING(
             "A spirit that haunts an old umbrella.\n"
             "It gets tired from hopping around\n"
@@ -4255,7 +4255,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PIERRE,
         .categoryName = _("Juggling"),
         .height = 344, // Final
-        .weight = 16, //temp
+        .weight = 57, //temp
         .description = COMPOUND_STRING(
             "This travelling clown is almost always\n"
             "seen juggling blocks of various shapes;\n"
@@ -4314,7 +4314,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CLOWN_ACROBOT,
         .categoryName = _("Performer"),
         .height = 307, // Final
-        .weight = 16, //temp
+        .weight = 50, //temp
         .description = COMPOUND_STRING(
             "A master in the art of circus tricks,\n"
             "Clown Acrobot wants nothing more than\n"
@@ -4371,7 +4371,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SPARKY,
         .categoryName = _("Electric Orb"),
         .height = 204, // Final
-        .weight = 16, //temp
+        .weight = 11, //temp
         .description = COMPOUND_STRING(
             "Using the orbs on its body, it can\n"
             "generate an electric barrier around\n"
@@ -4429,7 +4429,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MASTER_GREEN,
         .categoryName = _("Jellyfish"),
         .height = 288, // Final
-        .weight = 16, //temp
+        .weight = 182, //temp
         .description = COMPOUND_STRING(
             "A distant, electricity-wielding cousin\n"
             "of Squishy. Contrary to what its name\n"
@@ -4489,7 +4489,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MR_FLOATY,
         .categoryName = _("Moist Walrus"),
         .height = 554, // Final
-        .weight = 16, //temp
+        .weight = 623, //temp
         .description = COMPOUND_STRING(
             "If it doesn't have water to bathe\n"
             "in, it gets panicked and agitated.\n"
@@ -4550,7 +4550,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MR_FROSTY,
         .categoryName = _("Ice Walrus"),
         .height = 522, // Final
-        .weight = 16, //temp
+        .weight = 626, //temp
         .description = COMPOUND_STRING(
             "The ever-graceful Mr. Frosty hurls\n"
             "ice and snow at its targets using\n"
@@ -4607,7 +4607,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FLOTZO,
         .categoryName = _("Octopus"),
         .height = 245, // Final
-        .weight = 16, //temp
+        .weight = 168, //temp
         .description = COMPOUND_STRING(
             "It's normally rarer than Squishy, but\n"
             "has made a resurgence lately. It has\n"
@@ -4666,7 +4666,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FLOTZO_BORG,
         .categoryName = _("Diver"),
         .height = 938, // Final
-        .weight = 16, //temp
+        .weight = 2043, //temp
         .description = COMPOUND_STRING(
             "Flotzo Borg's helmet obviously isn't\n"
             "for breathing underwater; rather,\n"
@@ -4726,7 +4726,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GIANT_FLOTZO,
         .categoryName = _("Diver"),
         .height = 2598, // Final
-        .weight = 16, //temp
+        .weight = 5307, //temp
         .description = COMPOUND_STRING(
             "These garguantuan Flotzos terrorize\n"
             "any ships that sail through its\n"
@@ -4785,7 +4785,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ROCKY,
         .categoryName = _("Stone"),
         .height = 243, // Final
-        .weight = 16, //temp
+        .weight = 312, //temp
         .description = COMPOUND_STRING(
             "Rocky may be small, but its body\n"
             "is extremely durable. It can level\n"
@@ -4845,7 +4845,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GIANT_ROCKY,
         .categoryName = _("Boulder"),
         .height = 378, // Final
-        .weight = 16, //temp
+        .weight = 598, //temp
         .description = COMPOUND_STRING(
             "Giant Rocky is so heavy, it can't lift\n"
             "itself up with its feet. Instead of\n"
@@ -4906,7 +4906,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MOUNDO,
         .categoryName = _("Mountainous"),
         .height = 496, // Final
-        .weight = 16, //temp
+        .weight = 2089, //temp
         .description = COMPOUND_STRING(
             "The earth quakes with every step\n"
             "Moundo takes. It can increase its\n"
@@ -4963,10 +4963,10 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BATTY,
         .categoryName = _("Mini Bat"),
         .height = 167, // Final
-        .weight = 16, //temp
+        .weight = 5, //temp
         .description = COMPOUND_STRING(
             "It has a fickle mind, chasing down\n"
-            "passerby before giving up without\n"
+            "passersby before giving up without\n"
             "reason. It's difficult to spot when\n"
             "hanging upside down on a ceiling."),
         .pokemonScale = 256,
@@ -5021,7 +5021,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PRICKLEBAT,
         .categoryName = _("Thorn Bat"),
         .height = 438, // Final
-        .weight = 16, //temp
+        .weight = 192, //temp
         .description = COMPOUND_STRING(
             "Sharp thorns protect its sensitive\n"
             "body as it prepares for evolution.\n"
@@ -5078,7 +5078,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUZZYBAT,
         .categoryName = _("Leader Bat"),
         .height = 276, // Final
-        .weight = 16, //temp
+        .weight = 7, //temp
         .description = COMPOUND_STRING(
             "Though strong, Buzzybat is also\n"
             "quite cheap and cowardly, calling\n"
@@ -5137,7 +5137,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUZZYBAT,
         .categoryName = _("Tombstone"),
         .height = 590, // Final
-        .weight = 16, //temp
+        .weight = 1124, //temp
         .description = COMPOUND_STRING(
             "When pushed into a corner, Buzzybat\n"
             "transforms into Mono Grave, a flying\n"
@@ -5195,7 +5195,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FLAMER,
         .categoryName = _("Burning"),
         .height = 226, // Final
-        .weight = 16, //temp
+        .weight = 121, //temp
         .description = COMPOUND_STRING(
             "It stores volatile chemicals in its\n"
             "body. By burning and expelling them\n"
@@ -5252,7 +5252,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHAIN_FLAMER,
         .categoryName = _("Chainlink"),
         .height = 1383, // Final
-        .weight = 16, //temp
+        .weight = 855, //temp
         .description = COMPOUND_STRING(
             "Groups of Flamers travel in lines.\n"
             "Red Flamers lead, and green Flamers\n"
@@ -5309,7 +5309,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BOXIN,
         .categoryName = _("Disciple"),
         .height = 200, // Final
-        .weight = 16, //temp
+        .weight = 48, //temp
         .description = COMPOUND_STRING(
             "Boxins are constantly training under\n"
             "the watch of Box Boxer. Their combat\n"
@@ -5367,7 +5367,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUN,
         .categoryName = _("Toss"),
         .height = 356, // Final
-        .weight = 16, //temp
+        .weight = 154, //temp
         .description = COMPOUND_STRING(
             "In place of arms, Bun uses prehensile\n"
             "ears in combat. It knocks foes down\n"
@@ -5428,7 +5428,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BOX_BOXER,
         .categoryName = _("Martial Arts"),
         .height = 444, // Final
-        .weight = 16, //temp
+        .weight = 378, //temp
         .description = COMPOUND_STRING(
             "It can't see well through its fur\n"
             "and folds, so it uses its keen sense\n"
@@ -5485,7 +5485,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_EMBA,
         .categoryName = _("Fireball"),
         .height = 522, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "It might look like a simple yarn\n"
             "patch, but it will still burn you if\n"
@@ -5543,7 +5543,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CANDLEMANDER,
         .categoryName = _("Salamander"),
         .height = 409, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "Candlemander's burning body is a\n"
             "self-serving light source, allowing\n"
@@ -5603,7 +5603,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_EMBACONDA,
         .categoryName = _("Fire Snake"),
         .height = 1872, // Final
-        .weight = 16, //temp
+        .weight = 6, //temp
         .description = COMPOUND_STRING(
             "Embaconda swallows anything of\n"
             "interest whole, keeping it secure\n"
@@ -5661,7 +5661,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_EMBIRD,
         .categoryName = _("Hatchling"),
         .height = 167, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "Young Embirds are eager to prove\n"
             "their might in battle and flight,\n"
@@ -5719,7 +5719,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HOT_WINGS,
         .categoryName = _("Phoenix"),
         .height = 1110, // Final
-        .weight = 16, //temp
+        .weight = 5, //temp
         .description = COMPOUND_STRING(
             "Hot Wings makes its nest deep within\n"
             "volcanic craters. It will go on\n"
@@ -5776,7 +5776,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 224, //temp
         .description = COMPOUND_STRING(
             "It relies on plated shields with\n"
             "elemental powers to defend itself.\n"
@@ -5838,7 +5838,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -5900,7 +5900,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -5962,7 +5962,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 1284, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6024,7 +6024,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6086,7 +6086,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6148,7 +6148,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6210,7 +6210,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6272,7 +6272,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 829, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6334,7 +6334,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 1002, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6396,7 +6396,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6458,7 +6458,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 454, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6520,7 +6520,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 748, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6582,7 +6582,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6644,7 +6644,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 1289, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6706,7 +6706,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 486, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6768,7 +6768,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6830,7 +6830,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 478, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6892,7 +6892,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUARD,
         .categoryName = _("Shield"),
         .height = 416, // Final
-        .weight = 16, //temp
+        .weight = 672, //temp
         .description = COMPOUND_STRING(
             "Any shield Guard uses has its own\n"
             "strengths and weaknesses to consider.\n"
@@ -6953,7 +6953,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SOLITE,
         .categoryName = _("Luminescent"),
         .height = 321, // Final
-        .weight = 16, //temp
+        .weight = 29, //temp
         .description = COMPOUND_STRING(
             "It can live in dark areas without\n"
             "issue thanks to the light on its\n"
@@ -7012,7 +7012,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TRANSFORMER,
         .categoryName = _("Mix"),
         .height = 230, // Final
-        .weight = 16, //temp
+        .weight = 19, //temp
         .description = COMPOUND_STRING(
             "It can mimic the look and powers of\n"
             "anyone it's met by rolling the slot\n"
@@ -7069,7 +7069,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FOLEY,
         .categoryName = _("Bomb Seed"),
         .height = 250, // Final
-        .weight = 16,
+        .weight = 22,
         .description = COMPOUND_STRING(
             "Foley flies through the air by twirling\n"
             "its two leaves like a propeller. When\n"
@@ -7128,7 +7128,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_JUNGLE_BOMB,
         .categoryName = _("Bomb Fruit"),
         .height = 281, // Final
-        .weight = 16,
+        .weight = 58,
         .description = COMPOUND_STRING(
             "Rather than seeds, this mischievous fruit\n"
             "grows bombs inside it. It marches up to\n"
@@ -7189,7 +7189,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_COBGOBLIN,
         .categoryName = _("Bomb Cob"),
         .height = 811, // Final
-        .weight = 16,
+        .weight = 447,
         .description = COMPOUND_STRING(
             "What looks like leaves on its head are\n"
             "actually extendable tendrils. It ensnares\n"
@@ -7247,7 +7247,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PHAN_PHAN,
         .categoryName = _("Elephant"),
         .height = 373, // Final
-        .weight = 16, //temp
+        .weight = 623, //temp
         .description = COMPOUND_STRING(
             "Phan Phan has a carefree and playful\n"
             "personality, but it seems unaware of\n"
@@ -7307,7 +7307,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FRIDGY,
         .categoryName = _("Mammoth"),
         .height = 1096, // Final
-        .weight = 16, //temp
+        .weight = 1026, //temp
         .description = COMPOUND_STRING(
             "With its massive tusks, it can carry\n"
             "far heavier objects than the already\n"
@@ -7365,7 +7365,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KACTI,
         .categoryName = _("Cactus"),
         .height = 225, // Final
-        .weight = 16,
+        .weight = 138,
         .description = COMPOUND_STRING(
             "Kacti has flexible limbs, allowing them\n"
             "to morph into different shapes. Groups\n"
@@ -7425,7 +7425,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_STACTUS,
         .categoryName = _("Stacking"),
         .height = 514, // Final
-        .weight = 16,
+        .weight = 442,
         .description = COMPOUND_STRING(
             "It's rare to see a lone Stactus head;\n"
             "more commonly, several of them will\n"
@@ -7485,7 +7485,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CRAZY_STACTUS,
         .categoryName = _("Shimmy"),
         .height = 1610, // Final
-        .weight = 16,
+        .weight = 1687,
         .description = COMPOUND_STRING(
             "Several Stactus heads have merged into\n"
             "a single entity that sways back and forth\n"
@@ -7543,7 +7543,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GATOR,
         .categoryName = _("Alligator"),
         .height = 181, // Final
-        .weight = 16,
+        .weight = 31,
         .description = COMPOUND_STRING(
             "This foul-tempered Helper will gnaw\n"
             "stubbornly on anything it sees. Its\n"
@@ -7603,7 +7603,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GNAWCODILE,
         .categoryName = _("Crocodile"),
         .height = 1154, // Final?
-        .weight = 16,
+        .weight = 1146,
         .description = COMPOUND_STRING(
             "With a thick hide and strong muscles,\n"
             "Gnawcodile can swim against any current.\n"
@@ -7661,7 +7661,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GLUNK,
         .categoryName = _("Anemone"),
         .height = 243, // Final
-        .weight = 16,
+        .weight = 20,
         .description = COMPOUND_STRING(
             "Glunk attacks by shooting pellets\n"
             "out of its many tendrils. Since it\n"
@@ -7722,7 +7722,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DEEPSEE,
         .categoryName = _("Sea Ferry"),
         .height = 695, // Final
-        .weight = 16,
+        .weight = 1026,
         .description = COMPOUND_STRING(
             "Deepsee is actually the anemone on\n"
             "top, masquerading as a sturdy shell.\n"
@@ -7780,7 +7780,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SLIPPY,
         .categoryName = _("Frog"),
         .height = 218, // Final
-        .weight = 16,
+        .weight = 13,
         .description = COMPOUND_STRING(
             "Slippy's well-developed feet let it\n"
             "leap high in the air as well as swim\n"
@@ -7839,7 +7839,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SIR_SLIPPY,
         .categoryName = _("Conceited"),
         .height = 218, // Final?
-        .weight = 16,
+        .weight = 13,
         .description = COMPOUND_STRING(
             "It doesn't look much different than\n"
             "Slippy, and it's not much stronger\n"
@@ -7897,7 +7897,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CRABY,
         .categoryName = _("Pinchy"),
         .height = 200, // Final
-        .weight = 16,
+        .weight = 33,
         .description = COMPOUND_STRING(
             "Debates ensue over which is more\n"
             "painful: the tight pinch of Craby's\n"
@@ -7954,7 +7954,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CAPSULE_J,
         .categoryName = _("Jetpack"),
         .height = 209, // Final
-        .weight = 16,
+        .weight = 135,
         .description = COMPOUND_STRING(
             "A robotic Helper who can fly with the\n"
             "help of its rocket pack. It's been\n"
@@ -8011,7 +8011,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CAPSULE_J2,
         .categoryName = _("Booster"),
         .height = 218, // Final
-        .weight = 16,
+        .weight = 147,
         .description = COMPOUND_STRING(
             "Capsule J2 is built off of a heavily\n"
             "modified Capsule J base. This reissue\n"
@@ -8068,7 +8068,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CAPSULE_J3,
         .categoryName = _("New Gen"),
         .height = 284, // Final
-        .weight = 16,
+        .weight = 191,
         .description = COMPOUND_STRING(
             "The latest in the Capsule J series, this\n"
             "sleek and modern new design made its\n"
@@ -8125,7 +8125,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LASER_BALL,
         .categoryName = _("Plasma Globe"),
         .height = 218, // Final
-        .weight = 16,
+        .weight = 6,
         .description = COMPOUND_STRING(
             "It rides through the air using\n"
             "electromagnetic waves, and can also\n"
@@ -8183,7 +8183,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PLASMA_WISP,
         .categoryName = _("Static Shock"),
         .height = 309, // Final
-        .weight = 16,
+        .weight = 3,
         .description = COMPOUND_STRING(
             "By building up friction against air\n"
             "particles as it flies about, Plasma\n"
@@ -8239,7 +8239,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SODORY,
         .categoryName = _("Living Sword"),
         .height = 243, // Final
-        .weight = 16,
+        .weight = 19,
         .description = COMPOUND_STRING(
             "It moves by stretching and flapping\n"
             "its wing-like hilt. When Sodory needs\n"
@@ -8297,7 +8297,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HELMEE,
         .categoryName = _("Living Helm"),
         .height = 200, // Final
-        .weight = 16,
+        .weight = 32,
         .description = COMPOUND_STRING(
             "This ensemble of armor is protective\n"
             "of its territory but not aggressive;\n"
@@ -8355,7 +8355,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GHOST_KNIGHT,
         .categoryName = _("Dead Knight"),
         .height = 237, // Final
-        .weight = 16,
+        .weight = 97,
         .description = COMPOUND_STRING(
             "With no life to fear losing, it charges\n"
             "valiantly into battle after battle. It\n"
@@ -8412,7 +8412,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BANG_BANG,
         .categoryName = _("Missile"),
         .height = 200, // Final
-        .weight = 16,
+        .weight = 239,
         .description = COMPOUND_STRING(
             "Bang Bang has a nervous disposition,\n"
             "but will occasionally take to the sky.\n"
@@ -8470,7 +8470,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BIG_MISSILE,
         .categoryName = _("Launcher"),
         .height = 881, // Final
-        .weight = 16,
+        .weight = 1445,
         .description = COMPOUND_STRING(
             "Big Missiles are constructed at factories\n"
             "on the Floralian island of Lollipop Land.\n"
@@ -8527,7 +8527,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MINI_MASHER,
         .categoryName = _("Mini Armor"),
         .height = 388, // Final
-        .weight = 16,
+        .weight = 514,
         .description = COMPOUND_STRING(
             "Mini Masher may be the smallest of the\n"
             "Masher group, but it still takes a lot\n"
@@ -8586,7 +8586,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MASHER,
         .categoryName = _("Armor"),
         .height = 498, // Final
-        .weight = 16,
+        .weight = 1229,
         .description = COMPOUND_STRING(
             "These armored brutes are commonly hired\n"
             "as bodyguards for castles and forts.\n"
@@ -8646,7 +8646,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MEGA_MASHER,
         .categoryName = _("Mega Armor"),
         .height = 620, // Final
-        .weight = 16,
+        .weight = 3876,
         .description = COMPOUND_STRING(
             "Mega Masher's golden flail is a sign of\n"
             "both strength and extravagance. It\n"
@@ -8703,7 +8703,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WHEELIE,
         .categoryName = _("Vehicle"),
         .height = 269, // Final
-        .weight = 16, //temp
+        .weight = 182, //temp
         .description = COMPOUND_STRING(
             "It travels the countryside at high\n"
             "speeds. Equipping it with proper\n"
@@ -8764,7 +8764,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WHEELIE,
         .categoryName = _("Vehicle"),
         .height = 310, // Final
-        .weight = 16, //temp
+        .weight = 286, //temp
         .description = COMPOUND_STRING(
             "Rex Wheelie is a beast of a machine,\n"
             "boasting superior bulk and offense to\n"
@@ -8825,7 +8825,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WHEELIE,
         .categoryName = _("Vehicle"),
         .height = 245, // Final
-        .weight = 16, //temp
+        .weight = 131, //temp
         .description = COMPOUND_STRING(
             "Wheelie Scooter's generous handling\n"
             "and small size make it a popular bike\n"
@@ -8886,7 +8886,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WHEELIE,
         .categoryName = _("Vehicle"),
         .height = 456, // Final
-        .weight = 16, //temp
+        .weight = 568, //temp
         .description = COMPOUND_STRING(
             "Grand Wheelie is considered a luxury\n"
             "upgrade to the classic Wheelie Bike\n"
@@ -8947,7 +8947,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WHEELIE,
         .categoryName = _("Vehicle"),
         .height = 329, // Final?
-        .weight = 16, //temp
+        .weight = 389, //temp
         .description = COMPOUND_STRING(
             "It takes some time to rev up, but\n"
             "once it gets going, Blaze Wheelie can\n"
@@ -9008,7 +9008,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DIGGUH,
         .categoryName = _("Drill"),
         .height = 366, // Final
-        .weight = 16,
+        .weight = 26,
         .description = COMPOUND_STRING(
             "It burrows through the ground in search\n"
             "of food to eat. It's okay if it doesn't\n"
@@ -9068,7 +9068,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MOGMOLE,
         .categoryName = _("Digging"),
         .height = 571, // Final
-        .weight = 16,
+        .weight = 39,
         .description = COMPOUND_STRING(
             "These mischievous moles pop up when you\n"
             "least expect it and throw junk at you.\n"
@@ -9130,7 +9130,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MOLEY,
         .categoryName = _("Hoarding"),
         .height = 911, // Final
-        .weight = 16,
+        .weight = 726,
         .description = COMPOUND_STRING(
             "He collects anything that catches his\n"
             "interest; considering he lives beneath\n"
@@ -9191,7 +9191,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MOLEY,
         .categoryName = _("Hoarding"),
         .height = 1156, // Final
-        .weight = 16,
+        .weight = 726,
         .description = COMPOUND_STRING(
             "She shares a hobby of collecting with\n"
             "her husband Moley. The two of them\n"
@@ -9251,7 +9251,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KAPAR,
         .categoryName = _("Kappa"),
         .height = 222, // Final
-        .weight = 16,
+        .weight = 13,
         .description = COMPOUND_STRING(
             "The ring of leaves that grow around\n"
             "Kapar's head are easily detachable\n"
@@ -9309,7 +9309,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KNUCKLE_JOE,
         .categoryName = _("Fighter"),
         .height = 284, // Final
-        .weight = 16,
+        .weight = 26,
         .description = COMPOUND_STRING(
             "This young but accomplished fighter\n"
             "roams the planet in search of powerful\n"
@@ -9368,7 +9368,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SANDRAN,
         .categoryName = _("Sand Dune"),
         .height = 299, // Final
-        .weight = 16,
+        .weight = 82,
         .description = COMPOUND_STRING(
             "It nests in deserts and beaches. When\n"
             "it burrows into the sand, the line\n"
@@ -9427,7 +9427,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WALF,
         .categoryName = _("Turtle Shell"),
         .height = 226, // Final
-        .weight = 16,
+        .weight = 4,
         .description = COMPOUND_STRING(
             "It waddles across beachfronts looking\n"
             "for the ocean. It can zip across water\n"
@@ -9486,7 +9486,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CAWCUN,
         .categoryName = _("Pelican"),
         .height = 200, // Final
-        .weight = 16, //temp
+        .weight = 13, //temp
         .description = COMPOUND_STRING(
             "Watch your head when traveling past\n"
             "flocks of Cawcuns; they have a bad\n"
@@ -9546,7 +9546,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FLEURINA,
         .categoryName = _("Swan"),
         .height = 930, // Final
-        .weight = 16, //temp
+        .weight = 143, //temp
         .description = COMPOUND_STRING(
             "The twirls of this graceful ballerina can\n"
             "whip up powerful winds. It maintains its\n"
@@ -9604,7 +9604,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ACRO,
         .categoryName = _("Orca"),
         .height = 656, // Final
-        .weight = 16, //temp
+        .weight = 1232, //temp
         .description = COMPOUND_STRING(
             "Acro is a voracious sea predator that\n"
             "swallows most meals whole. Its back\n"
@@ -9662,7 +9662,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FATTY_WHALE,
         .categoryName = _("Splash"),
         .height = 1136, // Final
-        .weight = 16, //temp
+        .weight = 3242, //temp
         .description = COMPOUND_STRING(
             "It takes great pride in its massive\n"
             "frame, thrashing wildly to drown its\n"
@@ -9719,7 +9719,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MOOKIE,
         .categoryName = _("Monkey"),
         .height = 257, // Final
-        .weight = 16, //temp
+        .weight = 47, //temp
         .description = COMPOUND_STRING(
             "Mookie's wide grin may look inviting,\n"
             "but in reality, this easily agitated\n"
@@ -9778,7 +9778,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BONKERS,
         .categoryName = _("Great Ape"),
         .height = 581, // Final
-        .weight = 16, //temp
+        .weight = 578, //temp
         .description = COMPOUND_STRING(
             "Bonker's signature weapon is a strong\n"
             "hammer that can even ignite on fire.\n"
@@ -9838,7 +9838,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WILD_BONKERS,
         .categoryName = _("Stone Hammer"),
         .height = 607, // Final
-        .weight = 16, //temp
+        .weight = 1247, //temp
         .description = COMPOUND_STRING(
             "Wild Bonkers replaced its traditional\n"
             "wooden mallet for a sturdier stone one.\n"
@@ -9896,7 +9896,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SPARK_BONKERS,
         .categoryName = _("Zap Hammer"),
         .height = 777, // Final?
-        .weight = 16, //temp
+        .weight = 784, //temp
         .description = COMPOUND_STRING(
             "Currents of electricity course through\n"
             "Spark Bonker's muscles, energizing it\n"
@@ -9953,7 +9953,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WHIPPY,
         .categoryName = _("Whip Tail"),
         .height = 439, // Final
-        .weight = 16, //temp
+        .weight = 61, //temp
         .description = COMPOUND_STRING(
             "Whippy's prehensile tail can grab\n"
             "items or strike across long distances.\n"
@@ -10012,7 +10012,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FIRE_LION,
         .categoryName = _("Leo"),
         .height = 591, // Final
-        .weight = 16, //temp
+        .weight = 236, //temp
         .description = COMPOUND_STRING(
             "Fire Lion may look fearsome, but it can\n"
             "be surprisingly playful if you know how\n"
@@ -10069,7 +10069,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WALKY,
         .categoryName = _("Microphone"),
         .height = 218, // Final
-        .weight = 16, //temp
+        .weight = 6, //temp
         .description = COMPOUND_STRING(
             "The sound of Walky's songs are an\n"
             "acquired taste, but even its strongest\n"
@@ -10128,7 +10128,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TICK_TOCK_JR,
         .categoryName = _("Clock"),
         .height = 267, // Final
-        .weight = 16, //temp
+        .weight = 8, //temp
         .description = COMPOUND_STRING(
             "Tick-Tock Jr. spends so much energy\n"
             "diligently keeping track of time that\n"
@@ -10188,7 +10188,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MR_TICK_TOCK,
         .categoryName = _("Clock"),
         .height = 364, // Final
-        .weight = 16, //temp
+        .weight = 44, //temp
         .description = COMPOUND_STRING(
             "Mr. Tick-Tock produces a painfully\n"
             "cacophonic sound from its bells. It's a\n"
@@ -10247,7 +10247,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_COOKIN,
         .categoryName = _("Culinary"),
         .height = 244, // Final
-        .weight = 16, //temp
+        .weight = 20, //temp
         .description = COMPOUND_STRING(
             "Each Cookin excels in a small number of\n"
             "recipes. Their all-around culinary\n"
@@ -10307,7 +10307,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHEF_KAWASAKI,
         .categoryName = _("Head Chef"),
         .height = 613, // Final
-        .weight = 16, //temp
+        .weight = 163, //temp
         .description = COMPOUND_STRING(
             "The secret to Chef Kawasaki's success is\n"
             "that he personally travels all across\n"
@@ -10366,7 +10366,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MOONJA,
         .categoryName = _("Shuriken"),
         .height = 206, // Final
-        .weight = 16, //temp
+        .weight = 17, //temp
         .description = COMPOUND_STRING(
             "Moonja knows a number of ninja arts,\n"
             "such as clinging to walls or vanishing\n"
@@ -10427,7 +10427,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BIO_SPARK,
         .categoryName = _("Ninja"),
         .height = 268, // Final
-        .weight = 16, //temp
+        .weight = 23, //temp
         .description = COMPOUND_STRING(
             "From throwable kunai to a signature\n"
             "katana, Bio Spark brandishes a number\n"
@@ -10489,7 +10489,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WAIU,
         .categoryName = _("Shinobi"),
         .height = 288, // Final
-        .weight = 16, //temp
+        .weight = 31, //temp
         .description = COMPOUND_STRING(
             "A master among ninjas, Waiu's trained\n"
             "in the art of cutter tossing. Unlike\n"
@@ -10547,7 +10547,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BOMBER,
         .categoryName = _("Crash Bomb"),
         .height = 224, // Final
-        .weight = 16, //temp
+        .weight = 282, //temp
         .description = COMPOUND_STRING(
             "Beware! Bomber is packed with explosive\n"
             "power beyond belief. It seems unaware\n"
@@ -10606,7 +10606,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BALLOON_BOMBER,
         .categoryName = _("Rocket Bomb"),
         .height = 204, // Final?
-        .weight = 16, //temp
+        .weight = 13, //temp
         .description = COMPOUND_STRING(
             "Balloon Bomber is packed to the brim\n"
             "with explosive energy. It expels some\n"
@@ -10663,7 +10663,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SCARFY,
         .categoryName = _("Deceptive"),
         .height = 204, // Final
-        .weight = 16, //temp
+        .weight = 44, //temp
         .description = COMPOUND_STRING(
             "Scarfy may look cute and innocent, but\n"
             "it has an explosive temper. If you make\n"
@@ -10721,7 +10721,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SCARFY,
         .categoryName = _("Deceptive"),
         .height = 226, // Final
-        .weight = 16, //temp
+        .weight = 52, //temp
         .description = COMPOUND_STRING(
             "The longer Scarfy stays angry, the more\n"
             "its blood boils. Eventually, the pressure\n"
@@ -10781,7 +10781,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SNOOTER,
         .categoryName = _("Hungry"),
         .height = 223, // Final
-        .weight = 16, //temp
+        .weight = 102, //temp
         .description = COMPOUND_STRING(
             "With its large mouth, it gulps just about\n"
             "anything it comes across. However, it\n"
@@ -10841,7 +10841,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SNOOTER,
         .categoryName = _("Hungry"),
         .height = 278, // Final
-        .weight = 16, //temp
+        .weight = 102, //temp
         .description = COMPOUND_STRING(
             "Snooters develop particularly nasty\n"
             "temperaments if they can't find food to\n"
@@ -10901,7 +10901,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SNOOTER,
         .categoryName = _("Hungry"),
         .height = 223, // Final
-        .weight = 16, //temp
+        .weight = 102, //temp
         .description = COMPOUND_STRING(
             "Snooters will snatch up items to eat\n"
             "when they use mouth-based techniques\n"
@@ -10961,7 +10961,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SNOOTER,
         .categoryName = _("Hungry"),
         .height = 223, // Final
-        .weight = 16, //temp
+        .weight = 102, //temp
         .description = COMPOUND_STRING(
             "Sometimes, the items that Snooter tries\n"
             "to swallow will be too big to go down.\n"
@@ -11022,7 +11022,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_IRON_MAM,
         .categoryName = _("Iron Fist"),
         .height = 255, // Final
-        .weight = 16, //temp
+        .weight = 867, //temp
         .description = COMPOUND_STRING(
             "Iron Mam prides herself on her armor\n"
             "that's equal parts fashionable and\n"
@@ -11081,7 +11081,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GRAND_MAM,
         .categoryName = _("Titanic"),
         .height = 1379, // Final?
-        .weight = 16, //temp
+        .weight = 9761, //temp
         .description = COMPOUND_STRING(
             "This hulking behemoth of a Helper is\n"
             "equipped in nigh-impenetrable armor.\n"
@@ -11140,7 +11140,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GRAND_MAM,
         .categoryName = _("Exposed"),
         .height = 1379, // Final
-        .weight = 16, //temp
+        .weight = 367, //temp
         .description = COMPOUND_STRING(
             "The only known force capable of\n"
             "shattering Grand Mam's armor are her\n"
@@ -11199,7 +11199,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BLOCKIN,
         .categoryName = _("Mimic"),
         .height = 178, // Final
-        .weight = 16, //temp
+        .weight = 142, //temp
         .description = COMPOUND_STRING(
             "It nestles itself within gaps of\n"
             "Star Block formations to rest. If\n"
@@ -11257,7 +11257,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_OWGULF,
         .categoryName = _("Owl"),
         .height = 236, // Final
-        .weight = 16, //temp
+        .weight = 7, //temp
         .description = COMPOUND_STRING(
             "Owgulf's eyes are strong enough\n"
             "to see through the fluffy clouds\n"
@@ -11316,7 +11316,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BOHBOH,
         .categoryName = _("Volcanic"),
         .height = 678, // Final
-        .weight = 16, //temp
+        .weight = 193, //temp
         .description = COMPOUND_STRING(
             "Bohboh's talons have incredible grip.\n"
             "It dives at foes foot-first to scoop\n"
@@ -11376,7 +11376,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TOOTLEBAM,
         .categoryName = _("Celebratory"),
         .height = 269, // Final
-        .weight = 16, //temp
+        .weight = 9, //temp
         .description = COMPOUND_STRING(
             "They are drawn to feelings of festivity\n"
             "and gather wherever celebrations are\n"
@@ -11433,7 +11433,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FLOATY_THE_CELL_CORE,
         .categoryName = _("Float Bubble"),
         .height = 590, // Final
-        .weight = 16, //temp
+        .weight = 664, //temp
         .description = COMPOUND_STRING(
             "Floaty the Cell Core occupies a\n"
             "malleable water bubble. Mysteriously,\n"
@@ -11492,7 +11492,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUBOO,
         .categoryName = _("Bubble Veil"),
         .height = 544, // Final? 211 without bubbles
-        .weight = 16, //temp
+        .weight = 32, //temp
         .description = COMPOUND_STRING(
             "This shy Helper obscures its true\n"
             "form within a cluster of bubbles. If\n"
@@ -11548,7 +11548,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GUSSA,
         .categoryName = _("Dart Fish"),
         .height = 144, // Final
-        .weight = 16, //temp
+        .weight = 6, //temp
         .description = COMPOUND_STRING(
             "Gussa swims by rotating its tail fin\n"
             "like a propeller. It has a scrappy\n"
@@ -11606,7 +11606,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_JOE,
         .categoryName = _("Shark"),
         .height = 333, // Final
-        .weight = 16, //temp
+        .weight = 43, //temp
         .description = COMPOUND_STRING(
             "Despite their tough look, Joe gets\n"
             "along well with other sea creatures.\n"
@@ -11664,7 +11664,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GOBBLER,
         .categoryName = _("Great Shark"),
         .height = 556, // Final
-        .weight = 16, //temp
+        .weight = 136, //temp
         .description = COMPOUND_STRING(
             "It propels itself through rocky waters\n"
             "at high speeds. Gobbler's weak spot is\n"
@@ -11721,7 +11721,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MOPOO,
         .categoryName = _("Frosty"),
         .height = 253, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "Mopoo inhabit elevated places such as\n"
             "clouds or mountains. A trail of fog\n"
@@ -11780,7 +11780,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHILLY,
         .categoryName = _("Freezing"),
         .height = 259, // Final
-        .weight = 16, //temp
+        .weight = 82, //temp
         .description = COMPOUND_STRING(
             "They're a common sight during the\n"
             "winter season. When spring comes,\n"
@@ -11840,7 +11840,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SNOWMAN,
         .categoryName = _("Frozen Treat"),
         .height = 1840, // Final
-        .weight = 16, //temp
+        .weight = 3849, //temp
         .description = COMPOUND_STRING(
             "Snowmen are prone to losing their\n"
             "heads, which makes their body\n"
@@ -11898,7 +11898,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FRIGIS,
         .categoryName = _("Auroral"),
         .height = 160, // Final
-        .weight = 16, //temp
+        .weight = 3, //temp
         .description = COMPOUND_STRING(
             "Its body is pure cold; it sheds ice\n"
             "with every flap of its wings. It\n"
@@ -11956,7 +11956,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SNOWL,
         .categoryName = _("Snowflake"),
         .height = 234, // Final
-        .weight = 16, //temp
+        .weight = 9, //temp
         .description = COMPOUND_STRING(
             "When flocks of Snowl fly together,\n"
             "they leave trails of ice in the air.\n"
@@ -12014,7 +12014,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CORORI,
         .categoryName = _("Snow Roll"),
         .height = 211, // Final
-        .weight = 16, //temp
+        .weight = 36, //temp
         .description = COMPOUND_STRING(
             "Corori loves playing in the snow,\n"
             "and spends all day rolling up\n"
@@ -12074,7 +12074,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PENGY,
         .categoryName = _("Penguin"),
         .height = 223, // Final
-        .weight = 16, //temp
+        .weight = 58, //temp
         .description = COMPOUND_STRING(
             "They live in packs atop floating\n"
             "icebergs. Pengy's favorite food\n"
@@ -12132,7 +12132,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12192,7 +12192,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12252,7 +12252,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12312,7 +12312,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12372,7 +12372,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12432,7 +12432,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12492,7 +12492,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12552,7 +12552,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12612,7 +12612,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12672,7 +12672,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12732,7 +12732,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12792,7 +12792,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12852,7 +12852,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12912,7 +12912,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -12972,7 +12972,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -13032,7 +13032,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -13092,7 +13092,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -13152,7 +13152,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUKISET,
         .categoryName = _("Weaponmaster"),
         .height = 222, // Final
-        .weight = 16, //temp
+        .weight = 74, //temp
         .description = COMPOUND_STRING(
             "These mysterious knights can adapt\n"
             "mid-battle by switching weapons.\n"
@@ -13213,7 +13213,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ICE_DRAGON,
         .categoryName = _("Ice Breath"),
         .height = 647, // Final
-        .weight = 16, //temp
+        .weight = 683, //temp
         .description = COMPOUND_STRING(
             "It doesn't produce fire internally,\n"
             "unlike most dragons. Its breath is\n"
@@ -13271,7 +13271,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LOBZILLA,
         .categoryName = _("Shrimpy"),
         .height = 334, // Final
-        .weight = 16, //temp
+        .weight = 63, //temp
         .description = COMPOUND_STRING(
             "Rumors speak of a gargantuan monster\n"
             "that unleashes swarms of minions with\n"
@@ -13331,7 +13331,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LOBZILLA,
         .categoryName = _("Monstrous"),
         .height = 9999, // Final? 9236 cut off
-        .weight = 16, //temp
+        .weight = 7693, //temp
         .description = COMPOUND_STRING(
             "There is a popular theater play in\n"
             "Dream Land that recounts the story of\n"
@@ -13389,7 +13389,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SLUSHY,
         .categoryName = _("Drifting"),
         .height = 171, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "Slushy's pale and translucent body\n"
             "shines in brilliant colors when\n"
@@ -13446,7 +13446,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SQUIBBY,
         .categoryName = _("Sea Angel"),
         .height = 258, // Final
-        .weight = 16, //temp
+        .weight = 3, //temp
         .description = COMPOUND_STRING(
             "The red spot you can see through\n"
             "Squibby's head is a stretchy organ.\n"
@@ -13503,7 +13503,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_COMO,
         .categoryName = _("Spider"),
         .height = 196, // Final
-        .weight = 16, //temp
+        .weight = 19, //temp
         .description = COMPOUND_STRING(
             "Though they resemble arachnids, most\n"
             "Comos only have six legs. Accounts\n"
@@ -13561,7 +13561,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SPIDEROO,
         .categoryName = _("Webbing"),
         .height = 314, // Final
-        .weight = 16, //temp
+        .weight = 54, //temp
         .description = COMPOUND_STRING(
             "Spideroo collects shiny and alluring\n"
             "goods to nest within its intricate\n"
@@ -13618,7 +13618,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GRIZZO,
         .categoryName = _("Plush Bear"),
         .height = 355, // Final
-        .weight = 16, //temp
+        .weight = 232, //temp
         .description = COMPOUND_STRING(
             "Grizzo is a passive Helper who lets\n"
             "smaller creatures ride on its back.\n"
@@ -13678,7 +13678,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PEPERON,
         .categoryName = _("Gargantuan"),
         .height = 906, // Final
-        .weight = 16, //temp
+        .weight = 655, //temp
         .description = COMPOUND_STRING(
             "What was once a small bear was hit\n"
             "with a magic spell that made it grow\n"
@@ -13736,7 +13736,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_OOHROO,
         .categoryName = _("Gorilla"),
         .height = 295, // Final
-        .weight = 16, //temp
+        .weight = 49, //temp
         .description = COMPOUND_STRING(
             "Oohroo can't get enough of bananas.\n"
             "This normally stubborn Helper\n"
@@ -13797,7 +13797,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_OOHROO,
         .categoryName = _("Gorilla"),
         .height = 295, // Final
-        .weight = 16, //temp
+        .weight = 62, //temp
         .description = COMPOUND_STRING(
             "To find the tastiest bananas in the\n"
             "universe, the most advanced Oohroos\n"
@@ -13859,7 +13859,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GORIATH,
         .categoryName = _("Yeti"),
         .height = 605, // Final
-        .weight = 16, //temp
+        .weight = 287, //temp
         .description = COMPOUND_STRING(
             "Goriath makes its home on snowy\n"
             "mountaintops. With its long, stretchy\n"
@@ -13920,7 +13920,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GORIATH,
         .categoryName = _("Yeti"),
         .height = 605, // Final
-        .weight = 16, //temp
+        .weight = 287, //temp
         .description = COMPOUND_STRING(
             "When the going gets tough, Goriath's\n"
             "inner spirit awakens. It hits harder,\n"
@@ -13980,7 +13980,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NESP,
         .categoryName = _("PSI"),
         .height = 223, // Final?
-        .weight = 16, //temp
+        .weight = 12, //temp
         .description = COMPOUND_STRING(
             "It displays incredible psychokinetic\n"
             "powers for its young age. Instead of\n"
@@ -14038,7 +14038,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MADOO,
         .categoryName = _("Wizard"),
         .height = 211, // Final
-        .weight = 16, //temp
+        .weight = 12, //temp
         .description = COMPOUND_STRING(
             "Madoo wears a robe at all times to\n"
             "keep its face obscured. Its specialty\n"
@@ -14096,7 +14096,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_VENOGG,
         .categoryName = _("Toxic Toad"),
         .height = 273, // Final
-        .weight = 16, //temp
+        .weight = 32, //temp
         .description = COMPOUND_STRING(
             "Corrosive liquid churns within Venogg.\n"
             "The poison it spits out will continue\n"
@@ -14157,7 +14157,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_POISON_CROAKOM,
         .categoryName = _("Poison Belch"),
         .height = 1668, // Final
-        .weight = 16, //temp
+        .weight = 784, //temp
         .description = COMPOUND_STRING(
             "The layer of gunk coating Poison\n"
             "Croakom's body helps to protect its\n"
@@ -14214,7 +14214,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BOUNCY,
         .categoryName = _("Spring"),
         .height = 304, // Final
-        .weight = 16, //temp
+        .weight = 52, //temp
         .description = COMPOUND_STRING(
             "Bouncy can easily deflect and evade\n"
             "any attacks coming its way, thanks\n"
@@ -14272,7 +14272,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BOUNCY_SIS,
         .categoryName = _("Coil"),
         .height = 606, // Final
-        .weight = 16, //temp
+        .weight = 383, //temp
         .description = COMPOUND_STRING(
             "Bouncy Sis's spring packs a lot\n"
             "more force, but it can't provide\n"
@@ -14329,7 +14329,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FISHBONE,
         .categoryName = _("Arrow Fish"),
         .height = 286, // Final
-        .weight = 16, //temp
+        .weight = 2, //temp
         .description = COMPOUND_STRING(
             "Fishbone's body make look colorful,\n"
             "but it's all skeleton. It fires\n"
@@ -14386,7 +14386,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BLISH,
         .categoryName = _("Target Fish"),
         .height = 457, // Final
-        .weight = 16, //temp
+        .weight = 31, //temp
         .description = COMPOUND_STRING(
             "Blish's round shape comes from the\n"
             "copious amounts of water it inhales\n"
@@ -14442,7 +14442,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GALBO,
         .categoryName = _("Young Drake"),
         .height = 192, // Final
-        .weight = 16, //temp
+        .weight = 42, //temp
         .description = COMPOUND_STRING(
             "From the moment it hatches, Galbo\n"
             "has a voracious appetite. The kinds\n"
@@ -14503,7 +14503,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WATER_GALBOROS,
         .categoryName = _("Water Drake"),
         .height = 437, // Final
-        .weight = 16, //temp
+        .weight = 238, //temp
         .description = COMPOUND_STRING(
             "Water Galboros makes its domain in\n"
             "empty lakes. It conjures waves\n"
@@ -14562,7 +14562,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_FLAME_GALBOROS,
         .categoryName = _("Fire Drake"),
         .height = 457, // Final
-        .weight = 16, //temp
+        .weight = 249, //temp
         .description = COMPOUND_STRING(
             "Flame Galboros has a vicious attitude\n"
             "to match its looks. Magma courses\n"
@@ -14621,7 +14621,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MIASMOROS,
         .categoryName = _("Poison Drake"),
         .height = 424, // Final
-        .weight = 16, //temp
+        .weight = 186, //temp
         .description = COMPOUND_STRING(
             "Unchecked industrialization and\n"
             "pollution gave rise to Miasmoros.\n"
@@ -14680,7 +14680,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KEY_DEE,
         .categoryName = _("Fleeing"),
         .height = 277, // Final
-        .weight = 16, //temp
+        .weight = 43, //temp
         .description = COMPOUND_STRING(
             "A close relative of the Waddle Dee\n"
             "distinguished by its gleaming golden\n"
@@ -14737,7 +14737,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SLIME,
         .categoryName = _("Virus"),
         .height = 277, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "One of a series of unusual viruses\n"
             "that emerged from a battle window.\n"
@@ -14795,7 +14795,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PUPPET,
         .categoryName = _("Trojan"),
         .height = 445, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "One of a series of unusual viruses\n"
             "that emerged from a battle window.\n"
@@ -14852,7 +14852,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MAGICIAN,
         .categoryName = _("Program"),
         .height = 464, // Final
-        .weight = 16, //temp
+        .weight = 1, //temp
         .description = COMPOUND_STRING(
             "One of a series of unusual viruses\n"
             "that emerged from a battle window.\n"
@@ -14909,7 +14909,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TOREROBO,
         .categoryName = _("Training"),
         .height = 245, // Final
-        .weight = 16, //temp
+        .weight = 30, //temp
         .description = COMPOUND_STRING(
             "Torerobo, short for 'training robot',\n"
             "is made of an incredibly soft but\n"
@@ -14967,7 +14967,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ROBO_RICK,
         .categoryName = _("Robot Ride"),
         .height = 391, // Final
-        .weight = 16, //temp
+        .weight = 1064, //temp
         .description = COMPOUND_STRING(
             "This mysterious robot was built in the\n"
             "likeness of Rick, a hamster-esque\n"
@@ -15027,7 +15027,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ROBO_RICK,
         .categoryName = _("Robot Ride"),
         .height = 617, // Final
-        .weight = 16, //temp
+        .weight = 1094, //temp
         .description = COMPOUND_STRING(
             "A mysterious signal broadcasted by\n"
             "Torerobo's antenna has resonated with\n"
@@ -15087,7 +15087,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BOXY,
         .categoryName = _("Gift Wrap"),
         .height = 389, // Final
-        .weight = 16, //temp
+        .weight = 82, //temp
         .description = COMPOUND_STRING(
             "Boxy spits up miniature gift boxes with\n"
             "a variety of items inside to attack.\n"
@@ -15145,7 +15145,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HANDS,
         .categoryName = _("Glove"),
         .height = 500, // Final
-        .weight = 16, //temp
+        .weight = 272, //temp
         .description = COMPOUND_STRING(
             "These mysterious gloved hands may look\n"
             "identical, but they come in different\n"
@@ -15204,7 +15204,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HANDS,
         .categoryName = _("Glove"),
         .height = 500, // Final
-        .weight = 16, //temp
+        .weight = 136, //temp
         .description = COMPOUND_STRING(
             "These mysterious gloved hands may look\n"
             "identical, but they come in different\n"
@@ -15263,7 +15263,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HANDS,
         .categoryName = _("Glove"),
         .height = 500, // Final
-        .weight = 16, //temp
+        .weight = 136, //temp
         .description = COMPOUND_STRING(
             "These mysterious gloved hands may look\n"
             "identical, but they come in different\n"
@@ -15320,7 +15320,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GOLEM_KIRBY,
         .categoryName = _("Statue"),
         .height = 356, // Final
-        .weight = 16,
+        .weight = 529,
         .description = COMPOUND_STRING(
             "It disguises itself as an immobile\n"
             "statue when it senses onlookers.\n"
@@ -15379,7 +15379,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KING_GOLEM,
         .categoryName = _("Figurehead"),
         .height = 2456, // Final
-        .weight = 16,
+        .weight = 2358,
         .description = COMPOUND_STRING(
             "This royal tower rules over Golems\n"
             "from within a faraway mansion. The\n"
@@ -15437,7 +15437,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SNOOZROOT,
         .categoryName = _("Vine"),
         .height = 733, // Final
-        .weight = 16,
+        .weight = 10,
         .description = COMPOUND_STRING(
             "Snoozroot spends most of its day\n"
             "sleeping under sunlight. It\n"
@@ -15497,7 +15497,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LADY_IVY,
         .categoryName = _("Thorn"),
         .height = 1743, // Final
-        .weight = 16,
+        .weight = 479,
         .description = COMPOUND_STRING(
             "Lady Ivy makes its home in barren\n"
             "deserts or canyon. As it expands\n"
@@ -15555,7 +15555,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SNIPPER,
         .categoryName = _("Antlion"),
         .height = 600, // Final
-        .weight = 16,
+        .weight = 87,
         .description = COMPOUND_STRING(
             "It burrows into quicksand holes,\n"
             "watching directly above it. If\n"
@@ -15614,7 +15614,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ANT_DOOM,
         .categoryName = _("Sand Pit"),
         .height = 1734, // Final
-        .weight = 16,
+        .weight = 843,
         .description = COMPOUND_STRING(
             "This powerful Helper has lost all\n"
             "patience when it comes to waiting\n"
@@ -15672,7 +15672,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_METALUN,
         .categoryName = _("Metal"),
         .height = 344, // Final
-        .weight = 16,
+        .weight = 511,
         .description = COMPOUND_STRING(
             "Its metallic body wards off most\n"
             "forms of attack. Metalun throws\n"
@@ -15731,7 +15731,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BIG_METALUN,
         .categoryName = _("Monolith"),
         .height = 467, // Final
-        .weight = 16,
+        .weight = 2245,
         .description = COMPOUND_STRING(
             "This hulking heap of metal can\n"
             "barely move, but it's so sturdy\n"
@@ -15788,7 +15788,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HB_002,
         .categoryName = _("Puzzling"),
         .height = 356, // Final
-        .weight = 16,
+        .weight = 130,
         .description = COMPOUND_STRING(
             "A peculiar specimen made of finely\n"
             "chiseled stone, HB-002 has a\n"
@@ -15847,7 +15847,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HB_007,
         .categoryName = _("Archaeology"),
         .height = 389, // Final
-        .weight = 16,
+        .weight = 150,
         .description = COMPOUND_STRING(
             "HB-007's true form is a subject\n"
             "of much debate. Some believe it\n"
@@ -15904,7 +15904,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CUTFISH,
         .categoryName = _("Sharp Scale"),
         .height = 182, // Final
-        .weight = 16,
+        .weight = 2,
         .description = COMPOUND_STRING(
             "Catching a Cutfish while fishing\n"
             "is said to be bad luck; its rowdy\n"
@@ -15961,7 +15961,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SAWGILL,
         .categoryName = _("Sawblade"),
         .height = 1131, // Final
-        .weight = 16,
+        .weight = 446,
         .description = COMPOUND_STRING(
             "Sawgill's most unpleasant feature\n"
             "is not actually its bladed mouth,\n"
@@ -16019,7 +16019,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ANGIE,
         .categoryName = _("Rescue"),
         .height = 227, // Final
-        .weight = 16,
+        .weight = 5,
         .description = COMPOUND_STRING(
             "A kind-hearted Helper who appears\n"
             "to those in need of saving. It\n"
@@ -16079,7 +16079,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CUPIE,
         .categoryName = _("Love Arrow"),
         .height = 244, // Final
-        .weight = 16,
+        .weight = 9,
         .description = COMPOUND_STRING(
             "It flies through the air in search\n"
             "of people who are getting along.\n"
@@ -16140,7 +16140,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ANGEL,
         .categoryName = _("Heavenly"),
         .height = 333, // Final
-        .weight = 16,
+        .weight = 11,
         .description = COMPOUND_STRING(
             "Angel loves to sing, blessing others\n"
             "even if they can't see its presence.\n"
@@ -16198,7 +16198,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SIMIRROR,
         .categoryName = _("Mirror"),
         .height = 227, // Final
-        .weight = 16,
+        .weight = 10,
         .description = COMPOUND_STRING(
             "With the power of its scepter, Simirror\n"
             "can not only conjure mirrors out of\n"
@@ -16255,7 +16255,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TWISTER,
         .categoryName = _("Tornado"),
         .height = 239, // Final
-        .weight = 16,
+        .weight = 50,
         .description = COMPOUND_STRING(
             "It moves in a manner similar to a\n"
             "spinning top. As it rotates faster\n"
@@ -16315,7 +16315,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WINDWHIPPER,
         .categoryName = _("Windmill"),
         .height = 2567, // Final
-        .weight = 16,
+        .weight = 4520,
         .description = COMPOUND_STRING(
             "It conjures storms with the three\n"
             "turbines on its body. A popular comic\n"
@@ -16430,7 +16430,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DUBIOR,
         .categoryName = _("Saucer"),
         .height = 520, // Final
-        .weight = 16,
+        .weight = 162,
         .description = COMPOUND_STRING(
             "An alien thought to hail from another\n"
             "planet. The signals on its antenna flash\n"
@@ -16487,7 +16487,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_COOL_SPOOK,
         .categoryName = _("Clear Sky"),
         .height = 333, // Final
-        .weight = 16,
+        .weight = 1,
         .description = COMPOUND_STRING(
             "This gentle spirit radiates a blinding\n"
             "light from its body. The way it brightens\n"
@@ -16544,7 +16544,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TAC,
         .categoryName = _("Catnap"),
         .height = 218, // Final
-        .weight = 16,
+        .weight = 36,
         .description = COMPOUND_STRING(
             "Tac is a notorious burglar who's always\n"
             "planning their next scheme. Getting its\n"
@@ -16601,7 +16601,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHEMITORY,
         .categoryName = _("Medicinal"),
         .height = 272, // Final
-        .weight = 16,
+        .weight = 14,
         .description = COMPOUND_STRING(
             "You might be tempted to reach into a\n"
             "Chemitory's dome for some medicine, but\n"
@@ -16659,7 +16659,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_COTTA,
         .categoryName = _("Clay Urn"),
         .height = 241, // Final
-        .weight = 16,
+        .weight = 88,
         .description = COMPOUND_STRING(
             "Cottas are common foot soldiers in the\n"
             "realm of Seventopia. Two talented artists\n"
@@ -16719,7 +16719,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CANNON_COTTA,
         .categoryName = _("Clay Weapon"),
         .height = 248, // Final
-        .weight = 16,
+        .weight = 120,
         .description = COMPOUND_STRING(
             "Cotta soldiers follow strict rules, and\n"
             "misconduct is punished harshly. A Cotta\n"
@@ -16779,7 +16779,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BASTRON,
         .categoryName = _("Clay Fleet"),
         .height = 3831, // Final
-        .weight = 16,
+        .weight = 7392,
         .description = COMPOUND_STRING(
             "This battleship was fashioned entirely\n"
             "out of clay, including its artillery.\n"
@@ -16836,7 +16836,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_VIVIDRIA,
         .categoryName = _("Artist"),
         .height = 513, // Final - Vividria
-        .weight = 16,
+        .weight = 232,
         .description = COMPOUND_STRING(
             "Using her ponytail as a paintbrush,\n"
             "Vividria creates paintings that come to\n"
@@ -16895,7 +16895,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DRAWCIA,
         .categoryName = _("Painterly"),
         .height = 800, // Final - Drawcia
-        .weight = 16,
+        .weight = 384,
         .description = COMPOUND_STRING(
             "Far beyond creating living works of art,\n"
             "Drawcia's artistic powers can transform\n"
@@ -16953,7 +16953,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MIKARIN,
         .categoryName = _("Orange"),
         .height = 178, // Final
-        .weight = 16,
+        .weight = 7,
         .description = COMPOUND_STRING(
             "This sentient orange's best friend\n"
             "is Kagami Mocchi; however, the two\n"
@@ -17013,7 +17013,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KAGAMI_MOCCHI,
         .categoryName = _("Mochi"),
         .height = 400, // Final
-        .weight = 16,
+        .weight = 138,
         .description = COMPOUND_STRING(
             "Now that Kagami Mocchi and Mikarin\n"
             "have been reunited, they fight as a\n"
@@ -17071,7 +17071,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BLOON,
         .categoryName = _("Balloon"),
         .height = 257, // Final
-        .weight = 16,
+        .weight = 1,
         .description = COMPOUND_STRING(
             "When asked if the reason its cheeks are\n"
             "always puffed out is because it holds\n"
@@ -17130,7 +17130,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_STARMAN,
         .categoryName = _("Superhero"),
         .height = 202, // Final
-        .weight = 16,
+        .weight = 32,
         .description = COMPOUND_STRING(
             "Starman models its appearance after a\n"
             "superhero, complete with a signature\n"
@@ -17187,7 +17187,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_RINGLE,
         .categoryName = _("Bell"),
         .height = 261, // Final
-        .weight = 16,
+        .weight = 179,
         .description = COMPOUND_STRING(
             "It releases pleasant chimes as it\n"
             "dangles in the air. Whether Ringle's\n"
@@ -17243,7 +17243,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_I3,
         .categoryName = _("Crushing"),
         .height = 420, // Final
-        .weight = 16,
+        .weight = 364,
         .description = COMPOUND_STRING(
             "Appropriately known as 'eye-cubed'\n"
             "for its ominous cycloptic appearance,\n"
@@ -17300,7 +17300,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ORBSERVOR,
         .categoryName = _("Watching"),
         .height = 345, // Final?
-        .weight = 16,
+        .weight = 483,
         .description = COMPOUND_STRING(
             "Orbservors of various colors are often\n"
             "found as gatekeepers or defenders of\n"
@@ -17358,7 +17358,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SPYNUM,
         .categoryName = _("Sharpshoot"),
         .height = 248, // Final
-        .weight = 16,
+        .weight = 13,
         .description = COMPOUND_STRING(
             "Spynums are habitual loners, keeping to\n"
             "themselves and practicing archery. They\n"
@@ -17418,7 +17418,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SECTRA_SHOOTER,
         .categoryName = _("Archer"),
         .height = 244, // Final
-        .weight = 16,
+        .weight = 15,
         .description = COMPOUND_STRING(
             "Once upon a time, these insectoid\n"
             "soldiers served Queen Sectonia during\n"
@@ -17477,7 +17477,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PACTO,
         .categoryName = _("Chomp"),
         .height = 459, // Final
-        .weight = 16,
+        .weight = 283,
         .description = COMPOUND_STRING(
             "If you hear the sound of crunching\n"
             "apples nearby, stay on your guard.\n"
@@ -17535,7 +17535,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MIRRA,
         .categoryName = _("Doorframe"),
         .height = 278, // Final
-        .weight = 16,
+        .weight = 49,
         .description = COMPOUND_STRING(
             "They wrap themselves around doorframes,\n"
             "most commonly in the Mirror World. If\n"
@@ -17593,7 +17593,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MR_SHINE,
         .categoryName = _("Moon"),
         .height = 433, // Final
-        .weight = 16,
+        .weight = 212,
         .description = COMPOUND_STRING(
             "It resembles a moon and is often seen\n"
             "with Mr. Bright. They take turns hanging\n"
@@ -17653,7 +17653,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MR_SHINE,
         .categoryName = _("Celestial"),
         .height = 889, // Final
-        .weight = 16,
+        .weight = 488,
         .description = COMPOUND_STRING(
             "The ultimate combination of Mr. Shine and\n"
             "Mr. Bright's powers. They use the power\n"
@@ -17712,7 +17712,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MR_BRIGHT,
         .categoryName = _("Sun"),
         .height = 578, // Final
-        .weight = 16,
+        .weight = 276,
         .description = COMPOUND_STRING(
             "It resembles a sun and is often seen\n"
             "with Mr. Shine. In spite of their\n"
@@ -17772,7 +17772,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PLUGG,
         .categoryName = _("Voltage"),
         .height = 283, // Final
-        .weight = 16,
+        .weight = 21,
         .description = COMPOUND_STRING(
             "Pluggs are often seen powering all\n"
             "sorts of machines. The screw on its\n"
@@ -17829,7 +17829,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_META_KNIGHTS,
         .categoryName = _("Soldier"),
         .height = 227, // Final
-        .weight = 16,
+        .weight = 78,
         .description = COMPOUND_STRING(
             "One of the hardworking members of the\n"
             "Meta-Knights. Axe Knight hacks away at\n"
@@ -17885,7 +17885,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_META_KNIGHTS,
         .categoryName = _("Soldier"),
         .height = 255, // Final
-        .weight = 16,
+        .weight = 204,
         .description = COMPOUND_STRING(
             "One of the hardworking members of the\n"
             "Meta-Knights. Mace Knight's flail is\n"
@@ -17941,7 +17941,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_META_KNIGHTS,
         .categoryName = _("Soldier"),
         .height = 218, // Final
-        .weight = 16,
+        .weight = 70,
         .description = COMPOUND_STRING(
             "One of the hardworking members of the\n"
             "Meta-Knights. Electricity flows through\n"
@@ -17997,7 +17997,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_META_KNIGHTS,
         .categoryName = _("Soldier"),
         .height = 218, // Final
-        .weight = 16,
+        .weight = 64,
         .description = COMPOUND_STRING(
             "One of the hardworking members of the\n"
             "Meta-Knights. Javelin Knight is the most\n"
@@ -18055,7 +18055,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MINNY,
         .categoryName = _("Microscopic"),
         .height = 122, // Final
-        .weight = 16,
+        .weight = 2,
         .description = COMPOUND_STRING(
             "The smallest of all Helpers, Minny\n"
             "uses its small size to avoid fights.\n"
@@ -18115,7 +18115,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MOGGY,
         .categoryName = _("Fruit Gather"),
         .height = 1886, // Final
-        .weight = 16,
+        .weight = 142,
         .description = COMPOUND_STRING(
             "It scavenges for fruit and preserves\n"
             "them by placing them in bubbles. It\n"
@@ -18351,7 +18351,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHAMELEO_ARM,
         .categoryName = _("Palette"),
         .height = 436, // Final
-        .weight = 16,
+        .weight = 98,
         .description = COMPOUND_STRING(
             "Chameleo Arm comes in many colors. It\n"
             "can also make its body invisible, much\n"
@@ -18411,7 +18411,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHAMELEO_ARM,
         .categoryName = _("Palette"),
         .height = 436, // Final
-        .weight = 16,
+        .weight = 98,
         .description = COMPOUND_STRING(
             "Chameleo Arm comes in many colors. It\n"
             "can also make its body invisible, much\n"
@@ -18471,7 +18471,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHAMELEO_ARM,
         .categoryName = _("Palette"),
         .height = 436, // Final
-        .weight = 16,
+        .weight = 98,
         .description = COMPOUND_STRING(
             "Chameleo Arm comes in many colors. It\n"
             "can also make its body invisible, much\n"
@@ -18531,7 +18531,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHAMELEO_ARM,
         .categoryName = _("Palette"),
         .height = 436, // Final
-        .weight = 16,
+        .weight = 98,
         .description = COMPOUND_STRING(
             "Chameleo Arm comes in many colors. It\n"
             "can also make its body invisible, much\n"
@@ -18591,7 +18591,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHAMELEO_ARM,
         .categoryName = _("Palette"),
         .height = 436, // Final
-        .weight = 16,
+        .weight = 98,
         .description = COMPOUND_STRING(
             "Chameleo Arm comes in many colors. It\n"
             "can also make its body invisible, much\n"
@@ -18651,7 +18651,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHAMELEO_ARM,
         .categoryName = _("Palette"),
         .height = 436, // Final
-        .weight = 16,
+        .weight = 98,
         .description = COMPOUND_STRING(
             "Chameleo Arm comes in many colors. It\n"
             "can also make its body invisible, much\n"
@@ -18711,7 +18711,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NODDY,
         .categoryName = _("Drowsy"),
         .height = 194, // Final
-        .weight = 16,
+        .weight = 44,
         .description = COMPOUND_STRING(
             "Noddy spends almost all of its time\n"
             "sleeping. In the past, seeing Noddy\n"
@@ -18769,7 +18769,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NRUFF,
         .categoryName = _("Pig"),
         .height = 244, // Final
-        .weight = 16,
+        .weight = 132,
         .description = COMPOUND_STRING(
             "These rowdy Helpers run at wild speeds.\n"
             "Waddle Dees brave enough to try riding\n"
@@ -18830,7 +18830,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NRUFF_AND_NELLY,
         .categoryName = _("Boar Family"),
         .height = 300, // Final
-        .weight = 16,
+        .weight = 440,
         .description = COMPOUND_STRING(
             "Nruff's appearance has become more\n"
             "ferocious. Being tasked with caring for\n"
@@ -18889,7 +18889,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BUFFAHORN,
         .categoryName = _("Buffalo"),
         .height = 826, // Final
-        .weight = 16,
+        .weight = 1144,
         .description = COMPOUND_STRING(
             "Buffahorn curls its horns in and charges\n"
             "at anyone that looks suspicious. Its\n"
@@ -18947,7 +18947,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ROLLOZER,
         .categoryName = _("Steel Ball"),
         .height = 661, // Final
-        .weight = 16,
+        .weight = 1242,
         .description = COMPOUND_STRING(
             "It's normally a rather slow crawler, but\n"
             "when Rollozer curls into its shell, it\n"
@@ -19007,7 +19007,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SILLYDILLO,
         .categoryName = _("Armadillo"),
         .height = 1026, // Final
-        .weight = 16,
+        .weight = 2928,
         .description = COMPOUND_STRING(
             "A member of the Beast Council, Sillydillo\n"
             "has a knack for making arts and crafts\n"
@@ -19066,7 +19066,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TORTORNER,
         .categoryName = _("Cement Shell"),
         .height = 491, // Final
-        .weight = 16,
+        .weight = 1548,
         .description = COMPOUND_STRING(
             "Tortorner's head is thick and thorny,\n"
             "but its body is surprisingly soft. It\n"
@@ -19126,7 +19126,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TORTUILDING,
         .categoryName = _("Shellscraper"),
         .height = 1248, // Final
-        .weight = 16,
+        .weight = 8329,
         .description = COMPOUND_STRING(
             "Wearing an entire building for a shell,\n"
             "it takes Tortuilding a lot of time to\n"
@@ -19184,7 +19184,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BALLOON_MEISTER,
         .categoryName = _("Pinniped"),
         .height = 725, // Final
-        .weight = 16,
+        .weight = 345,
         .description = COMPOUND_STRING(
             "Balloon-Meister loves to draw attention\n"
             " byperforming tricks. It chose to use\n"
@@ -19244,7 +19244,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GABON,
         .categoryName = _("Bone"),
         .height = 239, // Final
-        .weight = 16,
+        .weight = 71,
         .description = COMPOUND_STRING(
             "Gabon wields scavenged bones as weapons,\n"
             "including a fearsome skull which serves\n"
@@ -19302,7 +19302,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GABON,
         .categoryName = _("Bone"),
         .height = 196, // Final
-        .weight = 16,
+        .weight = 30,
         .description = COMPOUND_STRING(
             "When this bully's helmet breaks, its\n"
             "true cowardice is revealed, and it runs\n"
@@ -19359,7 +19359,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CAPTAIN_STITCH,
         .categoryName = _("Impervious"),
         .height = 289, // Final
-        .weight = 16,
+        .weight = 721,
         .description = COMPOUND_STRING(
             "Captain Stitch is an aggressive relative\n"
             "of the invincible Gordos. It shoots out\n"
@@ -19415,7 +19415,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HALTWORKER,
         .categoryName = _("Employee"),
         .height = 206, // Final
-        .weight = 16,
+        .weight = 40,
         .description = COMPOUND_STRING(
             "The most basic members of the Haltmann\n"
             "Works Company, with a strong sense of\n"
@@ -19472,7 +19472,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MECHAMECH,
         .categoryName = _("Trooper"),
         .height = 235, // Final
-        .weight = 16,
+        .weight = 72,
         .description = COMPOUND_STRING(
             "An advanced android equipped with a small\n"
             "suit of mech armor. The double laser guns\n"
@@ -19585,7 +19585,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BROBO,
         .categoryName = _("Mech Body"),
         .height = 375, // Final
-        .weight = 16,
+        .weight = 310,
         .description = COMPOUND_STRING(
             "Brobo's head locks into the hollow top of\n"
             "this armor. Through sophisticated ancient\n"
@@ -19640,7 +19640,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_JAMBELIEVER,
         .categoryName = _("Faithful"),
         .height = 244, // Final
-        .weight = 16,
+        .weight = 32,
         .description = COMPOUND_STRING(
             "These devout Helpers usually reside on\n"
             "the great space station Jambandra. They\n"
@@ -19698,7 +19698,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_JAMMERJAB,
         .categoryName = _("Awakened"),
         .height = 294, // Final
-        .weight = 16,
+        .weight = 36,
         .description = COMPOUND_STRING(
             "Upon learning the value of friendship,\n"
             "these Jambelievers have taken on a new\n"
@@ -19753,7 +19753,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BOOLER,
         .categoryName = _("Wisp Tail"),
         .height = 188, // Final
-        .weight = 16,
+        .weight = 3,
         .description = COMPOUND_STRING(
             "Booler tries to act spooky like a typical\n"
             "ghost, but its silly expression rarely\n"
@@ -19808,7 +19808,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NOO,
         .categoryName = _("Wisp Toss"),
         .height = 197, // Final
-        .weight = 16,
+        .weight = 3,
         .description = COMPOUND_STRING(
             "Noo hides in the crevices of dark castles\n"
             "or ruins and tries to frighten explorers\n"
@@ -19863,7 +19863,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SKULLY,
         .categoryName = _("Skull"),
         .height = 286, // Final
-        .weight = 16,
+        .weight = 44,
         .description = COMPOUND_STRING(
             "The nefarious Skull Gang is primarily\n"
             "comprised of Skullys. They detest the\n"
@@ -19919,7 +19919,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SKULLION,
         .categoryName = _("Commanding"),
         .height = 457, // Final
-        .weight = 16,
+        .weight = 132,
         .description = COMPOUND_STRING(
             "Skullseers aren't much stronger than\n"
             "the average Skully, but thanks to\n"
@@ -19976,7 +19976,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NECRODEUS,
         .categoryName = _("Destruction"),
         .height = 1210, // Final
-        .weight = 16,
+        .weight = 729,
         .description = COMPOUND_STRING(
             "All of the Skull Gang answers to\n"
             "Necrodeus, a troublemaking terror that\n"
@@ -20031,7 +20031,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DUPA,
         .categoryName = _("Mini Doomer"),
         .height = 340, // Final
-        .weight = 16,
+        .weight = 27,
         .description = COMPOUND_STRING(
             "A miniature member of the Doomers.\n"
             "Without the ability to fly, it instead\n"
@@ -20088,7 +20088,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DIPPA,
         .categoryName = _("Wing Doomer"),
         .height = 372, // Final
-        .weight = 16,
+        .weight = 24,
         .description = COMPOUND_STRING(
             "A medium-sized member of the Doomers.\n"
             "They gather in swarms and fly through\n"
@@ -20144,7 +20144,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DEPPA,
         .categoryName = _("Giga Doomer"),
         .height = 1172,  // Final
-        .weight = 16,
+        .weight = 382,
         .description = COMPOUND_STRING(
             "A gargantuan member of the Doomers.\n"
             "The spines that flank their body are\n"
@@ -20200,7 +20200,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SPHERE_DOOMER,
         .categoryName = _("Dimensional"),
         .height = 440, // Final
-        .weight = 16,
+        .weight = 43,
         .description = COMPOUND_STRING(
             "These mysterious winged Doomers come\n"
             "in various elemental forms based on\n"
@@ -20258,7 +20258,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SPHERE_DOOMER,
         .categoryName = _("Dimensional"),
         .height = 440, // Final
-        .weight = 16,
+        .weight = 43,
         .description = COMPOUND_STRING(
             "A red-colored Sphere Doomer that took\n"
             "on this form from inhabiting a hot\n"
@@ -20316,7 +20316,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SPHERE_DOOMER,
         .categoryName = _("Dimensional"),
         .height = 440, // Final
-        .weight = 16,
+        .weight = 43,
         .description = COMPOUND_STRING(
             "A green-colored Sphere Doomer that took\n"
             "on this form from inhabiting a wet\n"
@@ -20374,7 +20374,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_SPHERE_DOOMER,
         .categoryName = _("Dimensional"),
         .height = 440, // Final
-        .weight = 16,
+        .weight = 43,
         .description = COMPOUND_STRING(
             "A silver-colored Sphere Doomer that took\n"
             "on this form from inhabiting a frozen\n"
@@ -20486,7 +20486,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ACE_PHANTA,
         .categoryName = _("Possessor"),
         .height = 601, // Final
-        .weight = 16,
+        .weight = 94,
         .description = COMPOUND_STRING(
             "This high-ranking Phanta distinguishes\n"
             "itself with a witch hat. It possesses\n"
@@ -20542,7 +20542,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CAPER,
         .categoryName = _("Creeping"),
         .height = 211, // Final
-        .weight = 16,
+        .weight = 5,
         .description = COMPOUND_STRING(
             "They may look see-through, but Capers are\n"
             "densely packed with explosive energy.\n"
@@ -20600,7 +20600,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_TEDHAUN,
         .categoryName = _("Haunting"),
         .height = 500, // Final
-        .weight = 16,
+        .weight = 13,
         .description = COMPOUND_STRING(
             "This elusive Helper is normally invisible\n"
             "to all, but the bearer of a complete Ghost\n"
@@ -20655,7 +20655,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_PRANK,
         .categoryName = _("Mischievous"),
         .height = 233, // Final
-        .weight = 16,
+        .weight = 56,
         .description = COMPOUND_STRING(
             "Prank doesn't mean any real harm when it\n"
             "plays tricks on people, but it still always\n"
@@ -20710,7 +20710,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ESCARDROID,
         .categoryName = _("Servant"),
         .height = 342, // Final
-        .weight = 16,
+        .weight = 282,
         .description = COMPOUND_STRING(
             "These robots were built as servants for\n"
             "King Dedede, but most were made to scrap\n"
@@ -20767,7 +20767,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_MAIMAIGON,
         .categoryName = _("Power Shell"),
         .height = 1764, // Final
-        .weight = 16,
+        .weight = 3473,
         .description = COMPOUND_STRING(
             "This horrifying monster is equipped with\n"
             "a technologically-modified shell that can\n"
@@ -20822,7 +20822,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_CHIBI_DEDEDE,
         .categoryName = _("Wind-Up"),
         .height = 240, // Final
-        .weight = 16,
+        .weight = 78,
         .description = COMPOUND_STRING(
             "A toy-like automaton in the image of King\n"
             "Dedede. Raising one is about as difficult\n"
@@ -20881,7 +20881,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DEDEDE_ROBO,
         .categoryName = _("War Machine"),
         .height = 1964, // Final
-        .weight = 16,
+        .weight = 9934,
         .description = COMPOUND_STRING(
             "Out of all the metal monstrosities King\n"
             "Dedede has piloted, this is his favorite.\n"
@@ -20937,7 +20937,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GEMAINE,
         .categoryName = _("Last Chance"),
         .height = 177, // Final
-        .weight = 16,
+        .weight = 136,
         .description = COMPOUND_STRING(
             "A tremendous amount of power is sealed in\n"
             "its crystalline body, so it makes itself\n"
@@ -20994,7 +20994,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_GALACTAL,
         .categoryName = _("Crystalline"),
         .height = 767, // Final
-        .weight = 16,
+        .weight = 1289,
         .description = COMPOUND_STRING(
             "The crystal that seals Galactal's body\n"
             "was formed from an otherworldly meteor.\n"
@@ -21052,7 +21052,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_WHISPY_WOODS,
         .categoryName = _("Great Tree"),
         .height = 1753, // Final?
-        .weight = 16,
+        .weight = 2743,
         .description = COMPOUND_STRING(
             "The guardian of the forest watches over\n"
             "all plants in its domain. Many trees\n"
@@ -21111,7 +21111,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LOLOLO_LALALA,
         .categoryName = _("Tag Team"),
         .height = 236, // Final
-        .weight = 16,
+        .weight = 102,
         .description = COMPOUND_STRING(
             "This inseparable duo live in Castle\n"
             "Lololo. They spend most of their day\n"
@@ -21169,7 +21169,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KABULA,
         .categoryName = _("Blimp"),
         .height = 1300, // Final
-        .weight = 16,
+        .weight = 676,
         .description = COMPOUND_STRING(
             "Patrolling the skies of Mt. Dedede, this\n"
             "flying fortress remorselessly attacks\n"
@@ -21226,7 +21226,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_KRACKO,
         .categoryName = _("Stormcloud"),
         .height = 618, // Final?
-        .weight = 16,
+        .weight = 5046,
         .description = COMPOUND_STRING(
             "Wherever there is sky, Kracko is bound\n"
             "to appear. It holds intense grudges for\n"
@@ -21284,7 +21284,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_ACTI_BLADE,
         .categoryName = _("Sky Wings"),
         .height = 945, // Final
-        .weight = 16,
+        .weight = 323,
         .description = COMPOUND_STRING(
             "It uses its incredibly soft down to\n"
             "cushion its eggs. In the past, it was\n"
@@ -21342,7 +21342,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DYNA_BLADE,
         .categoryName = _("White Wings"),
         .height = 945, // Final
-        .weight = 16,
+        .weight = 549,
         .description = COMPOUND_STRING(
             "This gargantuan bird's feathers are as\n"
             "sharp and sturdy as steel. It can cause\n"
@@ -21399,7 +21399,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DRAGOON,
         .categoryName = _("Glide Star"),
         .height = 782, // Final
-        .weight = 16,
+        .weight = 297,
         .description = COMPOUND_STRING(
             "A legendary Air Ride machine heralded as\n"
             "the avatar of flight. The streak of light\n"
@@ -21458,7 +21458,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_HYDRA,
         .categoryName = _("Boost Star"),
         .height = 906, // Final
-        .weight = 16,
+        .weight = 1683,
         .description = COMPOUND_STRING(
             "A legendary Air Ride machine heralded as\n"
             "the avatar of destruction. It stores\n"
@@ -21519,7 +21519,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LANDIA,
         .categoryName = _("Four-Headed"),
         .height = 1092, // Final
-        .weight = 16,
+        .weight = 724,
         .description = COMPOUND_STRING(
             "Landia is known as the four-headed\n"
             "guardian angel. It rests at the peak of\n"
@@ -21583,7 +21583,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_LANDIA,
         .categoryName = _("Four-Bodied"),
         .height = 500, // Final
-        .weight = 16,
+        .weight = 643,
         .description = COMPOUND_STRING(
             "Landia's four heads can split into four\n"
             "dragons. The treasures it guards have\n"
@@ -21644,7 +21644,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_DARK_MATTER,
         .categoryName = _("Clone"),
         .height = 539, // Final
-        .weight = 16,
+        .weight = 135,
         .description = COMPOUND_STRING(
             "A flawed copy of a possessor who took\n"
             "the form of a powerful swordsman. It has\n"
@@ -21701,7 +21701,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NIGHTMARE,
         .categoryName = _("Bad Dreams"),
         .height = 444, // Final
-        .weight = 16,
+        .weight = 9999,
         .description = COMPOUND_STRING(
             "Nightmare's Power Orb is much like an\n"
             "egg. Deep in the subconscious of Dream\n"
@@ -21760,7 +21760,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_NIGHTMARE,
         .categoryName = _("Bad Dreams"),
         .height = 1411, // Final
-        .weight = 16,
+        .weight = 419,
         .description = COMPOUND_STRING(
             "Dreams can be good or bad; and so, with\n"
             "an overflowing source of dreams come to\n"
@@ -21821,7 +21821,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .natDexNum = NATIONAL_DEX_BATAMON,
         .categoryName = _("Mythical"),
         .height = 200, // Final?
-        .weight = 16, //temp
+        .weight = 36, //temp
         .description = COMPOUND_STRING(
             "The rarest of Helpers, which sparked\n"
             "much confusion due to its more than\n"

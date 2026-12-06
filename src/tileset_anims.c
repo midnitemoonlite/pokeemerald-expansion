@@ -1065,8 +1065,8 @@ static void QueueAnimTiles_Slateport_Balloons(u16 timer)
 
 static void TilesetAnim_MauvilleGym(u16 timer)
 {
-    if (timer % 2 == 0)
-        QueueAnimTiles_MauvilleGym_ElectricGates(timer / 2);
+    if (timer % 16 == 0) // 2 originally
+        QueueAnimTiles_MauvilleGym_ElectricGates(timer / 16); // 2 originally
 }
 
 static void TilesetAnim_SootopolisGym(u16 timer)
