@@ -37,7 +37,7 @@ script IceCreamIsland_Beachhouse_EventScript_ShavedIceWaddleDee
 {
     lock
     msgbox("There's so many flavors\. what do I get?
-            Oh! I know! I'll make a rainbow sorbet!")
+            Oh! I know! I'll make a rainbow sherbet!")
     release
 }
 
@@ -143,7 +143,7 @@ script IceCreamIsland_Beachhouse_EventScript_ManagerWaddleDee
         giveitem(ITEM_LAVA_COOKIE)
         setflag(FLAG_RECEIVED_GEM_APPLE_SORBET)
         msgbox("Made with freshly sliced Gem Apples,
-                this sorbet's our signature!
+                this sherbet's our signature!
                 
                 If you can resist the temptation to
                 eat it yourself, I'm sure your

@@ -9627,7 +9627,7 @@
     {
       "id": "LAYOUT_COCOA_CAVE_B2F",
       "name": "CocoaCave_B2F_Layout",
-      "width": 80,
+      "width": 60,
       "height": 43,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Lavaridge",
@@ -10034,6 +10034,26 @@
       "secondary_tileset": "gTileset_Shop",
       "border_filepath": "data/layouts/SummitArena_Mart/border.bin",
       "blockdata_filepath": "data/layouts/SummitArena_Mart/map.bin"
+    },
+    {
+      "id": "LAYOUT_COCOA_CAVE_B3F",
+      "name": "CocoaCave_B3F_Layout",
+      "width": 59,
+      "height": 43,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Lavaridge",
+      "border_filepath": "data/layouts/CocoaCave_B3F/border.bin",
+      "blockdata_filepath": "data/layouts/CocoaCave_B3F/map.bin"
+    },
+    {
+      "id": "LAYOUT_COCOA_CAVE_B4F",
+      "name": "CocoaCave_B4F_Layout",
+      "width": 25,
+      "height": 51,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Lavaridge",
+      "border_filepath": "data/layouts/CocoaCave_B4F/border.bin",
+      "blockdata_filepath": "data/layouts/CocoaCave_B4F/map.bin"
     }
   ]
 }

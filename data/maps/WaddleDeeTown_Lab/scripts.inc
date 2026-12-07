@@ -3,1170 +3,1408 @@
 # 2 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 WaddleDeeTown_Lab_MapScripts::
 # 3 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	map_script MAP_SCRIPT_ON_TRANSITION, WaddleDeeTown_Lab_OnTransition
+# 4 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.byte 0
+# 5 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+
+# 6 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+WaddleDeeTown_Lab_OnTransition:
+# 7 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	call_if_eq VAR_FOSSIL_RESURRECTION_STATE, 1, WaddleDeeTown_Lab_EventScript_IsFossilReady
+# 8 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	end
+
+WaddleDeeTown_Lab_EventScript_IsFossilReady::
+# 13 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	random 2
+# 14 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_RESULT, 1
+	goto_if_eq WaddleDeeTown_Lab_EventScript_IsFossilReady_1
+	return
+
+WaddleDeeTown_Lab_EventScript_IsFossilReady_1:
+# 16 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_FOSSIL_RESURRECTION_STATE, 2
+	return
+
 
 WaddleDeeTown_Lab_EventScript_LeftReceptionist::
-# 8 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 22 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 9 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 23 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 10 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 24 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_LeftReceptionist_Text_0
-# 13 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 27 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_RightReceptionist::
-# 18 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 32 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 19 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 33 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 20 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 34 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_RightReceptionist_Text_0
-# 26 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 40 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Chef::
-# 31 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 45 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 32 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 46 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 33 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 47 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Chef_Text_0
-# 38 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 52 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Youngster::
-# 43 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 57 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 44 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 58 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 45 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 59 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Youngster_Text_0
-# 47 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 61 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Gentleman::
-# 52 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 66 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 53 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 67 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 54 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 68 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Gentleman_Text_0
-# 57 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 71 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_LeftAstronomer::
-# 62 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 76 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 63 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 77 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 64 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 78 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_LeftAstronomer_Text_0
-# 72 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 86 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
-WaddleDeeTown_Lab_EventScript_WaddleDee::
-# 77 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+WaddleDeeTown_Lab_EventScript_Archaeologist::
+# 91 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 78 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 92 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_FOSSIL_RESURRECTION_STATE, 0
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_2
+# 133 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_FOSSIL_RESURRECTION_STATE, 1
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_3
+# 145 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_FOSSIL_RESURRECTION_STATE, 2
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_4
+WaddleDeeTown_Lab_EventScript_Archaeologist_1:
+# 223 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	release
+	return
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_2:
+# 94 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 79 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 95 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_0
+# 101 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	checkitem ITEM_OLD_AMBER, 1
+# 102 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_8
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_1
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_3:
+# 135 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_5
+# 136 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	faceplayer
+# 137 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_6
+# 142 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	closemessage
+# 143 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	turnobject LOCALID_ARCHAEOLOGIST, DIR_EAST
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_1
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_4:
+# 147 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	faceplayer
+# 148 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_7
+# 160 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	random 5
+# 161 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	switch VAR_RESULT
+# 162 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	case 0, WaddleDeeTown_Lab_EventScript_Archaeologist_12
+# 165 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	case 1, WaddleDeeTown_Lab_EventScript_Archaeologist_13
+# 168 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	case 2, WaddleDeeTown_Lab_EventScript_Archaeologist_14
+# 171 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	case 3, WaddleDeeTown_Lab_EventScript_Archaeologist_15
+# 174 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	case 4, WaddleDeeTown_Lab_EventScript_Archaeologist_16
+# 177 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	case 5, WaddleDeeTown_Lab_EventScript_Archaeologist_17
+WaddleDeeTown_Lab_EventScript_Archaeologist_10:
+# 181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_RESULT, MON_GIVEN_TO_PARTY
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_22
+# 195 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_RESULT, MON_GIVEN_TO_PC
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_23
+# 209 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_RESULT, MON_CANT_GIVE
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_24
+WaddleDeeTown_Lab_EventScript_Archaeologist_21:
+# 213 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_10
+# 221 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_FOSSIL_RESURRECTION_STATE, 0
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_1
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_8:
+# 104 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	playse SE_PIN
+# 105 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	applymovement LOCALID_ARCHAEOLOGIST, Common_Movement_ExclamationMark
+# 106 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	waitmovement
+# 107 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	waitse
+# 108 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_1, MSGBOX_YESNO
+# 113 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_RESULT, YES
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_18
+# 128 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_4
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_1
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_12:
+# 163 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_GREEN
+# 164 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	givemon SPECIES_CHAMELEO_ARM_GREEN, 40
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_10
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_13:
+# 166 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_YELLOW
+# 167 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	givemon SPECIES_CHAMELEO_ARM_YELLOW, 40
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_10
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_14:
+# 169 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_PINK
+# 170 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	givemon SPECIES_CHAMELEO_ARM_PINK, 40
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_10
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_15:
+# 172 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_ORANGE
+# 173 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	givemon SPECIES_CHAMELEO_ARM_ORANGE, 40
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_10
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_16:
+# 175 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_RED
+# 176 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	givemon SPECIES_CHAMELEO_ARM_RED, 40
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_10
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_17:
+# 178 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_BLUE
+# 179 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	givemon SPECIES_CHAMELEO_ARM_BLUE, 40
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_10
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_18:
+# 115 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	removeitem ITEM_OLD_AMBER, 1
+# 116 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	playfanfare MUS_OBTAIN_TMHM
+# 117 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	message WaddleDeeTown_Lab_EventScript_Archaeologist_Text_2
+# 118 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	waitmessage
+# 119 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	waitfanfare
+# 120 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_3
+# 122 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	setvar VAR_FOSSIL_RESURRECTION_STATE, 1
+# 123 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	closemessage
+# 124 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	turnobject LOCALID_ARCHAEOLOGIST, DIR_EAST
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_1
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_22:
+# 183 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	playfanfare MUS_EVOLVED
+# 184 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	message WaddleDeeTown_Lab_EventScript_Archaeologist_Text_8
+# 185 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	waitmessage
+# 186 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	waitfanfare
+# 187 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_9, MSGBOX_YESNO
+# 189 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_RESULT, YES
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_28
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_21
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_23:
+# 197 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	playfanfare MUS_EVOLVED
+# 198 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	message WaddleDeeTown_Lab_EventScript_Archaeologist_Text_8
+# 199 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	waitmessage
+# 200 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	waitfanfare
+# 201 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	msgbox WaddleDeeTown_Lab_EventScript_Archaeologist_Text_9, MSGBOX_YESNO
+# 203 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	compare VAR_RESULT, YES
+	goto_if_eq WaddleDeeTown_Lab_EventScript_Archaeologist_31
+WaddleDeeTown_Lab_EventScript_Archaeologist_30:
+# 207 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	call Common_EventScript_TransferredToPC
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_21
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_24:
+# 211 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	goto Common_EventScript_NoMoreRoomForPokemon
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_21
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_28:
+# 191 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	call Common_EventScript_GetGiftMonPartySlot
+# 192 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	call Common_EventScript_NameReceivedPartyMon
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_21
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_31:
+# 205 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	call Common_EventScript_NameReceivedBoxMon
+	goto WaddleDeeTown_Lab_EventScript_Archaeologist_30
+
+
+WaddleDeeTown_Lab_EventScript_WaddleDee::
+# 228 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	lock
+# 229 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	faceplayer
+# 230 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_WaddleDee_Text_0
-# 84 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 235 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_RightAstronomer::
-# 89 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 240 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 90 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 241 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 91 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 242 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_RightAstronomer_Text_0, MSGBOX_YESNO
-# 97 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 248 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_ne WaddleDeeTown_Lab_EventScript_RightAstronomer_2
-# 134 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 285 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WaddleDeeTown_Lab_EventScript_RightAstronomer_3
 WaddleDeeTown_Lab_EventScript_RightAstronomer_1:
-# 138 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 289 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_LAB_PC_DEE, DIR_NORTH
-# 139 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 290 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_Lab_EventScript_RightAstronomer_2:
-# 99 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 250 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_RightAstronomer_Text_1
-# 132 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 283 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_SYS_PC_LANETTE
 	goto WaddleDeeTown_Lab_EventScript_RightAstronomer_1
 
 WaddleDeeTown_Lab_EventScript_RightAstronomer_3:
-# 136 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 287 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_RightAstronomer_Text_2
 	goto WaddleDeeTown_Lab_EventScript_RightAstronomer_1
 
 
 WaddleDeeTown_Lab_EventScript_BWD::
-# 144 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 295 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 145 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 296 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 146 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 297 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_BWD_Text_0
-# 159 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 310 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_WiseWaddleDee::
-# 164 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 315 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_eq VAR_WADDLE_DEE_TOWN_STATE, 3, WaddleDeeTown_Lab_EventScript_WiseGateCheck
-# 165 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 316 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_eq VAR_WADDLE_DEE_TOWN_STATE, 4, WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry
-# 166 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 317 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_ge VAR_WADDLE_DEE_TOWN_STATE, 5, WaddleDeeTown_Lab_EventScript_InfoCardRating
 	return
 
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheck::
-# 171 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 322 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 172 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 323 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	specialvar VAR_RESULT, GetPlayerFacingDirection
-# 173 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 324 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_RESULT, DIR_NORTH
 	goto_if_eq WaddleDeeTown_Lab_EventScript_WiseGateCheck_2
-# 178 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 329 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_RESULT, DIR_WEST
 	goto_if_eq WaddleDeeTown_Lab_EventScript_WiseGateCheck_3
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_1:
-# 183 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 334 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	waitmovement
-# 184 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 335 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	delay 15
-# 185 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 336 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setvar VAR_WADDLE_DEE_TOWN_STATE, 4
-# 186 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 337 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	applymovement LOCALID_LAB_WISE, WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_2
-# 187 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 338 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	waitmovement
-# 188 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 339 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_WiseGateCheck_Text_0
-# 220 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 371 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_EvaluateCards
-# 221 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 372 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 6
 	goto_if_ge WaddleDeeTown_Lab_EventScript_WiseGateCheck_6
-# 225 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 376 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 6
 	goto_if_lt WaddleDeeTown_Lab_EventScript_WiseGateCheck_7
 	return
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_2:
-# 175 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 326 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_LAB_BWD, DIR_NORTH
-# 176 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 327 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	applymovement LOCALID_PLAYER, WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_0
 	goto WaddleDeeTown_Lab_EventScript_WiseGateCheck_1
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_3:
-# 180 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 331 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_LAB_BWD, DIR_NORTH
-# 181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	applymovement LOCALID_PLAYER, WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_1
 	goto WaddleDeeTown_Lab_EventScript_WiseGateCheck_1
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_6:
-# 223 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 374 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess
 	return
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_7:
-# 227 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 378 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto WaddleDeeTown_Lab_EventScript_WiseGateCheckFailure
 	return
 
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess::
-# 273 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 424 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_0
-# 277 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 428 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setspeaker NULL
-# 278 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 429 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem_msg WaddleDeeTown_Lab_ReceivedExpShare, ITEM_EXP_SHARE, 1, MUS_RG_OBTAIN_KEY_ITEM
-# 279 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 430 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_TM02
-# 280 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 431 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_STARDUST
-# 281 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 432 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_POKE_BALL, 10
-# 282 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 433 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_BINDER_GATE_01
-# 283 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 434 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_1
-# 296 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 447 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	closemessage
-# 297 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 448 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	applymovement LOCALID_LAB_WISE, WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Movement_0
-# 298 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 449 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	waitmovement
-# 299 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 450 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_2
-# 330 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 481 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	closemessage
-# 331 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 482 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_PLAYER, DIR_EAST
-# 332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 483 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_LAB_BWD, DIR_WEST
-# 333 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 484 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	delay 30
-# 334 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 485 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_3
-# 345 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 496 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	closemessage
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	applymovement LOCALID_LAB_BWD, WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Movement_1
-# 347 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 498 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	waitmovement
-# 348 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 499 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	removeobject LOCALID_LAB_BWD
-# 349 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 500 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setvar VAR_WADDLE_DEE_TOWN_STATE, 5
-# 350 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 501 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setvar VAR_WADDLE_DEE_TOWN_EAST_GATE, 1
 	return
 
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckFailure::
-# 355 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 506 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_WiseGateCheckFailure_Text_0
-# 364 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 515 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry::
-# 369 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 520 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 370 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 521 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	specialvar VAR_RESULT, GetPlayerFacingDirection
-# 371 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 522 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_RESULT, DIR_NORTH
 	goto_if_eq WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_2
-# 376 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 527 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_RESULT, DIR_WEST
 	goto_if_eq WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_3
 WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_1:
-# 381 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 532 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	waitmovement
-# 382 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 533 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	delay 15
-# 383 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 534 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	applymovement LOCALID_LAB_WISE, WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_2
-# 384 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 535 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	waitmovement
-# 385 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 536 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_Text_0
-# 387 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 538 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_EvaluateCards
-# 388 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 539 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 6
 	goto_if_ge WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_6
-# 392 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 543 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 6
 	goto_if_lt WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_7
 	return
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_2:
-# 373 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 524 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_LAB_BWD, DIR_NORTH
-# 374 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 525 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	applymovement LOCALID_PLAYER, WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_0
 	goto WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_1
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_3:
-# 378 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 529 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_LAB_BWD, DIR_NORTH
-# 379 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 530 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	applymovement LOCALID_PLAYER, WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_1
 	goto WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_1
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_6:
-# 390 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 541 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess
 	return
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_7:
-# 394 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 545 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto WaddleDeeTown_Lab_EventScript_WiseGateCheckFailure
 	return
 
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating::
-# 400 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 551 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lock
-# 401 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 552 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	faceplayer
-# 402 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 553 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_InfoCardRating_Text_0, MSGBOX_YESNO
-# 404 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 555 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_ne WaddleDeeTown_Lab_EventScript_InfoCardRating_2
-# 448 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 599 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_InfoCardRating_Text_2
 WaddleDeeTown_Lab_EventScript_InfoCardRating_1:
-# 451 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 602 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_2:
-# 406 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 557 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_EvaluateCards
-# 407 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 558 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_InfoCardRating_Text_1
-# 409 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 560 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 15
 	goto_if_ge WaddleDeeTown_Lab_EventScript_InfoCardRating_7
 WaddleDeeTown_Lab_EventScript_InfoCardRating_5:
-# 413 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 564 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 30
 	goto_if_ge WaddleDeeTown_Lab_EventScript_InfoCardRating_12
 WaddleDeeTown_Lab_EventScript_InfoCardRating_10:
-# 417 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 568 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 50
 	goto_if_ge WaddleDeeTown_Lab_EventScript_InfoCardRating_17
 WaddleDeeTown_Lab_EventScript_InfoCardRating_15:
-# 421 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 572 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 75
 	goto_if_ge WaddleDeeTown_Lab_EventScript_InfoCardRating_22
 WaddleDeeTown_Lab_EventScript_InfoCardRating_20:
-# 425 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 576 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 100
 	goto_if_ge WaddleDeeTown_Lab_EventScript_InfoCardRating_27
 WaddleDeeTown_Lab_EventScript_InfoCardRating_25:
-# 429 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 580 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 150
 	goto_if_ge WaddleDeeTown_Lab_EventScript_InfoCardRating_32
 WaddleDeeTown_Lab_EventScript_InfoCardRating_30:
-# 433 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 584 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 25, WaddleDeeTown_Lab_WiseAdvice01
-# 434 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 585 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 50, WaddleDeeTown_Lab_WiseAdvice02
-# 435 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 586 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 75, WaddleDeeTown_Lab_WiseAdvice03
-# 436 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 587 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 100, WaddleDeeTown_Lab_WiseAdvice04
-# 437 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 588 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 125, WaddleDeeTown_Lab_WiseAdvice05
-# 438 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 589 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 150, WaddleDeeTown_Lab_WiseAdvice06
-# 439 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 590 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 175, WaddleDeeTown_Lab_WiseAdvice07
-# 440 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 591 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 200, WaddleDeeTown_Lab_WiseAdvice08
-# 441 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 592 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 225, WaddleDeeTown_Lab_WiseAdvice09
-# 442 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 593 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 250, WaddleDeeTown_Lab_WiseAdvice10
-# 443 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 594 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 275, WaddleDeeTown_Lab_WiseAdvice11
-# 444 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 595 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_le VAR_0x8009, 299, WaddleDeeTown_Lab_WiseAdvice11
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_1
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_6:
-# 411 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 562 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck2
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_5
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_7:
-# 409 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 560 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_02, WaddleDeeTown_Lab_EventScript_InfoCardRating_6
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_5
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_11:
-# 415 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 566 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck3
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_10
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_12:
-# 413 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 564 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_03, WaddleDeeTown_Lab_EventScript_InfoCardRating_11
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_10
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_16:
-# 419 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 570 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck4
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_15
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_17:
-# 417 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 568 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_04, WaddleDeeTown_Lab_EventScript_InfoCardRating_16
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_15
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_21:
-# 423 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 574 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck5
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_20
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_22:
-# 421 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 572 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_05, WaddleDeeTown_Lab_EventScript_InfoCardRating_21
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_20
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_26:
-# 427 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 578 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck6
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_25
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_27:
-# 425 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 576 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_06, WaddleDeeTown_Lab_EventScript_InfoCardRating_26
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_25
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_31:
-# 431 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 582 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck7
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_30
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_32:
-# 429 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 580 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_07, WaddleDeeTown_Lab_EventScript_InfoCardRating_31
 	goto WaddleDeeTown_Lab_EventScript_InfoCardRating_30
 
 
 WaddleDeeTown_Lab_WiseAdvice01::
-# 456 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 607 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice01_Text_0
-# 461 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 612 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice02::
-# 466 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 617 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice02_Text_0
-# 472 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 623 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice03::
-# 477 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 628 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice03_Text_0
-# 482 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 633 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice04::
-# 487 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 638 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice04_Text_0
-# 495 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 646 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice05::
-# 500 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 651 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice05_Text_0
-# 508 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 659 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice06::
-# 513 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 664 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice06_Text_0
-# 522 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 673 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice07::
-# 527 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 678 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice07_Text_0
-# 532 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 683 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice08::
-# 537 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 688 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice08_Text_0
-# 546 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 697 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice09::
-# 551 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 702 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice09_Text_0
-# 559 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 710 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice10::
-# 564 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 715 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice10_Text_0
-# 576 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 727 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice11::
-# 581 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 732 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice11_Text_0
-# 591 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 742 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_WiseAdvice12::
-# 596 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 747 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_WiseAdvice12_Text_0
-# 604 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 755 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_BinderCheck2::
-# 609 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 760 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck2_Text_0
-# 614 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 765 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setspeaker NULL
-# 615 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 766 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem_msg WaddleDeeTown_Lab_ReceivedHelperBoxLink, ITEM_POKEMON_BOX_LINK, 1, MUS_RG_OBTAIN_KEY_ITEM
-# 616 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 767 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_TM09
-# 617 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 768 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_BIG_PEARL
-# 618 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 769 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_DIVE_BALL, 10
-# 619 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 770 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck2_Text_1
-# 628 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 779 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_BINDER_GATE_02
-# 629 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 780 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 30
 	goto_if_ge WaddleDeeTown_Lab_BinderCheck2_2
 	return
 
 WaddleDeeTown_Lab_BinderCheck2_1:
-# 631 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 782 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck3
 	return
 
 WaddleDeeTown_Lab_BinderCheck2_2:
-# 629 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 780 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_03, WaddleDeeTown_Lab_BinderCheck2_1
 	return
 
 
 WaddleDeeTown_Lab_BinderCheck3::
-# 637 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 788 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck3_Text_0
-# 642 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 793 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setspeaker NULL
-# 643 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 794 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem_msg WaddleDeeTown_Lab_ReceivedDowsingMachine, ITEM_DOWSING_MACHINE, 1, MUS_RG_OBTAIN_KEY_ITEM
-# 644 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 795 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_TM12
-# 645 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 796 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_NUGGET
-# 646 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 797 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_GREAT_BALL, 10
-# 647 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 798 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck3_Text_1
-# 656 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 807 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_BINDER_GATE_03
-# 657 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 808 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 50
 	goto_if_ge WaddleDeeTown_Lab_BinderCheck3_2
 	return
 
 WaddleDeeTown_Lab_BinderCheck3_1:
-# 659 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 810 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck4
 	return
 
 WaddleDeeTown_Lab_BinderCheck3_2:
-# 657 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 808 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_04, WaddleDeeTown_Lab_BinderCheck3_1
 	return
 
 
 WaddleDeeTown_Lab_BinderCheck4::
-# 665 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 816 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck4_Text_0
-# 670 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 821 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setspeaker NULL
-# 671 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 822 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem_msg WaddleDeeTown_Lab_ReceivedOvalCharm, ITEM_OVAL_CHARM, 1, MUS_RG_OBTAIN_KEY_ITEM
-# 672 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 823 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_TM01
-# 673 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 824 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_STAR_PIECE
-# 674 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 825 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_QUICK_BALL, 10
-# 675 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 826 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck4_Text_1
-# 687 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 838 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_BINDER_GATE_04
-# 688 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 839 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 75
 	goto_if_ge WaddleDeeTown_Lab_BinderCheck4_2
 	return
 
 WaddleDeeTown_Lab_BinderCheck4_1:
-# 690 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 841 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck5
 	return
 
 WaddleDeeTown_Lab_BinderCheck4_2:
-# 688 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 839 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_05, WaddleDeeTown_Lab_BinderCheck4_1
 	return
 
 
 WaddleDeeTown_Lab_BinderCheck5::
-# 696 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 847 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck5_Text_0
-# 701 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 852 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setspeaker NULL
-# 702 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 853 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem_msg WaddleDeeTown_Lab_ReceivedCatchingCharm, ITEM_CATCHING_CHARM, 1, MUS_RG_OBTAIN_KEY_ITEM
-# 703 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 854 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_TM34
-# 704 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 855 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_PEARL_STRING
-# 705 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 856 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_ULTRA_BALL, 10
-# 706 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 857 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck5_Text_1
-# 718 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 869 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_BINDER_GATE_05
-# 719 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 870 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 100
 	goto_if_ge WaddleDeeTown_Lab_BinderCheck5_2
 	return
 
 WaddleDeeTown_Lab_BinderCheck5_1:
-# 721 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 872 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck6
 	return
 
 WaddleDeeTown_Lab_BinderCheck5_2:
-# 719 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 870 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_06, WaddleDeeTown_Lab_BinderCheck5_1
 	return
 
 
 WaddleDeeTown_Lab_BinderCheck6::
-# 727 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 878 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck6_Text_0
-# 732 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 883 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setspeaker NULL
-# 733 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 884 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem_msg WaddleDeeTown_Lab_ReceivedMachBike, ITEM_MACH_BIKE, 1, MUS_RG_OBTAIN_KEY_ITEM
-# 734 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 885 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_TM10
-# 735 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 886 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_COMET_SHARD
-# 736 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 887 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_DUSK_BALL, 10
-# 737 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 888 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck6_Text_1
-# 750 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 901 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_BINDER_GATE_06
-# 751 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 902 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	compare VAR_0x8009, 150
 	goto_if_ge WaddleDeeTown_Lab_BinderCheck6_2
 	return
 
 WaddleDeeTown_Lab_BinderCheck6_1:
-# 753 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 904 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	call WaddleDeeTown_Lab_BinderCheck7
 	return
 
 WaddleDeeTown_Lab_BinderCheck6_2:
-# 751 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 902 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_BINDER_GATE_07, WaddleDeeTown_Lab_BinderCheck6_1
 	return
 
 
 WaddleDeeTown_Lab_BinderCheck7::
-# 759 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 910 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck7_Text_0
-# 764 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 915 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setspeaker NULL
-# 765 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 916 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem_msg WaddleDeeTown_Lab_ReceivedExpCharm, ITEM_EXP_CHARM, 1, MUS_RG_OBTAIN_KEY_ITEM
-# 766 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 917 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_TM06
-# 767 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 918 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_BIG_NUGGET
-# 768 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 919 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	giveitem ITEM_MASTER_BALL
-# 769 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 920 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_BinderCheck7_Text_1
-# 785 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 936 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_BINDER_GATE_07
 	return
 
 
 WaddleDeeTown_Lab_EvaluateCards::
-# 790 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 941 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setvar VAR_0x8004, 0
-# 791 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 942 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	specialvar VAR_RESULT, ScriptGetPokedexInfo
-# 792 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 943 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	copyvar VAR_0x8008, VAR_0x8005
-# 793 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 944 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	copyvar VAR_0x8009, VAR_0x8006
-# 794 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 945 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	copyvar VAR_0x800A, VAR_RESULT
-# 795 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 946 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	buffernumberstring STR_VAR_2, VAR_0x8009
 	return
 
 
 WaddleDeeTown_Lab_EventScript_TurnLeft::
-# 800 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 951 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_LAB_RECEPTIONIST_LEFT, DIR_EAST
-# 801 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 952 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto WaddleDeeTown_Lab_EventScript_LeftReceptionist
 	return
 
 
 WaddleDeeTown_Lab_EventScript_TurnRight::
-# 806 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 957 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	turnobject LOCALID_LAB_RECEPTIONIST_RIGHT, DIR_WEST
-# 807 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 958 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto WaddleDeeTown_Lab_EventScript_RightReceptionist
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book1::
-# 812 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 963 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 813 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 964 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book1_Text_0
-# 829 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 980 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book2::
-# 834 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 985 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 835 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 986 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book2_Text_0
-# 862 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1013 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book3::
-# 867 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1018 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 868 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1019 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book3_Text_0
-# 889 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1040 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book4::
-# 894 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1045 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 895 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1046 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book4_Text_0
-# 917 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1068 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book5::
-# 922 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1073 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 923 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1074 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book5_Text_0
-# 937 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1088 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book6::
-# 942 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1093 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 943 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1094 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 946 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1097 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book7::
-# 951 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1102 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 952 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1103 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 955 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1106 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book8::
-# 960 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1111 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 961 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1112 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book8_Text_0
-# 981 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1132 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	goto_if_unset FLAG_READ_DIARY, WaddleDeeTown_Lab_EventScript_Book8_2
 WaddleDeeTown_Lab_EventScript_Book8_1:
-# 985 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1136 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 WaddleDeeTown_Lab_EventScript_Book8_2:
-# 983 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1134 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	setflag FLAG_READ_DIARY
 	goto WaddleDeeTown_Lab_EventScript_Book8_1
 
 
 WaddleDeeTown_Lab_EventScript_Book9::
-# 990 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1141 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 991 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1142 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 994 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1145 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book10::
-# 999 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1150 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1000 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1151 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 1003 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1154 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book12::
-# 1008 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1159 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1009 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1160 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book12_Text_0
-# 1030 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book13::
-# 1035 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1186 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1036 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1187 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book13_Text_0
-# 1054 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1205 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book14::
-# 1059 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1210 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1060 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1211 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book14_Text_0
-# 1077 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1228 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book15::
-# 1082 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1233 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1083 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1234 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book15_Text_0
-# 1104 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1255 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book16::
-# 1109 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1260 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1110 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1261 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book16_Text_0
-# 1124 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1275 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book18::
-# 1129 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1280 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1130 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1281 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book18_Text_0
-# 1148 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1299 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book19::
-# 1153 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1304 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1154 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1305 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book19_Text_0
-# 1175 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1326 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book20::
-# 1180 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1331 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book20_Text_0
-# 1193 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1344 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book21::
-# 1198 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1349 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1199 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1350 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book21_Text_0
-# 1219 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1370 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book22::
-# 1224 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1375 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1225 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1376 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book22_Text_0
-# 1242 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1393 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book23::
-# 1247 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1398 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1248 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1399 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book23_Text_0
-# 1261 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1412 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book24::
-# 1266 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1417 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1267 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1418 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 1270 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1421 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book25::
-# 1275 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1426 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1276 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1427 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book25_Text_0
-# 1290 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1441 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book26::
-# 1295 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1446 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1296 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1447 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book26_Text_0
-# 1318 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1469 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book27::
-# 1323 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1474 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1324 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1475 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book27_Text_0
-# 1340 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1491 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book28::
-# 1345 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1496 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book28_Text_0
-# 1367 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1518 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book29::
-# 1372 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1523 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1373 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1524 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 1376 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1527 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book30::
-# 1381 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1532 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1382 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1533 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 1385 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1536 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book31::
-# 1390 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1541 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1391 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1542 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 1394 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1545 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
 WaddleDeeTown_Lab_EventScript_Book32::
-# 1399 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1550 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	lockall
-# 1400 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1551 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	msgbox WaddleDeeTown_Lab_EventScript_Book6_Text_0
-# 1403 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1554 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	release
 	return
 
 
-# 176 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 327 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_0:
-# 176 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 327 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 176 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 327 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_1:
-# 181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_left
-# 181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 186 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 337 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_Movement_2:
-# 186 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 337 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_in_place_down
 	step_end
 
-# 297 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 448 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Movement_0:
-# 297 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 448 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_in_place_down
-# 297 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 448 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_in_place_down
 	step_end
 
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Movement_1:
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_right
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_right
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_right
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_right
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_right
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
-# 346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	walk_down
 	step_end
 
 WaddleDeeTown_Lab_EventScript_LeftReceptionist_Text_0:
-# 10 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 24 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Welcome to the Waddle Dee Library. \n"
 	.string "If you're looking for Wise Waddle Dee,\l"
 	.string "his lab is located in the back.$"
 
 WaddleDeeTown_Lab_EventScript_RightReceptionist_Text_0:
-# 20 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 34 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Welcome to the labrary!\p"
 	.string "Do you get it? “Lab”rary? Like a library\n"
 	.string "and a laboratory in one?\p"
 	.string "Ah ha haaa… ahem.$"
 
 WaddleDeeTown_Lab_EventScript_Chef_Text_0:
-# 33 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 47 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "I'm in charge of keeping all of the\n"
 	.string "library's books organized.\p"
 	.string "Make sure to place any books you\n"
 	.string "take out back where they belong!$"
 
 WaddleDeeTown_Lab_EventScript_Youngster_Text_0:
-# 45 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 59 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "I love playing games on the computer.\n"
 	.string "They're tons of fun!$"
 
 WaddleDeeTown_Lab_EventScript_Gentleman_Text_0:
-# 54 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 68 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "I've made many visits to this library\n"
 	.string "over the years, but I feel like there's\l"
 	.string "still so much I haven't read here…$"
 
 WaddleDeeTown_Lab_EventScript_LeftAstronomer_Text_0:
-# 64 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 78 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Have you been checking your Info Cards\n"
 	.string "as you catch more Helpers?\p"
 	.string "You'll find comprehensive data on\n"
@@ -1174,15 +1412,85 @@ WaddleDeeTown_Lab_EventScript_LeftAstronomer_Text_0:
 	.string "It's hard to fit so much into those\n"
 	.string "small cards, but we make it work!$"
 
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_0:
+# 95 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "The researchers believe Helpers sprung\n"
+	.string "up overnight, but what if they've\l"
+	.string "always been hiding here in Dream Land?\p"
+	.string "If anyone found a Helper's fossilized\n"
+	.string "remains, it would be a big discovery…$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_1:
+# 108 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "Whoa! You found a fossil? This could\n"
+	.string "flip everything we know on its head!\p"
+	.string "Would you permit me to take that off\n"
+	.string "your hands for proper examination?$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_2:
+# 117 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "Kirby handed over the Beast Fossil!$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_3:
+# 120 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "Thank you! I'll get to work right away.\n"
+	.string "It'll take some time, so come back later.$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_4:
+# 128 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "I can't force you… but you could be\n"
+	.string "sitting on the discovery of a lifetime!$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_5:
+# 135 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "Clink clink… ka-chunk!$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_6:
+# 137 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "Oh, hello! I'm still busy extracting the\n"
+	.string "fossil for proper analysis.\p"
+	.string "I'll need some more time… try checking\n"
+	.string "back in later!$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_7:
+# 148 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "Ah! It's you! You're not going to believe\n"
+	.string "what happened!\p"
+	.string "I fully extracted the fossil, when all\n"
+	.string "of a sudden, it began moving on its own!\p"
+	.string "An invisible Helper had been resting in\n"
+	.string "the rubble. Then it swallowed the bones!\p"
+	.string "My excavation was rendered fruitless,\n"
+	.string "but I managed to catch the Helper…\l"
+	.string "Won't you please take it off my hands?$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_8:
+# 184 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "You obtained Chameleo Arm!$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_9:
+# 187 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "Would you like to give a nickname to\n"
+	.string "Chameleo Arm?$"
+
+WaddleDeeTown_Lab_EventScript_Archaeologist_Text_10:
+# 213 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+	.string "I suppose we're back to square one now…\n"
+	.string "well, no, that's not quite right.\p"
+	.string "You DID find a fossil, so there's always\n"
+	.string "the chance more could be out there…\p"
+	.string "If you come across any other findings,\n"
+	.string "please, you must bring them to me!$"
+
 WaddleDeeTown_Lab_EventScript_WaddleDee_Text_0:
-# 79 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 230 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "The number of discovered Helpers so\n"
 	.string "far is close to 300.\p"
 	.string "Wouldn't it be nice if it were 300\n"
 	.string "on the dot? What a nice, round number!$"
 
 WaddleDeeTown_Lab_EventScript_RightAstronomer_Text_0:
-# 91 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 242 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "I've been trying to reverse engineer\n"
 	.string "these PCs, thinking it might help\l"
 	.string "us understand Helpers better…\p"
@@ -1190,7 +1498,7 @@ WaddleDeeTown_Lab_EventScript_RightAstronomer_Text_0:
 	.string "I've learned so far?$"
 
 WaddleDeeTown_Lab_EventScript_RightAstronomer_Text_1:
-# 99 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 250 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "You might be surprised to learn this,\n"
 	.string "but they're King Dedede's design.\p"
 	.string "It seems this was his stopgap solution\n"
@@ -1216,11 +1524,11 @@ WaddleDeeTown_Lab_EventScript_RightAstronomer_Text_1:
 	.string "abrupt appearance, wouldn't it?$"
 
 WaddleDeeTown_Lab_EventScript_RightAstronomer_Text_2:
-# 136 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 287 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "I get it… it's complicated stuff!$"
 
 WaddleDeeTown_Lab_EventScript_BWD_Text_0:
-# 146 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 297 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}So, Kirby, what's next for you? Are you\n"
 	.string "planning on challenging more Arenas?\p"
 	.string "Once I score a Brooch in town, my plan\n"
@@ -1233,7 +1541,7 @@ WaddleDeeTown_Lab_EventScript_BWD_Text_0:
 	.string "did something happen there, I wonder?$"
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheck_Text_0:
-# 188 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 339 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}It's good to see you again, Kirby!\p"
 	.string "Bandana Waddle Dee has filled me in.\n"
 	.string "Congratulations on your first Brooch!\p"
@@ -1258,13 +1566,13 @@ WaddleDeeTown_Lab_EventScript_WiseGateCheck_Text_0:
 	.string "Kirby, have you recruited {COLOR RED}6 Helpers{COLOR DARK_GRAY}?$"
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_0:
-# 273 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 424 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Excellent! You've already recruited\n"
 	.string "{STR_VAR_2} Helpers so far!\p"
 	.string "As promised, here's your care package!$"
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_1:
-# 283 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 434 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}A rather generous selection, is it not?\n"
 	.string "Especially the Experience Share.\p"
 	.string "It bestows experience to your entire\n"
@@ -1277,7 +1585,7 @@ WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_1:
 	.string "not that knowledge isn't reward enough!$"
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_2:
-# 299 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 450 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}And as for you, Bandana Waddle Dee…\n"
 	.string "I've told the king that I would bring\l"
 	.string "you on as a personal assistant.\p"
@@ -1302,7 +1610,7 @@ WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_2:
 	.string "and I can keep up with him just fine!$"
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_3:
-# 334 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 485 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}First things first, though.\n"
 	.string "My team and I need to visit the Arena!\p"
 	.string "Kirby, why don't you get a head start\n"
@@ -1313,7 +1621,7 @@ WaddleDeeTown_Lab_EventScript_WiseGateCheckSuccess_Text_3:
 	.string "soon enough!$"
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckFailure_Text_0:
-# 355 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 506 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Unfortunately, it seems you have only\n"
 	.string "recruited {STR_VAR_2} Helpers…\p"
 	.string "Waddle Dee Town's park should have\n"
@@ -1323,34 +1631,34 @@ WaddleDeeTown_Lab_EventScript_WiseGateCheckFailure_Text_0:
 	.string "you your care package once you do.$"
 
 WaddleDeeTown_Lab_EventScript_WiseGateCheckRetry_Text_0:
-# 385 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 536 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Welcome back, Kirby.\n"
 	.string "Have you recruited {COLOR RED}6 Helpers{COLOR DARK_GRAY}?$"
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_Text_0:
-# 402 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 553 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Good to see you again, Kirby! Do you\n"
 	.string "wish to present your Info Card Binder?$"
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_Text_1:
-# 407 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 558 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Let's see... you've recruited\n"
 	.string "{STR_VAR_2} Helpers thus far.$"
 
 WaddleDeeTown_Lab_EventScript_InfoCardRating_Text_2:
-# 448 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 599 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Still working hard on it, hm?\n"
 	.string "Best of luck to you then!$"
 
 WaddleDeeTown_Lab_WiseAdvice01_Text_0:
-# 456 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 607 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}You're still in the early stages of\n"
 	.string "filling out your Info Card Binder.\p"
 	.string "It may seem daunting, but don't fret!\n"
 	.string "We believe in you, Kirby!$"
 
 WaddleDeeTown_Lab_WiseAdvice02_Text_0:
-# 466 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 617 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Good, good. You're making steady\n"
 	.string "progress on your Info Cards.\p"
 	.string "If you spot a Helper you haven't yet\n"
@@ -1358,14 +1666,14 @@ WaddleDeeTown_Lab_WiseAdvice02_Text_0:
 	.string "you to their potential locations!$"
 
 WaddleDeeTown_Lab_WiseAdvice03_Text_0:
-# 477 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 628 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Have you looked in places other than\n"
 	.string "tall grass for Helpers, Kirby?\p"
 	.string "Many fishers in town have reported\n"
 	.string "hooking up Helpers, for example.$"
 
 WaddleDeeTown_Lab_WiseAdvice04_Text_0:
-# 487 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 638 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Recently, I received a new report about\n"
 	.string "the locations of certain Helpers.\p"
 	.string "Apparently some hide within or disguise\n"
@@ -1374,7 +1682,7 @@ WaddleDeeTown_Lab_WiseAdvice04_Text_0:
 	.string "investigating those?$"
 
 WaddleDeeTown_Lab_WiseAdvice05_Text_0:
-# 500 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 651 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}If you need new leads, retracing your\n"
 	.string "steps may be a viable solution.\p"
 	.string "You've travelled quite far now, and\n"
@@ -1383,7 +1691,7 @@ WaddleDeeTown_Lab_WiseAdvice05_Text_0:
 	.string "may uncover new paths for you!$"
 
 WaddleDeeTown_Lab_WiseAdvice06_Text_0:
-# 513 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 664 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}By any chance, have you heard of the\n"
 	.string "Merry Magocade?\p"
 	.string "Games aren't quite my style, but I've\n"
@@ -1393,14 +1701,14 @@ WaddleDeeTown_Lab_WiseAdvice06_Text_0:
 	.string "visit, is there?$"
 
 WaddleDeeTown_Lab_WiseAdvice07_Text_0:
-# 527 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 678 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}What a major milestone! You're\n"
 	.string "closer to the end than the beginning.\p"
 	.string "Since you've come this far, I hope you'll\n"
 	.string "see it through to the finish line!$"
 
 WaddleDeeTown_Lab_WiseAdvice08_Text_0:
-# 537 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 688 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}If you haven't hit it yet, there may\n"
 	.string "come a time where you've recruited\l"
 	.string "most wild Helpers already.\p"
@@ -1410,7 +1718,7 @@ WaddleDeeTown_Lab_WiseAdvice08_Text_0:
 	.string "so give it a look if you're stumped!$"
 
 WaddleDeeTown_Lab_WiseAdvice09_Text_0:
-# 551 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 702 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Stronger wild Helpers are likely to\n"
 	.string "have already evolved at least once.\p"
 	.string "To register their unevolved forms,\n"
@@ -1419,7 +1727,7 @@ WaddleDeeTown_Lab_WiseAdvice09_Text_0:
 	.string "Day Care, where eggs are oft found.$"
 
 WaddleDeeTown_Lab_WiseAdvice10_Text_0:
-# 564 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 715 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}I've heard rumors of especially strong\n"
 	.string "wild Helpers in remote locations…\p"
 	.string "We've been referring to them as\n"
@@ -1431,7 +1739,7 @@ WaddleDeeTown_Lab_WiseAdvice10_Text_0:
 	.string "tracing legendary finds like that…$"
 
 WaddleDeeTown_Lab_WiseAdvice11_Text_0:
-# 581 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 732 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}This might come across as a rather\n"
 	.string "silly point of advice, but…\l"
 	.string "remember you're not alone, Kirby.\p"
@@ -1442,7 +1750,7 @@ WaddleDeeTown_Lab_WiseAdvice11_Text_0:
 	.string "Friendship is important!$"
 
 WaddleDeeTown_Lab_WiseAdvice12_Text_0:
-# 596 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 747 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}This is it, Kirby. You're in the\n"
 	.string "homestretch now!\p"
 	.string "I'm optimistic - nay, COMPELTELY\n"
@@ -1451,14 +1759,14 @@ WaddleDeeTown_Lab_WiseAdvice12_Text_0:
 	.string "Info Card Binder and make me proud!$"
 
 WaddleDeeTown_Lab_BinderCheck2_Text_0:
-# 609 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 760 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Wonderful! You've already registered\n"
 	.string "15 Helpers!\p"
 	.string "As proof of your hard work, please\n"
 	.string "accept this care package from me!$"
 
 WaddleDeeTown_Lab_BinderCheck2_Text_1:
-# 619 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 770 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}It includes a TM, new Hearts, some\n"
 	.string "valuables, and most importantly:\l"
 	.string "the Helper Box Link!\p"
@@ -1468,14 +1776,14 @@ WaddleDeeTown_Lab_BinderCheck2_Text_1:
 	.string "have recruited, it's sure to be handy!$"
 
 WaddleDeeTown_Lab_BinderCheck3_Text_0:
-# 637 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 788 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Stupendous! You've already registered\n"
 	.string "30 Helpers!\p"
 	.string "As proof of your hard work, please\n"
 	.string "accept this care package from me!$"
 
 WaddleDeeTown_Lab_BinderCheck3_Text_1:
-# 647 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 798 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}It includes a TM, new Hearts, some\n"
 	.string "valuables, and most importantly:\l"
 	.string "the Dowsing Machine!\p"
@@ -1485,14 +1793,14 @@ WaddleDeeTown_Lab_BinderCheck3_Text_1:
 	.string "you'll be able to discover now?$"
 
 WaddleDeeTown_Lab_BinderCheck4_Text_0:
-# 665 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 816 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Incredible! You've already registered\n"
 	.string "50 Helpers!\p"
 	.string "As proof of your hard work, please\n"
 	.string "accept this care package from me!$"
 
 WaddleDeeTown_Lab_BinderCheck4_Text_1:
-# 675 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 826 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}It includes a TM, new Hearts, some\n"
 	.string "valuables, and most importantly:\l"
 	.string "the Oval Charm!\p"
@@ -1504,14 +1812,14 @@ WaddleDeeTown_Lab_BinderCheck4_Text_1:
 	.string "that should be your destination.$"
 
 WaddleDeeTown_Lab_BinderCheck5_Text_0:
-# 696 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 847 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Marvelous! You've already registered\n"
 	.string "75 Helpers!\p"
 	.string "As proof of your hard work, please\n"
 	.string "accept this care package from me!$"
 
 WaddleDeeTown_Lab_BinderCheck5_Text_1:
-# 706 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 857 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}It includes a TM, new Hearts, some\n"
 	.string "valuables, and most importantly:\l"
 	.string "the Catching Charm!\p"
@@ -1523,14 +1831,14 @@ WaddleDeeTown_Lab_BinderCheck5_Text_1:
 	.string "especially hard-to-nab Helpers!$"
 
 WaddleDeeTown_Lab_BinderCheck6_Text_0:
-# 727 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 878 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Phenomenal! You've already registered\n"
 	.string "100 Helpers!\p"
 	.string "As proof of your hard work, please\n"
 	.string "accept this care package from me!$"
 
 WaddleDeeTown_Lab_BinderCheck6_Text_1:
-# 737 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 888 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}It includes a TM, new Hearts, some\n"
 	.string "valuables, and most importantly:\l"
 	.string "the Turbo Warp Star!\p"
@@ -1543,14 +1851,14 @@ WaddleDeeTown_Lab_BinderCheck6_Text_1:
 	.string "beyond them? Go on and find out!$"
 
 WaddleDeeTown_Lab_BinderCheck7_Text_0:
-# 759 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 910 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}Magnificent! You've already registered\n"
 	.string "150 Helpers!\p"
 	.string "As proof of your hard work, please\n"
 	.string "accept this care package from me!$"
 
 WaddleDeeTown_Lab_BinderCheck7_Text_1:
-# 769 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 920 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "{SPEAKER NAME_WISE}It includes a TM, a new Heart, some\n"
 	.string "valuables, and most importantly:\l"
 	.string "the Experience Charm!\p"
@@ -1565,7 +1873,7 @@ WaddleDeeTown_Lab_BinderCheck7_Text_1:
 	.string "Use it wisely, my good friend!$"
 
 WaddleDeeTown_Lab_EventScript_Book1_Text_0:
-# 813 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 964 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Kawasaki's Chef Training: Curry\p"
 	.string "“The Superspicy Curry is my specialty\n"
 	.string "dish! It's so delicious, you'll beg\l"
@@ -1581,7 +1889,7 @@ WaddleDeeTown_Lab_EventScript_Book1_Text_0:
 	.string "You close the book concernedly.$"
 
 WaddleDeeTown_Lab_EventScript_Book2_Text_0:
-# 835 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 986 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Kawasaki's Chef Training: Ice Pops\p"
 	.string "“This treat is perfect for cooling off\n"
 	.string "after a hot summer day… or after eating\l"
@@ -1602,7 +1910,7 @@ WaddleDeeTown_Lab_EventScript_Book2_Text_0:
 	.string "So don't let yourself be intimidated!”$"
 
 WaddleDeeTown_Lab_EventScript_Book3_Text_0:
-# 868 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1019 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "On The Making Of A King: Part 1\p"
 	.string "“Ya might be wonderin': why write a\n"
 	.string "series on how I serve as king?\p"
@@ -1620,7 +1928,7 @@ WaddleDeeTown_Lab_EventScript_Book3_Text_0:
 	.string "gonna make me a better reader too!”$"
 
 WaddleDeeTown_Lab_EventScript_Book4_Text_0:
-# 895 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1046 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "On The Making Of A King: Part 4\p"
 	.string "“Lemme let y'all in on a little secret,\n"
 	.string "from generous king to feeble subject.\p"
@@ -1638,7 +1946,7 @@ WaddleDeeTown_Lab_EventScript_Book4_Text_0:
 	.string "Hrmmm… nope. He's got no shot.”$"
 
 WaddleDeeTown_Lab_EventScript_Book5_Text_0:
-# 923 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1074 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "On The Making of a King: Part 13\p"
 	.string "“Notice: The accounts you are about to\n"
 	.string "read are products of their time.\p"
@@ -1651,12 +1959,12 @@ WaddleDeeTown_Lab_EventScript_Book5_Text_0:
 	.string "Dedede's misadventures in Dream Land.$"
 
 WaddleDeeTown_Lab_EventScript_Book6_Text_0:
-# 943 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1094 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "This book is currently empty…\p"
 	.string "“The pages are blank.”$"
 
 WaddleDeeTown_Lab_EventScript_Book8_Text_0:
-# 961 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1112 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Diary of a Waddle Dee\p"
 	.string "“I've never seen a library this big in\n"
 	.string "my life before. It's huge!\p"
@@ -1673,7 +1981,7 @@ WaddleDeeTown_Lab_EventScript_Book8_Text_0:
 	.string "visit the library in town so often…”$"
 
 WaddleDeeTown_Lab_EventScript_Book12_Text_0:
-# 1009 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1160 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "DREAM LAND: ULTIMATE JOKE BOOK!\p"
 	.string "“Q: What do Waddle Dees carry their\n"
 	.string "drinks in?\p"
@@ -1689,7 +1997,7 @@ WaddleDeeTown_Lab_EventScript_Book12_Text_0:
 	.string "read.$"
 
 WaddleDeeTown_Lab_EventScript_Book13_Text_0:
-# 1036 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1187 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Artifactual: Volume 2\p"
 	.string "“The Fountain of Dreams is powered by\n"
 	.string "the Star Rod (see volume 1), which some\l"
@@ -1705,7 +2013,7 @@ WaddleDeeTown_Lab_EventScript_Book13_Text_0:
 	.string "on several different planets.”$"
 
 WaddleDeeTown_Lab_EventScript_Book14_Text_0:
-# 1060 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1211 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Popstar Chronicle: Volume X4\p"
 	.string "“A dark cloud has covered the planet,\n"
 	.string "possessing all who encounter it.\p"
@@ -1720,7 +2028,7 @@ WaddleDeeTown_Lab_EventScript_Book14_Text_0:
 	.string "enough to dispel loneliness? What is?”$"
 
 WaddleDeeTown_Lab_EventScript_Book15_Text_0:
-# 1083 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1234 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "This book is very worn and tattered.\n"
 	.string "You can't make out the cover's title…\p"
 	.string "“The castle of the king who fell to\n"
@@ -1736,7 +2044,7 @@ WaddleDeeTown_Lab_EventScript_Book15_Text_0:
 	.string "into shards, awaits your arrival.”$"
 
 WaddleDeeTown_Lab_EventScript_Book16_Text_0:
-# 1110 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1261 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Artifactual: Volume 25\p"
 	.string "“Dream Rods can be found in palaces\n"
 	.string "across several different planets.\p"
@@ -1749,7 +2057,7 @@ WaddleDeeTown_Lab_EventScript_Book16_Text_0:
 	.string "conceptualize abstract dreams.”$"
 
 WaddleDeeTown_Lab_EventScript_Book18_Text_0:
-# 1130 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1281 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Popstar Chronicle: Volume XA\p"
 	.string "“It was all too brief, but for a moment,\n"
 	.string "Popstar was in grave danger once more.\p"
@@ -1765,7 +2073,7 @@ WaddleDeeTown_Lab_EventScript_Book18_Text_0:
 	.string "lurk just outside our sights?”$"
 
 WaddleDeeTown_Lab_EventScript_Book19_Text_0:
-# 1154 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1305 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Popstar Chronicle: Volume XB\p"
 	.string "“A mysterious spaceship docked on our\n"
 	.string "planet. Unlike last time, this one was\l"
@@ -1783,7 +2091,7 @@ WaddleDeeTown_Lab_EventScript_Book19_Text_0:
 	.string "a form that can coexist with nature?”$"
 
 WaddleDeeTown_Lab_EventScript_Book20_Text_0:
-# 1181 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1332 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Artifactual: Volume 67\p"
 	.string "“The Master Crown was a device said to\n"
 	.string "grant limitless power to its wearer.\p"
@@ -1795,7 +2103,7 @@ WaddleDeeTown_Lab_EventScript_Book20_Text_0:
 	.string "a mystery to scholars…”$"
 
 WaddleDeeTown_Lab_EventScript_Book21_Text_0:
-# 1199 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1350 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Helper Handbook: Stats\p"
 	.string "“Helpers have six unique stats that\n"
 	.string "define their abilities in combat.\p"
@@ -1812,7 +2120,7 @@ WaddleDeeTown_Lab_EventScript_Book21_Text_0:
 	.string "move before those with lower Speed.”$"
 
 WaddleDeeTown_Lab_EventScript_Book22_Text_0:
-# 1225 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1376 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Helper Handbook: Status Conditions\p"
 	.string "“Helpers can be afflicted by several\n"
 	.string "malignant statuses.\p"
@@ -1827,7 +2135,7 @@ WaddleDeeTown_Lab_EventScript_Book22_Text_0:
 	.string "can cure the afflicted specimens.$"
 
 WaddleDeeTown_Lab_EventScript_Book23_Text_0:
-# 1248 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1399 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Helper Handbook: Types\p"
 	.string "“Please consult the following graph on\n"
 	.string "the intricacies of the type chart.”\p"
@@ -1839,7 +2147,7 @@ WaddleDeeTown_Lab_EventScript_Book23_Text_0:
 	.string "Just rely on that instead, okay?$"
 
 WaddleDeeTown_Lab_EventScript_Book25_Text_0:
-# 1276 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1427 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Helper Handbook: Experience\p"
 	.string "“Helpers gain experience through\n"
 	.string "battling and befriending others.\p"
@@ -1852,7 +2160,7 @@ WaddleDeeTown_Lab_EventScript_Book25_Text_0:
 	.string "Helpers grow best with challenges.”$"
 
 WaddleDeeTown_Lab_EventScript_Book26_Text_0:
-# 1296 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1447 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Helper Handbook: Exp. Share\p"
 	.string "“When Helpers work together to defeat\n"
 	.string "another Helper, that experience is\l"
@@ -1871,7 +2179,7 @@ WaddleDeeTown_Lab_EventScript_Book26_Text_0:
 	.string "make managing large teams easier!”$"
 
 WaddleDeeTown_Lab_EventScript_Book27_Text_0:
-# 1324 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1475 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Helper Handbook: Evolution Cancel\p"
 	.string "“Many helpers evolve simply through\n"
 	.string "gaining experience in battle.\p"
@@ -1885,7 +2193,7 @@ WaddleDeeTown_Lab_EventScript_Book27_Text_0:
 	.string "researchers who love small Helpers…”$"
 
 WaddleDeeTown_Lab_EventScript_Book28_Text_0:
-# 1346 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 1497 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Helper Handbook: Evolution Stars\p"
 	.string "“Some Helpers evolve into new species\n"
 	.string "when exposed to certain starry items.\p"
@@ -1903,33 +2211,33 @@ WaddleDeeTown_Lab_EventScript_Book28_Text_0:
 	.string "and can be learned by other means.”$"
 
 WaddleDeeTown_Lab_ReceivedHelperBoxLink::
-# 231 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 382 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Helper Box Link{COLOR DARK_GRAY}!$"
 
 WaddleDeeTown_Lab_ReceivedExpShare::
-# 236 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 387 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Exp. Share{COLOR DARK_GRAY}!$"
 
 WaddleDeeTown_Lab_ReceivedDowsingMachine::
-# 241 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 392 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Dowsing Machine{COLOR DARK_GRAY}!$"
 
 WaddleDeeTown_Lab_ReceivedOvalCharm::
-# 246 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 397 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Oval Charm{COLOR DARK_GRAY}!$"
 
 WaddleDeeTown_Lab_ReceivedCatchingCharm::
-# 251 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 402 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Catching Charm{COLOR DARK_GRAY}!$"
 
 WaddleDeeTown_Lab_ReceivedMachBike::
-# 256 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 407 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Turbo Warp Star{COLOR DARK_GRAY}!$"
 
 WaddleDeeTown_Lab_ReceivedShinyCharm::
-# 261 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 412 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Shiny Charm{COLOR DARK_GRAY}!$"
 
 WaddleDeeTown_Lab_ReceivedExpCharm::
-# 266 "data/maps/WaddleDeeTown_Lab/scripts.pory"
+# 417 "data/maps/WaddleDeeTown_Lab/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Exp. Charm{COLOR DARK_GRAY}!$"

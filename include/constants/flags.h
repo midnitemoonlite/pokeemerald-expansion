@@ -87,10 +87,10 @@
 #define FLAG_RECEIVED_ARM_THRUST_TM    0x41 // Resort Arena - Cafe Staff in first villa
 #define FLAG_FOUND_KINE    0x42 // Orange Rest Area - Hides Kine
 #define FLAG_RECEIVED_TWISTED_SPOON    0x43 // Waddle Dee Town Cafe - Waddle Dee at middle-right table
-#define FLAG_COCOA_CAVE_B2F_TOP_LEFT_LANTERN    0x44 // Cocoa Cave (B2F) - Top-left lantern has been lit
-#define FLAG_COCOA_CAVE_B2F_TOP_RIGHT_LANTERN    0x45 // Cocoa Cave (B2F) - Top-right lantern has been lit
-#define FLAG_COCOA_CAVE_B2F_CENTER_LANTERN    0x46 // Cocoa Cave (B2F) - Center antern has been lit
-#define FLAG_COCOA_CAVE_B2F_BOTTOM_LEFT_LANTERN    0x47 // Cocoa Cave (B2F) - Bottom-left lantern has been lit
+#define FLAG_COCOA_CAVE_B3F_TOP_LEFT_LANTERN    0x44 // Cocoa Cave (B3F) - Top-left lantern has been lit
+#define FLAG_COCOA_CAVE_B3F_TOP_RIGHT_LANTERN    0x45 // Cocoa Cave (B3F) - Top-right lantern has been lit
+#define FLAG_COCOA_CAVE_B3F_CENTER_LANTERN    0x46 // Cocoa Cave (B3F) - Center antern has been lit
+#define FLAG_COCOA_CAVE_B3F_BOTTOM_LEFT_LANTERN    0x47 // Cocoa Cave (B3F) - Bottom-left lantern has been lit
 #define FLAG_OBTAINED_WHEELIE    0x48 // Battleship Halberd (Reactor) - Gift mon Wheelie
 #define FLAG_SAILOR_QUEST    0x49 // Resort Arena - Used to keep track of sailor quest state
 #define FLAG_HIDE_MINE    0x4A // Resort Arena - Hides Mine
@@ -320,7 +320,7 @@
 #define FLAG_DECLINED_RIVAL_BATTLE_LILYCOVE  0x11E
 #define FLAG_MET_DEVON_EMPLOYEE              0x11F
 #define FLAG_MET_RIVAL_RUSTBORO              0x120
-#define FLAG_RECEIVED_SILK_SCARF             0x121
+#define FLAG_RECEIVED_SILK_SCARF             0x121 // Indigo Rest Area - Wintry Waddle Dee in break room
 #define FLAG_NOT_READY_FOR_BATTLE_ROUTE_120  0x122
 #define FLAG_RECEIVED_SS_TICKET              0x123
 #define FLAG_MET_RIVAL_LILYCOVE              0x124
@@ -354,9 +354,9 @@
 #define FLAG_ICEBERG_HIT_BOMB_BLOCK          0x140 // Iceberg (1F) - Hit Bomb Block shortcut
 #define FLAG_WONDER_CARD_UNUSED_5            0x141 // Iceberg (B1F) - Ice Dragon
 #define FLAG_SUMMIT_ARENA_SNOWBALL_QUEST     0x142 // Summit Arena - Camper who wants to build snowman
-#define FLAG_WONDER_CARD_UNUSED_7            0x143 // Unused
-#define FLAG_WONDER_CARD_UNUSED_8            0x144 // Unused
-#define FLAG_WONDER_CARD_UNUSED_9            0x145 // Unused
+#define FLAG_COCOA_CAVE_B2F_LEFT_LANTERN     0x143 // Cocoa Cave (B2F) - Left lantern has been lit
+#define FLAG_COCOA_CAVE_B2F_CENTER_LANTERN   0x144 // Cocoa Cave (B2F) - Center lantern has been lit
+#define FLAG_COCOA_CAVE_B2F_RIGHT_LANTERN    0x145 // Cocoa Cave (B2F) - Right lantern has been lit
 #define FLAG_WONDER_CARD_UNUSED_10           0x146 // Unused
 #define FLAG_WONDER_CARD_UNUSED_11           0x147 // Unused
 #define FLAG_WONDER_CARD_UNUSED_12           0x148 // Unused
@@ -587,7 +587,7 @@
 #define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_4_KEY             (FLAG_HIDDEN_ITEMS_START + 0x21) // Iceberg (1F) - Hidden Item 2
 #define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY             (FLAG_HIDDEN_ITEMS_START + 0x22) // Iceberg (B1F) - Hidden Item 1
 #define FLAG_HIDDEN_ITEM_SS_TIDAL_LOWER_DECK_LEFTOVERS       (FLAG_HIDDEN_ITEMS_START + 0x23) // Iceberg (3F) - Hidden Item 1
-#define FLAG_HIDDEN_ITEM_UNDERWATER_124_CALCIUM              (FLAG_HIDDEN_ITEMS_START + 0x24)
+#define FLAG_HIDDEN_ITEM_UNDERWATER_124_CALCIUM              (FLAG_HIDDEN_ITEMS_START + 0x24) // Cocoa Cave - Hidden Item 3
 #define FLAG_HIDDEN_ITEM_ROUTE_104_POTION                    (FLAG_HIDDEN_ITEMS_START + 0x25)
 #define FLAG_HIDDEN_ITEM_UNDERWATER_124_HEART_SCALE_2        (FLAG_HIDDEN_ITEMS_START + 0x26)
 #define FLAG_HIDDEN_ITEM_ROUTE_121_HP_UP                     (FLAG_HIDDEN_ITEMS_START + 0x27)
@@ -1122,9 +1122,9 @@
 #define FLAG_ITEM_TRICK_HOUSE_PUZZLE_8_BEAD_MAIL                    0x42D // Iceberg (3F) - Item 1
 #define FLAG_ITEM_JAGGED_PASS_BURN_HEAL                             0x42E // Iceberg (3F) - Item 2
 #define FLAG_ITEM_AQUA_HIDEOUT_B1F_MAX_ELIXIR                       0x42F // Summit Arena - Item 1
-#define FLAG_ITEM_AQUA_HIDEOUT_B2F_NEST_BALL                        0x430
-#define FLAG_ITEM_MT_PYRE_EXTERIOR_MAX_POTION                       0x431
-#define FLAG_ITEM_MT_PYRE_EXTERIOR_TM_SKILL_SWAP                    0x432
+#define FLAG_ITEM_AQUA_HIDEOUT_B2F_NEST_BALL                        0x430 // Cocoa Cave - Item 6
+#define FLAG_ITEM_MT_PYRE_EXTERIOR_MAX_POTION                       0x431 // Cocoa Cave - Item 7
+#define FLAG_ITEM_MT_PYRE_EXTERIOR_TM_SKILL_SWAP                    0x432 // Cocoa Cave - Item 8
 #define FLAG_ITEM_NEW_MAUVILLE_ULTRA_BALL                           0x433
 #define FLAG_ITEM_NEW_MAUVILLE_ESCAPE_ROPE                          0x434
 #define FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_6_LUXURY_BALL    0x435

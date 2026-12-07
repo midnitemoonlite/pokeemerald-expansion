@@ -1,0 +1,206 @@
+raw `
+CocoaCave_B4F_MapScripts::
+    map_script MAP_SCRIPT_ON_TRANSITION, CocoaCave_B4F_OnTransition
+	.byte 0
+
+CocoaCave_B4F_OnTransition:
+	call CocoaCave_B4F_EventScript_SetFlashLevel
+	end
+
+CocoaCave_B4F_EventScript_SetFlashLevel::
+	goto_if_ge VAR_SPINNI_QUEST_STATE, 1, CocoaCave_B4F_EventScript_SetFlashLevelBright
+	goto CocoaCave_B4F_EventScript_SetFlashLevelDim
+
+CocoaCave_B4F_EventScript_SetFlashLevelDim::
+	setflashlevel 7
+	return
+
+CocoaCave_B4F_EventScript_SetFlashLevelBright::
+	setflashlevel 0
+	return
+`
+
+script CocoaCave_B4F_EventScript_HotWingsEncounter
+{
+	lockall
+	msgbox("You can feel an intense presence
+			watching you in the dark\.!")
+	setwildbattle(SPECIES_HOT_WINGS, 37)
+	playmoncry(SPECIES_HOT_WINGS, CRY_MODE_ENCOUNTER)
+	waitmoncry
+	dowildbattle
+    if(var(VAR_RESULT) == B_OUTCOME_RAN || var(VAR_RESULT) == B_OUTCOME_PLAYER_TELEPORTED || var(VAR_RESULT) == B_OUTCOME_MON_FLED || var(VAR_RESULT) == B_OUTCOME_MON_TELEPORTED || var(VAR_RESULT) == B_OUTCOME_FORFEITED)
+	{
+		msgbox("You couldn't subdue the cave guardian!
+				It drove you away!")
+		warp(MAP_COCOA_CAVE_B4F, 0)
+		release
+	}
+	else
+	{
+		goto(CocoaCave_B4F_EventScript_EncounterConclusion)
+	}
+}
+
+script CocoaCave_B4F_EventScript_EncounterConclusion
+{
+	addobject(LOCALID_B4F_SPINNI)
+	playse(SE_SWITCH)
+    animateflash(0)
+    setflashlevel(0)
+	turnobject(LOCALID_PLAYER, DIR_NORTH)
+	applymovement(LOCALID_B4F_SPINNI, moves(walk_fast_down * 3))
+	waitmovement
+	msgbox("Hey, where do you think you're going,
+			stumbling around in the dark like that?
+			
+			I did you the favor of turning on the
+			lights. Now, 'scuse me!")
+	closemessage
+	applymovement(LOCALID_PLAYER, moves(walk_down, walk_in_place_up))
+	waitmovement
+	applymovement(LOCALID_B4F_SPINNI, moves(walk_fast_down, walk_fast_left * 2, walk_in_place_fast_up, delay_16, delay_16, delay_16, walk_fast_right * 4, walk_in_place_fast_up, delay_16, delay_16, delay_16, walk_fast_left * 2, walk_in_place_fast_down))
+	waitmovement
+	msgbox("I had heard that the precious feathers
+			of a Big Boss Helper were hidden here\.
+			
+			But there's two kinds! I got more than
+			I bargained for! Normally, that's good.
+			
+			In this case, though\. hmm\.")
+	closemessage
+	applymovement(LOCALID_B4F_SPINNI, moves(face_up, delay_16, delay_16, delay_16, delay_16, face_down))
+	waitmovement
+	message("Hey, listen up. You're a pal of the boss,
+			so I think I can trust you with this.
+			
+			Let's split these feathers, 'k? Between
+			the two of us, we'll figure out how to
+			track down their source twice as fast!
+			
+			How about it? Which one of these
+			feathers would you like to take?")
+	waitmessage
+	dynmultichoice(20, 8, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, CocoaCave_Text_MetalFeather, CocoaCave_Text_CloudFeather)
+	switch(var(VAR_RESULT)){
+	case 0:
+        goto(CocoaCave_B4F_EventScript_ChooseMetalFeather)
+    case 1:
+		goto(CocoaCave_B4F_EventScript_ChooseCloudFeather)
+	}
+}
+
+script CocoaCave_B4F_EventScript_RechooseFeather
+{
+	message("Come on now. Which one of these
+			feathers would you like to take?")
+	waitmessage
+	dynmultichoice(20, 8, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, CocoaCave_Text_MetalFeather, CocoaCave_Text_CloudFeather)
+	switch(var(VAR_RESULT)){
+	case 0:
+        goto(CocoaCave_B4F_EventScript_ChooseMetalFeather)
+    case 1:
+		goto(CocoaCave_B4F_EventScript_ChooseCloudFeather)
+	}
+}
+
+script CocoaCave_B4F_EventScript_ChooseMetalFeather
+{
+	msgbox("The Metal Feather? You sure that's
+			the one you want?", MSGBOX_YESNO)
+	if(var(VAR_RESULT) == YES)
+	{
+		msgbox("Alright, then the Cloud Feather's mine
+				for the keeping. Here you go.")
+		giveitem_msg(CocoaCave_B4F_Text_ReceivedMetalFeather, ITEM_KEY_TO_ROOM_1, 1, MUS_RG_OBTAIN_KEY_ITEM)
+		goto(CocoaCave_B4F_EventScript_ConcludeSpinni)
+	}
+	else
+	{
+		msgbox("Hey, I'm trying to be nice here. Quit
+				wasting my time and make a choice!")
+		goto(CocoaCave_B4F_EventScript_RechooseFeather)
+	}
+}
+
+script CocoaCave_B4F_EventScript_ChooseCloudFeather
+{
+	msgbox("The Cloud Feather? You sure that's
+			the one you want?", MSGBOX_YESNO)
+	if(var(VAR_RESULT) == YES)
+	{
+		msgbox("Alright, then the Metal Feather's mine
+				for the keeping. Here you go.")
+		giveitem_msg(CocoaCave_B4F_Text_ReceivedCloudFeather, ITEM_KEY_TO_ROOM_2, 1, MUS_RG_OBTAIN_KEY_ITEM)
+		goto(CocoaCave_B4F_EventScript_ConcludeSpinni)
+	}
+	else
+	{
+		msgbox("Hey, I'm trying to be nice here. Quit
+				wasting my time and make a choice!")
+		goto(CocoaCave_B4F_EventScript_RechooseFeather)
+	}
+}
+
+script CocoaCave_B4F_EventScript_ConcludeSpinni
+{
+	msgbox("Those feathers don't seem to belong
+			to the guardian of this cave.
+
+			It didn't even seem like a particularly
+			noteworthy Helper, to be honest.
+
+			There must be more to this. If you learn
+			anything new, let me know.
+			
+			I'll be waiting back at the entrance
+			to Cocoa Cave. And now, I'm off!")
+	closemessage
+	applymovement(LOCALID_B4F_SPINNI, moves(walk_fast_left, walk_fast_down * 2, walk_fast_right, walk_fast_down * 6))
+	waitmovement
+	removeobject(LOCALID_B4F_SPINNI)
+	setvar(VAR_SPINNI_QUEST_STATE, 1)
+}
+
+text CocoaCave_Text_MetalFeather
+{
+	"METAL FEATHER"
+}
+
+text CocoaCave_Text_CloudFeather
+{
+	"CLOUD FEATHER"
+}
+
+script CocoaCave_B4F_EventScript_Lantern
+{
+	lockall
+    msgbox(CocoaCave_Text_LanternKindles)
+    releaseall
+}
+
+script CocoaCave_B4F_EventScript_Altar
+{
+	lockall
+	if(var(VAR_SPINNI_QUEST_STATE) == 0)
+	{
+		msgbox("It's an old, crumbling altar.
+				A single feather rests on it.")
+	}
+	else
+	{
+		msgbox("It's an old, crumbling altar.
+				There's nothing to be found here.")
+	}
+    releaseall
+}
+
+text CocoaCave_B4F_Text_ReceivedMetalFeather
+{
+    "Obtained the {COLOR BLUE}Metal Feather{COLOR DARK_GRAY}!"
+}
+
+text CocoaCave_B4F_Text_ReceivedCloudFeather
+{
+    "Obtained the {COLOR BLUE}Cloud Feather{COLOR DARK_GRAY}!"
+}

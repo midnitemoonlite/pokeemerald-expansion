@@ -1,7 +1,21 @@
 raw `
 WaddleDeeTown_Lab_MapScripts::
+	map_script MAP_SCRIPT_ON_TRANSITION, WaddleDeeTown_Lab_OnTransition
 	.byte 0
+
+WaddleDeeTown_Lab_OnTransition:
+	call_if_eq VAR_FOSSIL_RESURRECTION_STATE, 1, WaddleDeeTown_Lab_EventScript_IsFossilReady
+	end
 `
+
+script WaddleDeeTown_Lab_EventScript_IsFossilReady
+{
+    random(2)
+    if(var(VAR_RESULT) == 1)
+    {
+        setvar(VAR_FOSSIL_RESURRECTION_STATE, 2)
+    }
+}
 
 script WaddleDeeTown_Lab_EventScript_LeftReceptionist
 {
@@ -69,6 +83,143 @@ script WaddleDeeTown_Lab_EventScript_LeftAstronomer
             
             It's hard to fit so much into those
             small cards, but we make it work!")
+    release
+}
+
+script WaddleDeeTown_Lab_EventScript_Archaeologist
+{
+    lock
+    if(var(VAR_FOSSIL_RESURRECTION_STATE) == 0)
+    {
+        faceplayer
+        msgbox("The researchers believe Helpers sprung
+            up overnight, but what if they've
+            always been hiding here in Dream Land?
+            
+            If anyone found a Helper's fossilized
+            remains, it would be a big discovery\.")
+        checkitem(ITEM_OLD_AMBER, 1)
+        if(var(VAR_RESULT) == TRUE)
+        {
+            playse(SE_PIN)
+            applymovement(LOCALID_ARCHAEOLOGIST, Common_Movement_ExclamationMark)
+            waitmovement
+            waitse
+            msgbox("Whoa! You found a fossil? This could
+                    flip everything we know on its head!
+                    
+                    Would you permit me to take that off
+                    your hands for proper examination?", MSGBOX_YESNO)
+            if(var(VAR_RESULT) == YES)
+            {
+                removeitem(ITEM_OLD_AMBER, 1)
+                playfanfare(MUS_OBTAIN_TMHM)
+                message("Kirby handed over the Beast Fossil!")
+                waitmessage
+                waitfanfare
+                msgbox("Thank you! I'll get to work right away.
+                        It'll take some time, so come back later.")
+                setvar(VAR_FOSSIL_RESURRECTION_STATE, 1)
+                closemessage
+                turnobject(LOCALID_ARCHAEOLOGIST, DIR_EAST)
+            }
+            else
+            {
+                msgbox("I can't force you\. but you could be
+                        sitting on the discovery of a lifetime!")
+            }
+        }
+    }
+    elif(var(VAR_FOSSIL_RESURRECTION_STATE) == 1)
+    {
+        msgbox("Clink clink\. ka-chunk!")
+        faceplayer
+        msgbox("Oh, hello! I'm still busy extracting the
+                fossil for proper analysis.
+                
+                I'll need some more time\. try checking
+                back in later!")
+        closemessage
+        turnobject(LOCALID_ARCHAEOLOGIST, DIR_EAST)
+    }
+    elif(var(VAR_FOSSIL_RESURRECTION_STATE) == 2)
+    {
+        faceplayer
+        msgbox("Ah! It's you! You're not going to believe
+                what happened!
+                
+                I fully extracted the fossil, when all
+                of a sudden, it began moving on its own!
+                
+                An invisible Helper had been resting in
+                the rubble. Then it swallowed the bones!
+                
+                My excavation was rendered fruitless,
+                but I managed to catch the Helper\.
+                Won't you please take it off my hands?")
+        random(5)
+        switch(var(VAR_RESULT)) {
+        case 0:
+            setvar(VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_GREEN)
+            givemon(SPECIES_CHAMELEO_ARM_GREEN, 40)
+        case 1:
+            setvar(VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_YELLOW)
+            givemon(SPECIES_CHAMELEO_ARM_YELLOW, 40)
+        case 2:
+            setvar(VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_PINK)
+            givemon(SPECIES_CHAMELEO_ARM_PINK, 40)
+        case 3:
+            setvar(VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_ORANGE)
+            givemon(SPECIES_CHAMELEO_ARM_ORANGE, 40)
+        case 4:
+            setvar(VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_RED)
+            givemon(SPECIES_CHAMELEO_ARM_RED, 40)
+        case 5:
+            setvar(VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_CHAMELEO_ARM_BLUE)
+            givemon(SPECIES_CHAMELEO_ARM_BLUE, 40)
+        }
+        if(var(VAR_RESULT) == MON_GIVEN_TO_PARTY)
+        {
+            playfanfare(MUS_EVOLVED)
+            message("You obtained Chameleo Arm!")
+            waitmessage()
+            waitfanfare()
+            msgbox("Would you like to give a nickname to
+                    Chameleo Arm?", MSGBOX_YESNO)
+            if(var(VAR_RESULT) == YES)
+             {
+                call(Common_EventScript_GetGiftMonPartySlot)
+                call(Common_EventScript_NameReceivedPartyMon)
+             }
+        }
+        elif(var(VAR_RESULT) == MON_GIVEN_TO_PC)
+        {
+            playfanfare(MUS_EVOLVED)
+            message("You obtained Chameleo Arm!")
+            waitmessage()
+            waitfanfare()
+            msgbox("Would you like to give a nickname to
+                    Chameleo Arm?", MSGBOX_YESNO)
+            if(var(VAR_RESULT) == YES)
+             {
+                call(Common_EventScript_NameReceivedBoxMon)
+             }
+            call(Common_EventScript_TransferredToPC)
+        }
+        elif(var(VAR_RESULT) == MON_CANT_GIVE)
+        {
+            goto(Common_EventScript_NoMoreRoomForPokemon)
+        }
+        msgbox("I suppose we're back to square one now\.
+                well, no, that's not quite right.
+                
+                You DID find a fossil, so there's always
+                the chance more could be out there\.
+                
+                If you come across any other findings,
+                please, you must bring them to me!")
+        setvar(VAR_FOSSIL_RESURRECTION_STATE, 0)
+    }
     release
 }
 

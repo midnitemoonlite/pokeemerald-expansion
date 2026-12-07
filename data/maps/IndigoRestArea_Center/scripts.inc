@@ -74,40 +74,54 @@ IndigoRestArea_Center_WrongScript::
 	return
 
 
-IndigoRestArea_Center_EventScript_CafeWaddleDee::
+IndigoRestArea_Center_EventScript_Winter::
 # 91 "data/maps/IndigoRestArea_Center/scripts.pory"
 	lock
 # 92 "data/maps/IndigoRestArea_Center/scripts.pory"
 	faceplayer
 # 93 "data/maps/IndigoRestArea_Center/scripts.pory"
-	msgbox IndigoRestArea_Center_EventScript_CafeWaddleDee_Text_0
-# 98 "data/maps/IndigoRestArea_Center/scripts.pory"
+	goto_if_unset FLAG_RECEIVED_SILK_SCARF, IndigoRestArea_Center_EventScript_Winter_2
+# 113 "data/maps/IndigoRestArea_Center/scripts.pory"
+	msgbox IndigoRestArea_Center_EventScript_Winter_Text_2
+IndigoRestArea_Center_EventScript_Winter_1:
+# 119 "data/maps/IndigoRestArea_Center/scripts.pory"
 	release
 	return
 
+IndigoRestArea_Center_EventScript_Winter_2:
+# 95 "data/maps/IndigoRestArea_Center/scripts.pory"
+	msgbox IndigoRestArea_Center_EventScript_Winter_Text_0
+# 106 "data/maps/IndigoRestArea_Center/scripts.pory"
+	giveitem ITEM_SILK_SCARF
+# 107 "data/maps/IndigoRestArea_Center/scripts.pory"
+	setflag FLAG_RECEIVED_SILK_SCARF
+# 108 "data/maps/IndigoRestArea_Center/scripts.pory"
+	msgbox IndigoRestArea_Center_EventScript_Winter_Text_1
+	goto IndigoRestArea_Center_EventScript_Winter_1
+
 
 IndigoRestArea_Center_EventScript_ParasolWaddleDee::
-# 103 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 124 "data/maps/IndigoRestArea_Center/scripts.pory"
 	lock
-# 104 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 125 "data/maps/IndigoRestArea_Center/scripts.pory"
 	faceplayer
-# 105 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 126 "data/maps/IndigoRestArea_Center/scripts.pory"
 	msgbox IndigoRestArea_Center_EventScript_ParasolWaddleDee_Text_0
-# 107 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 128 "data/maps/IndigoRestArea_Center/scripts.pory"
 	turnobject LOCALID_MAP_WADDLE_DEE_2, DIR_NORTH
-# 108 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 129 "data/maps/IndigoRestArea_Center/scripts.pory"
 	release
 	return
 
 
 IndigoRestArea_Center_EventScript_FisherWaddleDee::
-# 113 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 134 "data/maps/IndigoRestArea_Center/scripts.pory"
 	lock
-# 114 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 135 "data/maps/IndigoRestArea_Center/scripts.pory"
 	faceplayer
-# 115 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 136 "data/maps/IndigoRestArea_Center/scripts.pory"
 	msgbox IndigoRestArea_Center_EventScript_FisherWaddleDee_Text_0
-# 122 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 143 "data/maps/IndigoRestArea_Center/scripts.pory"
 	release
 	return
 
@@ -133,20 +147,36 @@ IndigoRestArea_Center_WrongScript_Text_0:
 	.string "I only want Cappy! With the cute\n"
 	.string "polka-dotted mushroom cap!$"
 
-IndigoRestArea_Center_EventScript_CafeWaddleDee_Text_0:
-# 93 "data/maps/IndigoRestArea_Center/scripts.pory"
-	.string "Even with a new Arena being built there,\n"
-	.string "the resort's a sort of sleepy place.\p"
-	.string "If you prefer an exciting lifestyle,\n"
-	.string "the beachhouse is where to be.$"
+IndigoRestArea_Center_EventScript_Winter_Text_0:
+# 95 "data/maps/IndigoRestArea_Center/scripts.pory"
+	.string "When I heard about Ice Cream Island, I\n"
+	.string "I imagined a delectable wonderland…\p"
+	.string "Creamy hills topped with waffle-cone\n"
+	.string "mountains, and an aromatic breeze…\p"
+	.string "Needless to say, this, uh… really salty\n"
+	.string "beach wasn't quite what I had in mind.\p"
+	.string "I packed a little too warm to be here…\n"
+	.string "do you mind lightening my load a bit?$"
+
+IndigoRestArea_Center_EventScript_Winter_Text_1:
+# 108 "data/maps/IndigoRestArea_Center/scripts.pory"
+	.string "Whew, that's better… be careful not\n"
+	.string "to let the heat get to you too, okay?$"
+
+IndigoRestArea_Center_EventScript_Winter_Text_2:
+# 113 "data/maps/IndigoRestArea_Center/scripts.pory"
+	.string "I did happen to hear of a beachhouse\n"
+	.string "nearby that sells delicious sherbet…\p"
+	.string "Maybe if I find it, I'll be able to\n"
+	.string "enjoy a frozen treat here after all!$"
 
 IndigoRestArea_Center_EventScript_ParasolWaddleDee_Text_0:
-# 105 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 126 "data/maps/IndigoRestArea_Center/scripts.pory"
 	.string "I'm finally on vacation! What do I do \n"
 	.string "first? There's so many options!$"
 
 IndigoRestArea_Center_EventScript_FisherWaddleDee_Text_0:
-# 115 "data/maps/IndigoRestArea_Center/scripts.pory"
+# 136 "data/maps/IndigoRestArea_Center/scripts.pory"
 	.string "All my fellow fishers are raving about\n"
 	.string "it, but I don't buy the legend of the\l"
 	.string "golden catch in Waddle Dee Town.\p"

@@ -87,7 +87,8 @@
     "gMapGroup_IndoorMallowGardens",
     "gMapGroup_IndoorCastleArena",
     "gMapGroup_IndoorBlueRestArea",
-    "gMapGroup_IndoorSummitArena"
+    "gMapGroup_IndoorSummitArena",
+    "gMapGroup_Dungeons2"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1270,5 +1271,9 @@
   "gMapGroup_IndoorSummitArena": [
     "SummitArena_Center",
     "SummitArena_Mart"
+  ],
+  "gMapGroup_Dungeons2": [
+    "CocoaCave_B3F",
+    "CocoaCave_B4F"
   ]
 }

@@ -199,7 +199,7 @@ IceCreamIsland_Beachhouse_EventScript_RedSqueaker_Text_0:
 IceCreamIsland_Beachhouse_EventScript_ShavedIceWaddleDee_Text_0:
 # 39 "data/maps/IceCreamIsland_Beachhouse/scripts.pory"
 	.string "There's so many flavors… what do I get?\n"
-	.string "Oh! I know! I'll make a rainbow sorbet!$"
+	.string "Oh! I know! I'll make a rainbow sherbet!$"
 
 IceCreamIsland_Beachhouse_EventScript_TableWaddleDee_Text_0:
 # 50 "data/maps/IceCreamIsland_Beachhouse/scripts.pory"
@@ -269,7 +269,7 @@ IceCreamIsland_Beachhouse_EventScript_ManagerWaddleDee_Text_1:
 IceCreamIsland_Beachhouse_EventScript_ManagerWaddleDee_Text_2:
 # 145 "data/maps/IceCreamIsland_Beachhouse/scripts.pory"
 	.string "Made with freshly sliced Gem Apples,\n"
-	.string "this sorbet's our signature!\p"
+	.string "this sherbet's our signature!\p"
 	.string "If you can resist the temptation to\n"
 	.string "eat it yourself, I'm sure your\l"
 	.string "Helpers'll love a treat this sweet!$"

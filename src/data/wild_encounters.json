@@ -37897,7 +37897,7 @@
           "map": "MAP_COCOA_CAVE_1F",
           "base_label": "gCocoaCave_1F",
           "land_mons": {
-            "encounter_rate": 7,
+            "encounter_rate": 6,
             "mons": [
               {
                 "min_level": 18,
@@ -37916,7 +37916,7 @@
               },
               {
                 "min_level": 21,
-                "max_level": 22,
+                "max_level": 21,
                 "species": "SPECIES_BOXIN"
               },
               {
@@ -37926,22 +37926,22 @@
               },
               {
                 "min_level": 21,
-                "max_level": 22,
+                "max_level": 21,
                 "species": "SPECIES_ROCKY"
               },
               {
                 "min_level": 20,
                 "max_level": 20,
-                "species": "SPECIES_FLAMER"
+                "species": "SPECIES_BATTY"
               },
               {
                 "min_level": 21,
                 "max_level": 21,
-                "species": "SPECIES_FLAMER"
+                "species": "SPECIES_ROCKY"
               },
               {
-                "min_level": 20,
-                "max_level": 20,
+                "min_level": 18,
+                "max_level": 21,
                 "species": "SPECIES_BATTY"
               },
               {
@@ -38104,29 +38104,29 @@
                 "species": "SPECIES_ROCKY"
               },
               {
-                "min_level": 20,
+                "min_level": 19,
                 "max_level": 20,
-                "species": "SPECIES_FLAMER"
+                "species": "SPECIES_EMBA"
               },
               {
-                "min_level": 19,
-                "max_level": 19,
+                "min_level": 20,
+                "max_level": 21,
                 "species": "SPECIES_EMBA"
+              },
+              {
+                "min_level": 20,
+                "max_level": 22,
+                "species": "SPECIES_ROCKY"
+              },
+              {
+                "min_level": 20,
+                "max_level": 21,
+                "species": "SPECIES_BATTY"
               },
               {
                 "min_level": 21,
-                "max_level": 21,
-                "species": "SPECIES_FLAMER"
-              },
-              {
-                "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_FLAMER"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_EMBA"
+                "species": "SPECIES_BOXIN"
               },
               {
                 "min_level": 20,
@@ -38134,9 +38134,9 @@
                 "species": "SPECIES_GUARD_SHIELDLESS"
               },
               {
-                "min_level": 22,
+                "min_level": 21,
                 "max_level": 22,
-                "species": "SPECIES_EMBA"
+                "species": "SPECIES_BOXIN"
               },
               {
                 "min_level": 22,
@@ -38180,7 +38180,7 @@
           "map": "MAP_COCOA_CAVE_B2F",
           "base_label": "gCocoaCave_B2F",
           "land_mons": {
-            "encounter_rate": 2,
+            "encounter_rate": 4,
             "mons": [
               {
                 "min_level": 21,
@@ -38189,8 +38189,8 @@
               },
               {
                 "min_level": 19,
-                "max_level": 21,
-                "species": "SPECIES_EMBIRD"
+                "max_level": 22,
+                "species": "SPECIES_SOLITE"
               },
               {
                 "min_level": 21,
@@ -38198,33 +38198,33 @@
                 "species": "SPECIES_EMBA"
               },
               {
-                "min_level": 19,
+                "min_level": 20,
                 "max_level": 20,
                 "species": "SPECIES_ROCKY"
               },
               {
                 "min_level": 21,
-                "max_level": 22,
+                "max_level": 21,
                 "species": "SPECIES_ROCKY"
               },
               {
                 "min_level": 21,
-                "max_level": 22,
-                "species": "SPECIES_FLAMER"
-              },
-              {
-                "min_level": 19,
-                "max_level": 22,
-                "species": "SPECIES_SOLITE"
-              },
-              {
-                "min_level": 20,
-                "max_level": 22,
-                "species": "SPECIES_SOLITE"
+                "max_level": 21,
+                "species": "SPECIES_BOXIN"
               },
               {
                 "min_level": 22,
                 "max_level": 22,
+                "species": "SPECIES_ROCKY"
+              },
+              {
+                "min_level": 19,
+                "max_level": 20,
+                "species": "SPECIES_EMBIRD"
+              },
+              {
+                "min_level": 19,
+                "max_level": 21,
                 "species": "SPECIES_EMBIRD"
               },
               {
@@ -38233,8 +38233,8 @@
                 "species": "SPECIES_GUARD_SHIELDLESS"
               },
               {
-                "min_level": 22,
-                "max_level": 22,
+                "min_level": 19,
+                "max_level": 21,
                 "species": "SPECIES_EMBIRD"
               },
               {
@@ -38327,9 +38327,9 @@
                 "species": "SPECIES_TRANSFORMER"
               },
               {
-                "min_level": 22,
+                "min_level": 21,
                 "max_level": 22,
-                "species": "SPECIES_GATOR"
+                "species": "SPECIES_KACTI"
               },
               {
                 "min_level": 23,
@@ -38339,7 +38339,7 @@
               {
                 "min_level": 22,
                 "max_level": 22,
-                "species": "SPECIES_GATOR"
+                "species": "SPECIES_KACTI"
               }
             ]
           },
@@ -38481,9 +38481,9 @@
                 "species": "SPECIES_FOLEY"
               },
               {
-                "min_level": 21,
-                "max_level": 22,
-                "species": "SPECIES_GATOR"
+                "min_level": 20,
+                "max_level": 20,
+                "species": "SPECIES_SLIPPY"
               },
               {
                 "min_level": 22,
@@ -38501,18 +38501,18 @@
                 "species": "SPECIES_PHAN_PHAN"
               },
               {
-                "min_level": 22,
+                "min_level": 21,
                 "max_level": 22,
-                "species": "SPECIES_PHAN_PHAN"
-              },
-              {
-                "min_level": 20,
-                "max_level": 20,
-                "species": "SPECIES_SLIPPY"
+                "species": "SPECIES_FLAMER"
               },
               {
                 "min_level": 19,
                 "max_level": 19,
+                "species": "SPECIES_SLIPPY"
+              },
+              {
+                "min_level": 21,
+                "max_level": 21,
                 "species": "SPECIES_SLIPPY"
               },
               {
@@ -38647,7 +38647,7 @@
           "map": "MAP_BATTLESHIP_HALBERD_DUCTS",
           "base_label": "gBattleshipHalberd_Ducts",
           "land_mons": {
-            "encounter_rate": 2,
+            "encounter_rate": 4,
             "mons": [
               {
                 "min_level": 21,
@@ -38716,7 +38716,7 @@
           "map": "MAP_BATTLESHIP_HALBERD_STORAGE",
           "base_label": "gBattleshipHalberd_Storage",
           "land_mons": {
-            "encounter_rate": 3,
+            "encounter_rate": 4,
             "mons": [
               {
                 "min_level": 21,
@@ -40422,6 +40422,174 @@
                 "min_level": 31,
                 "max_level": 31,
                 "species": "SPECIES_LOBZILLA"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_COCOA_CAVE_B3F",
+          "base_label": "gCocoaCave_B3F",
+          "land_mons": {
+            "encounter_rate": 2,
+            "mons": [
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_GIANT_ROCKY"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_CANDLEMANDER"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
+                "species": "SPECIES_SOLITE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_SOLITE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_EMBIRD"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_EMBIRD"
+              },
+              {
+                "min_level": 28,
+                "max_level": 29,
+                "species": "SPECIES_PRICKLEBAT"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_PRICKLEBAT"
+              },
+              {
+                "min_level": 29,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_SHIELDLESS"
+              },
+              {
+                "min_level": 29,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_SHIELDLESS"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_FIRE"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_FIRE"
+              }
+            ]
+          },
+          "rock_smash_mons": {
+            "encounter_rate": 50,
+            "mons": [
+              {
+                "min_level": 30,
+                "max_level": 31,
+                "species": "SPECIES_GIANT_ROCKY"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_SOLITE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_BLOCKIN"
+              },
+              {
+                "min_level": 28,
+                "max_level": 30,
+                "species": "SPECIES_BLOCKIN"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_COCOA_CAVE_B4F",
+          "base_label": "gCocoaCave_B4F",
+          "land_mons": {
+            "encounter_rate": 3,
+            "mons": [
+              {
+                "min_level": 28,
+                "max_level": 29,
+                "species": "SPECIES_EMBIRD"
+              },
+              {
+                "min_level": 30,
+                "max_level": 31,
+                "species": "SPECIES_EMBIRD"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_PRICKLEBAT"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_GIANT_ROCKY"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_CANDLEMANDER"
+              },
+              {
+                "min_level": 29,
+                "max_level": 30,
+                "species": "SPECIES_SOLITE"
+              },
+              {
+                "min_level": 28,
+                "max_level": 31,
+                "species": "SPECIES_EMBIRD"
+              },
+              {
+                "min_level": 28,
+                "max_level": 31,
+                "species": "SPECIES_EMBIRD"
+              },
+              {
+                "min_level": 29,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_SHIELDLESS"
+              },
+              {
+                "min_level": 29,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_SHIELDLESS"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_FIRE"
+              },
+              {
+                "min_level": 31,
+                "max_level": 31,
+                "species": "SPECIES_GUARD_FIRE"
               }
             ]
           }

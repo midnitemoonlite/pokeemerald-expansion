@@ -8,14 +8,12 @@ CocoaCave_B2F_OnTransition:
 	end
 
 CocoaCave_B2F_EventScript_SetFlashLevel::
-	goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 4, CocoaCave_B2F_EventScript_SetFlashLevelBright
-    goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 3, CocoaCave_B2F_EventScript_SetFlashLevel3
+	goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 3, CocoaCave_B2F_EventScript_SetFlashLevelBright
     goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 2, CocoaCave_B2F_EventScript_SetFlashLevel2
     goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 1, CocoaCave_B2F_EventScript_SetFlashLevel1
 	goto CocoaCave_B2F_EventScript_SetFlashLevelDim
 
 CocoaCave_B2F_EventScript_AnimateFlashLevel::
-    goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 4, CocoaCave_B2F_EventScript_AnimateFlash4
     goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 3, CocoaCave_B2F_EventScript_AnimateFlash3
     goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 2, CocoaCave_B2F_EventScript_AnimateFlash2
     goto_if_eq VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 1, CocoaCave_B2F_EventScript_AnimateFlash1
@@ -24,54 +22,43 @@ CocoaCave_B2F_EventScript_SetFlashLevelBright::
 	setflashlevel 1
 	return
 
-CocoaCave_B2F_EventScript_SetFlashLevel3::
+CocoaCave_B2F_EventScript_SetFlashLevel2::
     setflashlevel 3
     return
 
-CocoaCave_B2F_EventScript_SetFlashLevel2::
+CocoaCave_B2F_EventScript_SetFlashLevel1::
     setflashlevel 4
     return
 
-CocoaCave_B2F_EventScript_SetFlashLevel1::
-    setflashlevel 5
-    return
-
 CocoaCave_B2F_EventScript_SetFlashLevelDim::
-	setflashlevel 6
+	setflashlevel 5
 	return
 
 CocoaCave_B2F_EventScript_AnimateFlash1::
-    playse SE_SWITCH
-    animateflash 5
-    call CocoaCave_B2F_EventScript_SetFlashLevel
-    return
-
-CocoaCave_B2F_EventScript_AnimateFlash2::
     playse SE_SWITCH
     animateflash 4
     call CocoaCave_B2F_EventScript_SetFlashLevel
     return
 
-CocoaCave_B2F_EventScript_AnimateFlash3::
+CocoaCave_B2F_EventScript_AnimateFlash2::
     playse SE_SWITCH
     animateflash 3
     call CocoaCave_B2F_EventScript_SetFlashLevel
     return
 
-CocoaCave_B2F_EventScript_AnimateFlash4::
+CocoaCave_B2F_EventScript_AnimateFlash3::
     playse SE_SWITCH
     animateflash 1
     call CocoaCave_B2F_EventScript_SetFlashLevel
     return
-
 `
 
-script CocoaCave_B2F_EventScript_TopLeftLantern
+script CocoaCave_B2F_EventScript_LeftLantern
 {
-    if(flag(FLAG_COCOA_CAVE_B2F_TOP_LEFT_LANTERN))
+    if(flag(FLAG_COCOA_CAVE_B2F_LEFT_LANTERN))
     {
         lockall
-        msgbox("The lantern's flame kindles brightly.")
+        msgbox(CocoaCave_Text_LanternKindles)
         releaseall
     }
     else
@@ -80,18 +67,18 @@ script CocoaCave_B2F_EventScript_TopLeftLantern
         msgbox("It's an unlit lantern. Light it?", MSGBOX_YESNO)
         if(var(VAR_RESULT) == TRUE)
         {
-            msgbox("You light the lantern!")
+            msgbox(CocoaCave_Text_LightLantern)
             closemessage
-            setflag(FLAG_COCOA_CAVE_B2F_TOP_LEFT_LANTERN)
+            setflag(FLAG_COCOA_CAVE_B2F_LEFT_LANTERN)
             addvar(VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 1)
             call(CocoaCave_B2F_EventScript_AnimateFlashLevel)
-            if(var(VAR_COCOA_CAVE_B2F_LANTERNS_LIT) == 4)
+            if(var(VAR_COCOA_CAVE_B2F_LANTERNS_LIT) == 3)
             {
-                msgbox(CocoaCave_B2F_Text_LotBrighter)
+                msgbox(CocoaCave_Text_LotBrighter)
             }
             else
             {
-                msgbox(CocoaCave_B2F_Text_LittleBrighter)
+                msgbox(CocoaCave_Text_LittleBrighter)
             }
             releaseall
         }
@@ -102,12 +89,12 @@ script CocoaCave_B2F_EventScript_TopLeftLantern
     }
 }
 
-script CocoaCave_B2F_EventScript_BottomLeftLantern
+script CocoaCave_B2F_EventScript_RightLantern
 {
-    if(flag(FLAG_COCOA_CAVE_B2F_BOTTOM_LEFT_LANTERN))
+    if(flag(FLAG_COCOA_CAVE_B2F_RIGHT_LANTERN))
     {
         lockall
-        msgbox("The lantern's flame kindles brightly.")
+        msgbox(CocoaCave_Text_LanternKindles)
         releaseall
     }
     else
@@ -116,54 +103,18 @@ script CocoaCave_B2F_EventScript_BottomLeftLantern
         msgbox("It's an unlit lantern. Light it?", MSGBOX_YESNO)
         if(var(VAR_RESULT) == TRUE)
         {
-            msgbox("You light the lantern!")
+            msgbox(CocoaCave_Text_LightLantern)
             closemessage
-            setflag(FLAG_COCOA_CAVE_B2F_BOTTOM_LEFT_LANTERN)
+            setflag(FLAG_COCOA_CAVE_B2F_RIGHT_LANTERN)
             addvar(VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 1)
             call(CocoaCave_B2F_EventScript_AnimateFlashLevel)
-            if(var(VAR_COCOA_CAVE_B2F_LANTERNS_LIT) == 4)
+            if(var(VAR_COCOA_CAVE_B2F_LANTERNS_LIT) == 3)
             {
-                msgbox(CocoaCave_B2F_Text_LotBrighter)
+                msgbox(CocoaCave_Text_LotBrighter)
             }
             else
             {
-                msgbox(CocoaCave_B2F_Text_LittleBrighter)
-            }
-            releaseall
-        }
-        if(var(VAR_RESULT) == FALSE)
-        {
-            releaseall
-        }
-    }
-}
-
-script CocoaCave_B2F_EventScript_TopRightLantern
-{
-    if(flag(FLAG_COCOA_CAVE_B2F_TOP_RIGHT_LANTERN))
-    {
-        lockall
-        msgbox("The lantern's flame kindles brightly.")
-        releaseall
-    }
-    else
-    {
-        lockall
-        msgbox("It's an unlit lantern. Light it?", MSGBOX_YESNO)
-        if(var(VAR_RESULT) == TRUE)
-        {
-            msgbox("You light the lantern!")
-            closemessage
-            setflag(FLAG_COCOA_CAVE_B2F_TOP_RIGHT_LANTERN)
-            addvar(VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 1)
-            call(CocoaCave_B2F_EventScript_AnimateFlashLevel)
-            if(var(VAR_COCOA_CAVE_B2F_LANTERNS_LIT) == 4)
-            {
-                msgbox(CocoaCave_B2F_Text_LotBrighter)
-            }
-            else
-            {
-                msgbox(CocoaCave_B2F_Text_LittleBrighter)
+                msgbox(CocoaCave_Text_LittleBrighter)
             }
             releaseall
         }
@@ -179,7 +130,7 @@ script CocoaCave_B2F_EventScript_CenterLantern
     if(flag(FLAG_COCOA_CAVE_B2F_CENTER_LANTERN))
     {
         lockall
-        msgbox("The lantern's flame kindles brightly.")
+        msgbox(CocoaCave_Text_LanternKindles)
         releaseall
     }
     else
@@ -188,18 +139,18 @@ script CocoaCave_B2F_EventScript_CenterLantern
         msgbox("It's an unlit lantern. Light it?", MSGBOX_YESNO)
         if(var(VAR_RESULT) == TRUE)
         {
-            msgbox("You light the lantern!")
+            msgbox(CocoaCave_Text_LightLantern)
             closemessage
             setflag(FLAG_COCOA_CAVE_B2F_CENTER_LANTERN)
             addvar(VAR_COCOA_CAVE_B2F_LANTERNS_LIT, 1)
             call(CocoaCave_B2F_EventScript_AnimateFlashLevel)
-            if(var(VAR_COCOA_CAVE_B2F_LANTERNS_LIT) == 4)
+            if(var(VAR_COCOA_CAVE_B2F_LANTERNS_LIT) == 3)
             {
-                msgbox(CocoaCave_B2F_Text_LotBrighter)
+                msgbox(CocoaCave_Text_LotBrighter)
             }
             else
             {
-                msgbox(CocoaCave_B2F_Text_LittleBrighter)
+                msgbox(CocoaCave_Text_LittleBrighter)
             }
             releaseall
         }
@@ -214,20 +165,14 @@ script CocoaCave_B2F_EventScript_TooDark
 {
     lockall
     turnobject(LOCALID_PLAYER, DIR_NORTH)
-    msgbox("No light reaches the path ahead\.
-            It's too murky to travel any deeper.")
+    msgbox(CocoaCave_Text_TooDark)
     closemessage
     applymovement(LOCALID_PLAYER, moves(walk_down))
     waitmovement()
     releaseall
 }
 
-text CocoaCave_B2F_Text_LittleBrighter
+text CocoaCave_Text_LittleBrighter
 {
     "The cave has gotten a little brighter."
-}
-
-text CocoaCave_B2F_Text_LotBrighter
-{
-    "The cave has gotten a lot brighter!"
 }

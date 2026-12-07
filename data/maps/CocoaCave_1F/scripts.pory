@@ -7,7 +7,9 @@ script CocoaCave_1F_EventScript_Spinni
 {
     lock
     faceplayer
-    msgbox("'Sup? The name's Spinni. I'm looking for
+    if(var(VAR_SPINNI_QUEST_STATE) == 0)
+    {
+        msgbox("'Sup? The name's Spinni. I'm looking for
             treasure on behalf of the Squeaks.
             
             If you're planning on going further, let
@@ -18,5 +20,20 @@ script CocoaCave_1F_EventScript_Spinni
             
             And remember: if you run into trouble,
             there's no shame in making an escape!")
+    }
+    elif(var(VAR_SPINNI_QUEST_STATE) == 1)
+    {
+        msgbox("You got any leads with that feather of
+                yours yet? No? That makes two of us.
+                
+                I'd heard of a Big Boss Helper with
+                very rare and valuable feathers.
+                
+                Since there's two of these, does that
+                mean there's two different Helpers?
+        
+                Can you find them together? Assuming
+                you even know where to find them\.")
+    }
     release
 }

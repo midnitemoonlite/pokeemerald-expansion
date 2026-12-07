@@ -86,15 +86,36 @@ text IndigoRestArea_Center_CompleteMessage
     I'm so happy to have Cappy!"
 }
 
-script IndigoRestArea_Center_EventScript_CafeWaddleDee
+script IndigoRestArea_Center_EventScript_Winter
 {
     lock
     faceplayer
-    msgbox("Even with a new Arena being built there,
-            the resort's a sort of sleepy place.
+    if(!flag(FLAG_RECEIVED_SILK_SCARF))
+    {
+        msgbox("When I heard about Ice Cream Island, I
+            I imagined a delectable wonderland\.
             
-            If you prefer an exciting lifestyle,
-            the beachhouse is where to be.")
+            Creamy hills topped with waffle-cone
+            mountains, and an aromatic breeze\.
+            
+            Needless to say, this, uh\. really salty
+            beach wasn't quite what I had in mind.
+            
+            I packed a little too warm to be here\.
+            do you mind lightening my load a bit?")
+        giveitem(ITEM_SILK_SCARF)
+        setflag(FLAG_RECEIVED_SILK_SCARF)
+        msgbox("Whew, that's better\. be careful not
+                to let the heat get to you too, okay?")
+    }
+    else
+    {
+        msgbox("I did happen to hear of a beachhouse
+                nearby that sells delicious sherbet\.
+                
+                Maybe if I find it, I'll be able to
+                enjoy a frozen treat here after all!")
+    }
     release
 }
 
