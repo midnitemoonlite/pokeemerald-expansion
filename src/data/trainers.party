@@ -3140,138 +3140,248 @@ Ball: Moon
 - Heal Pulse
 - Tailwind
 
+
+/* Quiet Forest - Trainer 1 */
 === TRAINER_CINDY_1 ===
-Name: CINDY
-Class: Lady
-Pic: Lady
-Gender: Female
+Name: Waddle Dee
+Class: Aroma Lady
+Pic: Aroma Lady
 Music: Female
-Items: Full Restore
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Check Viability 
 
-Zigzagoon @ Nugget
-Level: 7
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Mr. P. Umpkin (M)
+Level: 32
+Ability: Intimidate
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Nest
+- Razor Leaf
+- Bite
+- Toxic Spikes
+- Trick-or-Treat
 
-=== TRAINER_DAPHNE ===
-Name: DAPHNE
-Class: Lady
-Pic: Lady
-Gender: Female
-Music: Female
-Items: Full Restore
-Double Battle: No
-AI: Check Bad Move
-
-Luvdisc @ Nugget
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Attract
+Big Beanbon (F)
+Level: 32
+Ability: Supersweet Syrup
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Nest
+- Bullet Seed
+- Mega Drain
 - Sweet Kiss
-- Flail
-- Water Pulse
+- Bide
 
-Luvdisc @ Nugget
-Level: 39
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
-- Attract
-- Safeguard
-- Take Down
-- Water Pulse
+/* Quiet Forest - Trainer 2 */
+=== TRAINER_DAPHNE ===
+Name: Waddle Dee
+Class: Swimmer F
+Pic: Tuber M
+Music: Girl
+Double Battle: No
+AI: Check Bad Move / Check Viability
 
+Blish (M)
+Level: 33
+Ability: Poison Point
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Lure
+- Snipe Shot
+- Poison Tail
+- Magnet Rise
+- Spikes
+
+/* Quiet Forest - Trainer 3 */
 === TRAINER_GRUNT_SPACE_CENTER_2 ===
-Name: GRUNT
-Class: Team Magma
-Pic: Magma Grunt M
-Gender: Male
-Music: Magma
+Name: Waddle Dee
+Class: Parasol Lady
+Pic: Parasol Lady
+Music: Female
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Check Viability
 
-Mightyena
-Level: 26
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Bronto Burt (F) @ Silk Scarf
+Level: 35
+Ability: Reckless
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Poke
+- Take Down
+- Knock Off
+- Fly
+- Trailblaze
 
-Mightyena
-Level: 28
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Jumper Shoot (M) @ Sitrus Berry
+Level: 32
+Ability: Unburden
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Quick
+- Ominous Wind
+- Disable
+- Mega Kick
+- Crafty Shield
 
-Numel
-Level: 30
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-
+/* Quiet Forest - Trainer 4 */
 === TRAINER_CINDY_2 ===
-Name: CINDY
-Class: Lady
-Pic: Lady
-Gender: Female
-Music: Female
-Items: Full Restore
+Name: Waddle Dee
+Class: Bug Catcher
+Pic: Bug Catcher
+Music: Male
 Double Battle: No
-AI: Check Bad Move
+AI: Check Viability / Try To Faint / HP Aware
 
-Zigzagoon @ Nugget
-Level: 11
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
-- Tackle
-- Tail Whip
+Grizzo (F)
+Level: 33
+Ability: Fluffy
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Strength
+- Rock Smash
+- Trailblaze
+- Flail
 
+/* Quiet Forest - Trainer 5 */
 === TRAINER_BRIANNA ===
-Name: BRIANNA
-Class: Lady
-Pic: Lady
-Gender: Female
-Music: Female
-Items: Full Restore
+Name: Waddle Dee
+Class: Hiker
+Pic: Hiker
+Music: Hiker
 Double Battle: No
-AI: Check Bad Move
+AI: Try To Faint / Check Viability
 
-Seaking @ Nugget
-Level: 40
-IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
+Primal Awoofy (M)
+Level: 31
+Ability: Guard Dog
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Great
+- Scorching Sands
+- Fire Fang
+- Thunder Fang
+- Ice Fang
 
+Bun (F)
+Level: 31
+Ability: Pickup
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Great
+- Fake Out
+- Circle Throw
+- Power-Up Punch
+- Odor Sleuth
+
+Hornhead (F)
+Level: 31
+Ability: Sap Sipper
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Great
+- Rock Throw
+- Silver Wind
+- Protect
+- Yawn
+
+/* Quiet Forest - Trainer 6 */
 === TRAINER_NAOMI ===
-Name: NAOMI
-Class: Lady
-Pic: Lady
-Gender: Female
-Music: Female
-Items: Full Restore
+Name: Waddle Dee
+Class: Pokemaniac
+Pic: Pokemaniac
+Music: Suspicious
 Double Battle: No
-AI: Check Bad Move
+AI: Try To Faint / Check Viability / Will Suicide
 
-Roselia @ Nugget
-Level: 45
-IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
+Capsule J2 (M)
+Level: 31
+Ability: Motor Drive
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Fly
+- Take Down
+- Low Sweep
+- Agility
 
+Jungle Bomb (F)
+Level: 31
+Ability: Solar Power
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Razor Leaf
+- Sucker Punch
+- Incinerate
+- Self-Destruct
+
+Poppy Bros. Sr. (M)
+Level: 31
+Ability: Prankster
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Fake Out
+- Fire Spin
+- Flatter
+- Jump Kick
+
+/* Quiet Forest - Trainer 7 */
 === TRAINER_CINDY_3 ===
-Name: CINDY
-Class: Lady
-Pic: Lady
-Gender: Female
-Music: Female
-Items: Full Restore
+Name: Fairy
+Class: Pkmn Breeder
+Pic: Pokemon Breeder F
+Music: Twins
 Double Battle: No
-AI: Check Bad Move
+AI: Check Bad Move / Check Viability / Negate Unaware
 
-Linoone @ Nugget
-Level: 27
-IVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+Bouncy (F)
+Level: 33
+Ability: Magic Bounce
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Bounce
+- Pounce
+- Body Slam
+- Draining Kiss
 
+/* Quiet Forest - Trainer 8 */
 === TRAINER_CINDY_4 ===
-Name: CINDY
-Class: Lady
-Pic: Lady
-Gender: Female
-Music: Female
-Items: Full Restore
+Name: Waddle Dee
+Class: Cooltrainer
+Pic: Cooltrainer M
+Music: Cool
 Double Battle: No
-AI: Check Bad Move
+AI: Basic Trainer / Prefer Highest Damage Move / Ace Pokemon
 
-Linoone @ Nugget
-Level: 30
-IVs: 2 HP / 2 Atk / 2 Def / 2 SpA / 2 SpD / 2 Spe
+Mini Masher (F) @ Shell Bell
+Level: 32
+Ability: Sturdy
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Iron Head
+- Iron Defense
+- Obstruct
+- Beat Up
+
+Oohroo (F) @ Muscle Band
+Level: 32
+Ability: Zen Mode
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Fake Out
+- Force Palm
+- Zen Headbutt
+- Thunder Punch
+
+Wheelie (F) @ Electric Seed
+Level: 32
+Ability: Motor Drive
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Electric Terrain
+- Noxious Torque
+- Terrain Pulse
+- Flame Charge
+
+Bukiset (F) @ Expert Belt
+Level: 32
+Ability: Protean
+IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
+Ball: Friend
+- Rock Blast
+- Aerial Ace
+- Shock Wave
+- Psycho Cut
 
 === TRAINER_CINDY_5 ===
 Name: CINDY

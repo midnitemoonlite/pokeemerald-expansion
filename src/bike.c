@@ -1193,6 +1193,9 @@ static enum Collision GetBikeCollisionAt(struct ObjectEvent *objectEvent, s16 x,
     if (collision > COLLISION_OBJECT_EVENT)
         return collision;
 
+    if (collision == COLLISION_HORIZONTAL_RAIL)
+        return collision;
+
     if (collision == COLLISION_NONE && IsRunningDisallowedByMetatile(metatileBehavior))
         collision = COLLISION_IMPASSABLE;
 

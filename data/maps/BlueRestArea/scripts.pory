@@ -14,3 +14,15 @@ script BLueRestArea_EventScript_Sign
             A patch of warm in the unforgiving cold.", MSGBOX_SIGN)
     closemessage
 }
+
+script BlueRestArea_EventScript_Soldier
+{
+    lock
+    faceplayer
+    msgbox("My coworker is watching battles at the
+            Arena. I hope they take my shift soon\.
+            
+            We can't let people keep travelling this
+            way. It's the Great King's orders.")
+    release
+}

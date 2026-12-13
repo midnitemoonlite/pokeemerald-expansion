@@ -215,41 +215,43 @@ CocoaCave_B4F_EventScript_ConcludeSpinni::
 # 147 "data/maps/CocoaCave_B4F/scripts.pory"
 	msgbox CocoaCave_B4F_EventScript_ConcludeSpinni_Text_0
 # 158 "data/maps/CocoaCave_B4F/scripts.pory"
-	applymovement LOCALID_B4F_SPINNI, CocoaCave_B4F_EventScript_ConcludeSpinni_Movement_0
+	closemessage
 # 159 "data/maps/CocoaCave_B4F/scripts.pory"
-	waitmovement
+	applymovement LOCALID_B4F_SPINNI, CocoaCave_B4F_EventScript_ConcludeSpinni_Movement_0
 # 160 "data/maps/CocoaCave_B4F/scripts.pory"
-	removeobject LOCALID_B4F_SPINNI
+	waitmovement
 # 161 "data/maps/CocoaCave_B4F/scripts.pory"
+	removeobject LOCALID_B4F_SPINNI
+# 162 "data/maps/CocoaCave_B4F/scripts.pory"
 	setvar VAR_SPINNI_QUEST_STATE, 1
 	return
 
 
 CocoaCave_B4F_EventScript_Lantern::
-# 176 "data/maps/CocoaCave_B4F/scripts.pory"
-	lockall
 # 177 "data/maps/CocoaCave_B4F/scripts.pory"
-	msgbox CocoaCave_Text_LanternKindles
+	lockall
 # 178 "data/maps/CocoaCave_B4F/scripts.pory"
+	msgbox CocoaCave_Text_LanternKindles
+# 179 "data/maps/CocoaCave_B4F/scripts.pory"
 	releaseall
 	return
 
 
 CocoaCave_B4F_EventScript_Altar::
-# 183 "data/maps/CocoaCave_B4F/scripts.pory"
-	lockall
 # 184 "data/maps/CocoaCave_B4F/scripts.pory"
+	lockall
+# 185 "data/maps/CocoaCave_B4F/scripts.pory"
 	compare VAR_SPINNI_QUEST_STATE, 0
 	goto_if_eq CocoaCave_B4F_EventScript_Altar_2
-# 191 "data/maps/CocoaCave_B4F/scripts.pory"
+# 192 "data/maps/CocoaCave_B4F/scripts.pory"
 	msgbox CocoaCave_B4F_EventScript_Altar_Text_1
 CocoaCave_B4F_EventScript_Altar_1:
-# 194 "data/maps/CocoaCave_B4F/scripts.pory"
+# 195 "data/maps/CocoaCave_B4F/scripts.pory"
 	releaseall
 	return
 
 CocoaCave_B4F_EventScript_Altar_2:
-# 186 "data/maps/CocoaCave_B4F/scripts.pory"
+# 187 "data/maps/CocoaCave_B4F/scripts.pory"
 	msgbox CocoaCave_B4F_EventScript_Altar_Text_0
 	goto CocoaCave_B4F_EventScript_Altar_1
 
@@ -328,27 +330,27 @@ CocoaCave_B4F_EventScript_EncounterConclusion_Movement_3:
 	face_down
 	step_end
 
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 CocoaCave_B4F_EventScript_ConcludeSpinni_Movement_0:
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_left
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_down
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_down
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_right
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_down
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_down
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_down
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_down
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_down
-# 158 "data/maps/CocoaCave_B4F/scripts.pory"
+# 159 "data/maps/CocoaCave_B4F/scripts.pory"
 	walk_fast_down
 	step_end
 
@@ -429,27 +431,27 @@ CocoaCave_B4F_EventScript_ConcludeSpinni_Text_0:
 	.string "to Cocoa Cave. And now, I'm off!$"
 
 CocoaCave_B4F_EventScript_Altar_Text_0:
-# 186 "data/maps/CocoaCave_B4F/scripts.pory"
+# 187 "data/maps/CocoaCave_B4F/scripts.pory"
 	.string "It's an old, crumbling altar.\n"
 	.string "A single feather rests on it.$"
 
 CocoaCave_B4F_EventScript_Altar_Text_1:
-# 191 "data/maps/CocoaCave_B4F/scripts.pory"
+# 192 "data/maps/CocoaCave_B4F/scripts.pory"
 	.string "It's an old, crumbling altar.\n"
 	.string "There's nothing to be found here.$"
 
 CocoaCave_Text_MetalFeather::
-# 164 "data/maps/CocoaCave_B4F/scripts.pory"
+# 165 "data/maps/CocoaCave_B4F/scripts.pory"
 	.string "METAL FEATHER$"
 
 CocoaCave_Text_CloudFeather::
-# 169 "data/maps/CocoaCave_B4F/scripts.pory"
+# 170 "data/maps/CocoaCave_B4F/scripts.pory"
 	.string "CLOUD FEATHER$"
 
 CocoaCave_B4F_Text_ReceivedMetalFeather::
-# 197 "data/maps/CocoaCave_B4F/scripts.pory"
+# 198 "data/maps/CocoaCave_B4F/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Metal Feather{COLOR DARK_GRAY}!$"
 
 CocoaCave_B4F_Text_ReceivedCloudFeather::
-# 202 "data/maps/CocoaCave_B4F/scripts.pory"
+# 203 "data/maps/CocoaCave_B4F/scripts.pory"
 	.string "Obtained the {COLOR BLUE}Cloud Feather{COLOR DARK_GRAY}!$"

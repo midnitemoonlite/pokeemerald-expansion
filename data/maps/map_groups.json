@@ -165,7 +165,8 @@
     "CastleArena",
     "RippleField",
     "BlueRestArea",
-    "SummitArena"
+    "SummitArena",
+    "QuietForest"
   ],
   "gMapGroup_IndoorLittleroot": [
     "LittlerootTown_BrendansHouse_1F",

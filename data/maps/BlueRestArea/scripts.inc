@@ -23,7 +23,26 @@ BLueRestArea_EventScript_Sign::
 	return
 
 
+BlueRestArea_EventScript_Soldier::
+# 20 "data/maps/BlueRestArea/scripts.pory"
+	lock
+# 21 "data/maps/BlueRestArea/scripts.pory"
+	faceplayer
+# 22 "data/maps/BlueRestArea/scripts.pory"
+	msgbox BlueRestArea_EventScript_Soldier_Text_0
+# 27 "data/maps/BlueRestArea/scripts.pory"
+	release
+	return
+
+
 BLueRestArea_EventScript_Sign_Text_0:
 # 13 "data/maps/BlueRestArea/scripts.pory"
 	.string "BLUE REST AREA\n"
 	.string "A patch of warm in the unforgiving cold.$"
+
+BlueRestArea_EventScript_Soldier_Text_0:
+# 22 "data/maps/BlueRestArea/scripts.pory"
+	.string "My coworker is watching battles at the\n"
+	.string "Arena. I hope they take my shift soon…\p"
+	.string "We can't let people keep travelling this\n"
+	.string "way. It's the Great King's orders.$"

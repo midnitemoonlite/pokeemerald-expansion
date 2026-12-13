@@ -357,8 +357,8 @@
 #define FLAG_COCOA_CAVE_B2F_LEFT_LANTERN     0x143 // Cocoa Cave (B2F) - Left lantern has been lit
 #define FLAG_COCOA_CAVE_B2F_CENTER_LANTERN   0x144 // Cocoa Cave (B2F) - Center lantern has been lit
 #define FLAG_COCOA_CAVE_B2F_RIGHT_LANTERN    0x145 // Cocoa Cave (B2F) - Right lantern has been lit
-#define FLAG_WONDER_CARD_UNUSED_10           0x146 // Unused
-#define FLAG_WONDER_CARD_UNUSED_11           0x147 // Unused
+#define FLAG_HIDE_BANDANA_WADDLE_DEE_QUIET_FOREST  0x146 // Quiet Forest - triggered cutscene with BWD
+#define FLAG_HIDE_SOLDIERS_QUIET_FOREST      0x147 // Quiet Forest - hide guards
 #define FLAG_WONDER_CARD_UNUSED_12           0x148 // Unused
 #define FLAG_WONDER_CARD_UNUSED_13           0x149 // Unused
 #define FLAG_WONDER_CARD_UNUSED_14           0x14A // Unused
@@ -588,9 +588,9 @@
 #define FLAG_HIDDEN_ITEM_ABANDONED_SHIP_RM_6_KEY             (FLAG_HIDDEN_ITEMS_START + 0x22) // Iceberg (B1F) - Hidden Item 1
 #define FLAG_HIDDEN_ITEM_SS_TIDAL_LOWER_DECK_LEFTOVERS       (FLAG_HIDDEN_ITEMS_START + 0x23) // Iceberg (3F) - Hidden Item 1
 #define FLAG_HIDDEN_ITEM_UNDERWATER_124_CALCIUM              (FLAG_HIDDEN_ITEMS_START + 0x24) // Cocoa Cave - Hidden Item 3
-#define FLAG_HIDDEN_ITEM_ROUTE_104_POTION                    (FLAG_HIDDEN_ITEMS_START + 0x25)
-#define FLAG_HIDDEN_ITEM_UNDERWATER_124_HEART_SCALE_2        (FLAG_HIDDEN_ITEMS_START + 0x26)
-#define FLAG_HIDDEN_ITEM_ROUTE_121_HP_UP                     (FLAG_HIDDEN_ITEMS_START + 0x27)
+#define FLAG_HIDDEN_ITEM_ROUTE_104_POTION                    (FLAG_HIDDEN_ITEMS_START + 0x25) // Quiet Forest - Hidden Item 1
+#define FLAG_HIDDEN_ITEM_UNDERWATER_124_HEART_SCALE_2        (FLAG_HIDDEN_ITEMS_START + 0x26) // Quiet Forest - Hidden Item 2
+#define FLAG_HIDDEN_ITEM_ROUTE_121_HP_UP                     (FLAG_HIDDEN_ITEMS_START + 0x27) // Quiet Forest - Hidden Item 3
 #define FLAG_HIDDEN_ITEM_ROUTE_121_NUGGET                    (FLAG_HIDDEN_ITEMS_START + 0x28)
 #define FLAG_HIDDEN_ITEM_ROUTE_123_REVIVE                    (FLAG_HIDDEN_ITEMS_START + 0x29)
 #define FLAG_HIDDEN_ITEM_ROUTE_114_REVIVE                    (FLAG_HIDDEN_ITEMS_START + 0x2A)
@@ -1125,12 +1125,12 @@
 #define FLAG_ITEM_AQUA_HIDEOUT_B2F_NEST_BALL                        0x430 // Cocoa Cave - Item 6
 #define FLAG_ITEM_MT_PYRE_EXTERIOR_MAX_POTION                       0x431 // Cocoa Cave - Item 7
 #define FLAG_ITEM_MT_PYRE_EXTERIOR_TM_SKILL_SWAP                    0x432 // Cocoa Cave - Item 8
-#define FLAG_ITEM_NEW_MAUVILLE_ULTRA_BALL                           0x433
-#define FLAG_ITEM_NEW_MAUVILLE_ESCAPE_ROPE                          0x434
-#define FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_6_LUXURY_BALL    0x435
-#define FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER        0x436
-#define FLAG_ITEM_SCORCHED_SLAB_TM_SUNNY_DAY                        0x437
-#define FLAG_ITEM_METEOR_FALLS_B1F_2R_TM_DRAGON_CLAW                0x438
+#define FLAG_ITEM_NEW_MAUVILLE_ULTRA_BALL                           0x433 // Quiet Forest - Item 1
+#define FLAG_ITEM_NEW_MAUVILLE_ESCAPE_ROPE                          0x434 // Quiet Forest - Item 2
+#define FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_6_LUXURY_BALL    0x435 // Quiet Forest - Item 3
+#define FLAG_ITEM_ABANDONED_SHIP_HIDDEN_FLOOR_ROOM_2_SCANNER        0x436 // Quiet Forest - Item 4
+#define FLAG_ITEM_SCORCHED_SLAB_TM_SUNNY_DAY                        0x437 // Quiet Forest - Item 5
+#define FLAG_ITEM_METEOR_FALLS_B1F_2R_TM_DRAGON_CLAW                0x438 // Quiet Forest - Item 6
 #define FLAG_ITEM_SHOAL_CAVE_ENTRANCE_BIG_PEARL                     0x439
 #define FLAG_ITEM_SHOAL_CAVE_INNER_ROOM_RARE_CANDY                  0x43A
 #define FLAG_ITEM_SHOAL_CAVE_STAIRS_ROOM_ICE_HEAL                   0x43B

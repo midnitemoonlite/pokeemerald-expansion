@@ -1,0 +1,602 @@
+raw `
+QuietForest_MapScripts::
+	.byte 0
+`
+
+script QuietForest_EventScript_Sign
+{
+    msgbox("QUIET FOREST
+            The essence of fall permeates here.", MSGBOX_SIGN)
+    closemessage
+}
+
+script QuietForest_EventScript_WaddleDee
+{
+    lock
+    faceplayer
+    msgbox("The grass here grows really tall\.
+            be careful not to lose yourself in it!")
+    release
+}
+
+script QuietForest_EventScript_WaddleDee2
+{
+    lock
+    faceplayer
+    msgbox("This place is so peaceful. It's my
+            favorite spot to nap.
+            
+            The energy here feels a lot more
+            active than usual, though\.
+            
+            I'm not just talking about the
+            Helpers running around, either.
+            
+            The Great King's guards have made
+            things feel really tense here.")
+    release
+}
+
+script QuietForest_EventScript_WaddleDee3
+{
+    lock
+    faceplayer
+    msgbox("I'd heard of special islands that were
+            connected by bridges, but\.
+            
+            When you say \qobridge\qc, you think it's
+            something you can walk on, right?
+            
+            Instead, it seems this bridge is one
+            you can only fly over.")
+    release
+}
+
+script QuietForest_EventScript_Aide
+{
+    lock
+    faceplayer
+    msgbox("Hello, Kirby!
+            I'm a researcher from Waddle Dee Town.
+            
+            The Great King has sent me here to
+            take a look at your Info Card Binder.
+            
+            Specifically, we're hoping to see that
+            you've recruited at least {COLOR RED}50{COLOR DARK_GRAY} Helpers.
+            
+            Now then, may I see your binder?")
+    playse(SE_SELECT)
+    closemessage()
+    delay(60)
+    call(WaddleDeeTown_Lab_EvaluateCards)
+    if(var(VAR_0x8009) >= 50)
+    {
+        goto(QuietForest_EventScript_AideSuccess)
+    }
+    elif(var(VAR_0x8009) < 50)
+    {
+        goto(QuietForest_EventScript_AideFailure)
+    }
+}
+
+script QuietForest_EventScript_AideSuccess
+{
+    msgbox("Wonderful! You've already registered
+            {STR_VAR_2} Helpers so far!
+            
+            As a reward for your due diligence,
+            I have here a care package for you.
+            
+            Please, go ahead and open it!")
+    giveitem_msg(WaddleDeeTown_Lab_ReceivedCatchingCharm, ITEM_CATCHING_CHARM, 1, MUS_RG_OBTAIN_KEY_ITEM)
+    giveitem(ITEM_TM01)
+    giveitem(ITEM_STAR_PIECE)
+    giveitem(ITEM_QUICK_BALL, 10)
+    msgbox("Of particular note is a new tool made
+            at the lab: the Catching Charm.
+            
+            It increases the odds of your capture
+            attempts turning critical.
+            
+            This should make it easier to continue
+            filling out your Info Cards.
+            
+            Now then, I must report the good news
+            to the Great King. Carry on!")
+    closemessage()
+    playse(SE_EXIT)
+    fadescreenswapbuffers(FADE_TO_BLACK)
+    setflag(FLAG_BINDER_GATE_04)
+    removeobject(LOCALID_FOREST_AIDE)
+    delay(30)
+    fadescreenswapbuffers(FADE_FROM_BLACK)
+    release
+}
+
+script QuietForest_EventScript_AideFailure
+{
+    msgbox("Hm\. it seems you've only registered
+            {STR_VAR_2} Helpers so far.
+            The Great King will be most displeased.
+            
+            I'm sorry, but I can't return like this.
+
+            Could I ask you to return once you've
+            recruited at least {COLOR RED}50{COLOR DARK_GRAY} Helpers?")
+    release
+}
+
+script QuietForest_EventScript_Trainer1
+{
+    trainerbattle_single(TRAINER_CINDY_1, QuietForest_Text_Trainer1Intro, QuietForest_Text_Trainer1Defeated)
+    msgbox(QuietForest_Text_Trainer1Post, MSGBOX_AUTOCLOSE)
+}
+
+text QuietForest_Text_Trainer1Intro
+{
+    "Like a bud blossoming into a flower, I
+    emerge from the tall grass!"
+}
+
+text QuietForest_Text_Trainer1Defeated
+{
+    "Like a flower wilting away, I\.
+    uh\. also feel like wilting away\."
+}
+
+text QuietForest_Text_Trainer1Post
+{
+    "Be nice to the flowers and leaves
+    scattered on the ground, okay?"
+}
+
+script QuietForest_EventScript_Trainer2
+{
+    trainerbattle_single(TRAINER_DAPHNE, QuietForest_Text_Trainer2Intro, QuietForest_Text_Trainer2Defeated)
+    msgbox(QuietForest_Text_Trainer2Post, MSGBOX_AUTOCLOSE)
+}
+
+text QuietForest_Text_Trainer2Intro
+{
+    "Why aren't you swimming in the pond?
+    Are you afraid?"
+}
+
+text QuietForest_Text_Trainer2Defeated
+{
+    "No, you definitely don't seem afraid."
+}
+
+text QuietForest_Text_Trainer2Post
+{
+    "There's nothing to be scared of, okay?
+    The water is cool and refreshing."
+}
+
+script QuietForest_EventScript_Trainer3
+{
+    trainerbattle_single(TRAINER_GRUNT_SPACE_CENTER_2, QuietForest_Text_Trainer3Intro, QuietForest_Text_Trainer3Defeated)
+    msgbox(QuietForest_Text_Trainer3Post, MSGBOX_AUTOCLOSE)
+}
+
+text QuietForest_Text_Trainer3Intro
+{
+    "My parasol isn't protecting me from the
+    thicket as much as I hoped it would\."
+}
+
+text QuietForest_Text_Trainer3Defeated
+{
+    "It's so hard to see through all this
+    grass\."
+}
+
+text QuietForest_Text_Trainer3Post
+{
+    "Well, at least if I get lost in the
+    shrubs, I'll be easy to spot, right?"
+}
+
+script QuietForest_EventScript_Trainer4
+{
+    trainerbattle_single(TRAINER_CINDY_2, QuietForest_Text_Trainer4Intro, QuietForest_Text_Trainer4Defeated)
+    msgbox(QuietForest_Text_Trainer4Post, MSGBOX_AUTOCLOSE)
+}
+
+text QuietForest_Text_Trainer4Intro
+{
+    "Grrrr!!! I've caught you!"
+}
+
+text QuietForest_Text_Trainer4Defeated
+{
+    "I thought you were supposed to be
+    surprised when Helpers appear?"
+}
+
+text QuietForest_Text_Trainer4Post
+{
+    "Wading around in the tall grass really
+    makes me feel like I'm a Helper."
+}
+
+script QuietForest_EventScript_Trainer5
+{
+    trainerbattle_single(TRAINER_BRIANNA, QuietForest_Text_Trainer5Intro, QuietForest_Text_Trainer5Defeated)
+    msgbox(QuietForest_Text_Trainer5Post, MSGBOX_AUTOCLOSE)
+}
+
+text QuietForest_Text_Trainer5Intro
+{
+    "Isn't this forest beautiful? I almost
+    feel bad for cutting down these trees\."
+}
+
+text QuietForest_Text_Trainer5Defeated
+{
+    "\.almost\."
+}
+
+text QuietForest_Text_Trainer5Post
+{
+    "Of course, mindless destruction doesn't
+    do any good. You have to be responsible.
+    
+    We need to take care of nature, just as
+    nature takes care of us!"
+}
+
+script QuietForest_EventScript_Trainer6
+{
+    trainerbattle_single(TRAINER_NAOMI, QuietForest_Text_Trainer6Intro, QuietForest_Text_Trainer6Defeated)
+    msgbox(QuietForest_Text_Trainer6Post, MSGBOX_AUTOCLOSE)
+}
+
+text QuietForest_Text_Trainer6Intro
+{
+    "Let's play a fun game! It's called
+    \qoI win against you in battle\qc!"
+}
+
+text QuietForest_Text_Trainer6Defeated
+{
+    "\qoI lose in battle and give you point
+    stars\qc isn't as fun\."
+}
+
+text QuietForest_Text_Trainer6Post
+{
+    "My boss Magolor is still the best when
+    it comes to creating fun games.
+    
+    They're entertaining regardless of
+    whether you win or lose!"
+}
+
+script QuietForest_EventScript_Trainer7
+{
+    trainerbattle_single(TRAINER_CINDY_3, QuietForest_Text_Trainer7Intro, QuietForest_Text_Trainer7Defeated)
+    msgbox(QuietForest_Text_Trainer7Post, MSGBOX_AUTOCLOSE)
+}
+
+text QuietForest_Text_Trainer7Intro
+{
+    "If you win against me, I'll tell you the
+    secret the soldiers are guarding!"
+}
+
+text QuietForest_Text_Trainer7Defeated
+{
+    "No soldiers can stop me from peeking!
+    I can fly above them, after all!"
+}
+
+text QuietForest_Text_Trainer7Post
+{
+    "Past here, a bunch of soldiers watch
+    over\. a big important-looking building!
+    
+    What's so important about it? I dunno.
+    It's not like I went inside."
+}
+
+script QuietForest_EventScript_Trainer8
+{
+    trainerbattle_single(TRAINER_CINDY_4, QuietForest_Text_Trainer8Intro, QuietForest_Text_Trainer8Defeated)
+    msgbox(QuietForest_Text_Trainer8Post, MSGBOX_AUTOCLOSE)
+}
+
+text QuietForest_Text_Trainer8Intro
+{
+    "I heard from my cohort at the Summit
+    Arena that you're quite the talent.
+    
+    I can also see they DIDN'T block your
+    passage like they were supposed to.
+    
+    You've gone farther than you should
+    have. It's time to make you turn back!"
+}
+
+text QuietForest_Text_Trainer8Defeated
+{
+    "Urgh\. the Great King isn't going to be
+    happy about this\."
+}
+
+text QuietForest_Text_Trainer8Post
+{
+    "I've done my job to the best of my
+    abilities. I can't blame myself too much.
+    
+    It's up to the rest of the soldiers to
+    stop you from defying the Great King."
+}
+
+script QuietForest_EventScript_TriggerCutscene
+{
+    lockall
+    applymovement(LOCALID_QF_BWD, moves(walk_in_place_slow_left * 2))
+    waitmovement
+    msgbox("{SPEAKER NAME_BANDANA}Phew\. that's a few more Helpers added
+            to my Info Cards. Great work, team!
+            
+            \.
+            
+            Still\. I wish the people I looked up to
+            could see the progress we made, too\.
+            
+            We'll just have to keep working hard.
+            Experience is the best teacher!")
+    closemessage
+    applymovement(LOCALID_QF_BWD, moves(walk_in_place_right, delay_16))
+    waitmovement
+    playse(SE_PIN)
+    applymovement(LOCALID_QF_BWD, Common_Movement_ExclamationMark)
+    waitmovement
+    waitse
+    getplayerxy(VAR_TEMP_3, VAR_TEMP_4)
+    if(var(VAR_TEMP_4) == 23)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_up * 2, walk_right))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_4) == 24)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_up, walk_right))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_4) == 25)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_right))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_4) == 26)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down, walk_right))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_4) == 27)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down * 2, walk_right))
+        waitmovement
+    }
+    msgbox("{SPEAKER NAME_BANDANA}Kirby! Sorry, I didn't hear you coming.
+            \.were you listening to me?", MSGBOX_YESNO)
+    if(var(VAR_RESULT) == YES)
+    {
+        msgbox("{SPEAKER NAME_BANDANA}Well, uh\. I guess that's a bit
+                embarrassing, aha\. oops\.")
+        closemessage
+    }
+    else
+    {
+        msgbox("{SPEAKER NAME_BANDANA}\.you know, I get the feeling you're not
+                entirely telling the truth\.
+                
+                \.but I also don't think you're entirely
+                wrong either, are you?")
+        closemessage
+    }
+    applymovement(LOCALID_QF_BWD, moves(face_up, delay_16, delay_16, face_down, delay_16, delay_16, face_right, delay_16))
+    waitmovement
+    msgbox("{SPEAKER NAME_BANDANA}You are my best friend, though, so I
+            don't mind being honest with you.
+                
+            I really look up to you, Kirby. That's
+            why I really want to win against you.
+                
+            I want to grow up and become someone
+            you and the Great King can respect!")
+    closemessage
+    applymovement(LOCALID_PLAYER, moves(walk_in_place_left * 4))
+    waitmovement
+    msgbox("{SPEAKER NAME_BANDANA}Huh? You already respect me? Really?")
+    closemessage
+    applymovement(LOCALID_QF_BWD, moves(delay_16, walk_in_place_up, delay_16, delay_16))
+    waitmovement
+    msgbox("{SPEAKER NAME_BANDANA}Gee, Kirby, you're really nice\. I'm glad
+            I've got a friend as nice as you.")
+    closemessage
+    applymovement(LOCALID_QF_BWD, moves(walk_in_place_right, delay_16))
+    waitmovement
+    msgbox("{SPEAKER NAME_BANDANA}Don't worry about me. I'm still
+            feeling plenty motivated!
+                
+            I'll keep training my Helpers until they
+            become the best version of themselves.
+                
+            One day, we'll have a battle where we
+            can both go all out!")
+    closemessage
+    applymovement(LOCALID_QF_BWD, moves(walk_left * 2, delay_16, delay_16, walk_in_place_right))
+    waitmovement
+    msgbox("{SPEAKER NAME_BANDANA}The northern half of Waddle Dee Town
+            should be just south of here.
+            
+            I don't know what the Great King is
+            hiding past this point\.
+            
+            Thinking about it makes me nervous,
+            but we'll be fine, right, Kirby?
+            
+            Let's go show King Dedede what we're
+            made of!")
+    closemessage
+    if(var(VAR_TEMP_4) == 23)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down, walk_left * 7))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_4) == 24)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_left * 7))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_4) == 25)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_left * 7))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_4) == 26)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_up, walk_left * 7))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_4) == 27)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_up * 2, walk_left * 7))
+        waitmovement
+    }
+    removeobject(LOCALID_QF_BWD)
+    setvar(VAR_QUIET_FOREST_STATE, 1)
+    releaseall
+}
+
+script QuietForest_EventScript_Soldiers
+{
+    lockall
+    faceplayer
+    msgbox("I'm sorry, but under the Great King's
+            orders, I can't let you go further.")
+    closemessage
+    setobjectxyperm(LOCALID_QF_BWD, 35, 59)
+    addobject(LOCALID_QF_BWD)
+    getplayerxy(VAR_TEMP_1, VAR_TEMP_2)
+    if(var(VAR_TEMP_1) == 33)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down * 6, walk_right, walk_down, walk_in_place_left))
+        waitmovement
+        applymovement(LOCALID_QF_RIGHTSOLDIER, moves(face_right))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_1) == 34)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down * 6))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_1) == 35)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down * 4, walk_left * 1, walk_down * 2))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_1) == 36)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down * 6, walk_left * 2, walk_down, walk_in_place_right))
+        waitmovement
+        applymovement(LOCALID_QF_LEFTSOLDIER, moves(face_left))
+        waitmovement
+    }
+    msgbox("{SPEAKER NAME_BANDANA}Excuse me, but we're investigating this
+            area on behalf of Wise Waddle Dee.
+            
+            It's vital to the Royal Royale and our
+            understanding of Helpers. Are you
+            really certain we can't continue?
+            
+            {SPEAKER NAME_NONE}Even for you, Bandana, I'm afraid we
+            can't budge. I know it's inconvenient\.
+            
+            The Great King dubbed this area of
+            utmost importance for the Royal Royale.
+            We can't afford to let anyone through.
+            
+            {SPEAKER NAME_BANDANA}Still nothing, huh\. and after coming
+            all this way too\.")
+    playse(SE_M_HEAT_WAVE)
+    waitse
+    closemessage
+    playse(SE_PIN)
+    applymovement(LOCALID_PLAYER, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_QF_BWD, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_QF_LEFTSOLDIER, Common_Movement_ExclamationMark)
+    applymovement(LOCALID_QF_RIGHTSOLDIER, Common_Movement_ExclamationMark)
+    waitmovement
+    applymovement(LOCALID_QF_LEFTSOLDIER, moves(delay_16, delay_4, face_right, delay_4, delay_16, face_up, delay_16, delay_4, face_left))
+    applymovement(LOCALID_QF_RIGHTSOLDIER, moves(delay_16, delay_4, face_left, delay_4, delay_16, face_right, delay_4, delay_16, face_down))
+    waitmovement
+    msgbox("What was that?!")
+    closemessage
+    playse(SE_EXIT)
+    addobject(LOCALID_QF_MIDSOLDIER)
+    waitse
+    applymovement(LOCALID_QF_MIDSOLDIER, moves(walk_faster_up, walk_in_place_faster_up * 4))
+    waitmovement
+    turnobject(LOCALID_PLAYER, DIR_SOUTH)
+    turnobject(LOCALID_QF_BWD, DIR_SOUTH)
+    turnobject(LOCALID_QF_LEFTSOLDIER, DIR_SOUTH)
+    turnobject(LOCALID_QF_RIGHTSOLDIER, DIR_SOUTH)
+    msgbox("It's terrible! We're being attacked!
+            We need backup, immediately!")
+    closemessage
+    applymovement(LOCALID_QF_MIDSOLDIER, moves(walk_faster_down))
+    waitmovement
+    playse(SE_EXIT)
+    removeobject(LOCALID_QF_MIDSOLDIER)
+    waitse
+    turnobject(LOCALID_QF_LEFTSOLDIER, DIR_EAST)
+    turnobject(LOCALID_QF_RIGHTSOLDIER, DIR_WEST)
+    msgbox("We can't just leave our posts now! What
+            about the Great King's orders?
+            
+            But we have to help! After a sound like
+            that, who'd want to come near anyways?!")
+    closemessage
+    applymovement(LOCALID_QF_LEFTSOLDIER, moves(walk_fast_down * 2))
+    applymovement(LOCALID_QF_RIGHTSOLDIER, moves(jump_in_place_down, walk_faster_down * 2))
+    waitmovement
+    playse(SE_EXIT)
+    removeobject(LOCALID_QF_LEFTSOLDIER)
+    removeobject(LOCALID_QF_RIGHTSOLDIER)
+    waitse
+    msgbox("{SPEAKER NAME_BANDANA}This is our chance! Kirby, let's go see
+            what's happening and help out!")
+    closemessage
+    if(var(VAR_TEMP_1) == 33)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_left, walk_down * 2))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_1) == 34)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down * 3))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_1) == 35)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_down * 3))
+        waitmovement
+    }
+    elif(var(VAR_TEMP_1) == 36)
+    {
+        applymovement(LOCALID_QF_BWD, moves(walk_right, walk_down * 2))
+        waitmovement
+    }
+    playse(SE_EXIT)
+    removeobject(LOCALID_QF_BWD)
+    waitse
+    setflag(FLAG_HIDE_BANDANA_WADDLE_DEE_QUIET_FOREST)
+    setflag(FLAG_HIDE_SOLDIERS_QUIET_FOREST)
+    releaseall
+}

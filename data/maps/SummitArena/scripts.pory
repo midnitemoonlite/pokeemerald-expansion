@@ -1057,7 +1057,7 @@ script SummitArena_EventScript_Challenger4
     applymovement(LOCALID_SUMMIT_CROWD_1, moves(jump_in_place_down * 3))
     applymovement(LOCALID_SUMMIT_CROWD_2, moves(walk_in_place_fast_right * 8))
     applymovement(LOCALID_SUMMIT_CROWD_3, moves(walk_in_place_right * 6))
-    applymovement(LOCALID_SUMMIT_CROWD_4, moves(walk_up, walk_down * 2, walk_up * 2, walk_down))
+    applymovement(LOCALID_SUMMIT_CROWD_4, moves(walk_up, walk_down * 2, walk_up * 2, walk_down, face_left))
     applymovement(LOCALID_SUMMIT_CROWD_5, moves(walk_in_place_fast_up * 5, jump_in_place_up))
     applymovement(LOCALID_SUMMIT_CROWD_6, moves(walk_in_place_up * 5))
     setvar(VAR_ARENA_BATTLES, 4)

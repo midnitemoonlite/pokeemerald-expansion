@@ -1722,6 +1722,10 @@
     {
       "id": "MAPSEC_SUMMIT_ARENA",
       "name": "SUMMIT ARENA"
+    },
+    {
+      "id": "MAPSEC_QUIET_FOREST",
+      "name": "QUIET FOREST"
     }
   ]
 }

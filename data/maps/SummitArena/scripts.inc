@@ -3028,6 +3028,8 @@ SummitArena_EventScript_Challenger4_Movement_8:
 	walk_up
 # 1060 "data/maps/SummitArena/scripts.pory"
 	walk_down
+# 1060 "data/maps/SummitArena/scripts.pory"
+	face_left
 	step_end
 
 # 1061 "data/maps/SummitArena/scripts.pory"

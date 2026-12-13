@@ -120,7 +120,7 @@
 #define VAR_ICEBERG_2F_STATE                             0x4062 // Iceberg 2F - Keep track of progress state
 #define VAR_ROUTE104_STATE                               0x4063
 #define VAR_SUMMIT_ARENA_STATE                           0x4064 // Summit Arena - Keep track of progress state
-#define VAR_ROUTE106_STATE                               0x4065 // Unused Var
+#define VAR_QUIET_FOREST_STATE                           0x4065 // Quiet Forest - Keep track of progress state
 #define VAR_ROUTE107_STATE                               0x4066 // Unused Var
 #define VAR_ROUTE108_STATE                               0x4067 // Unused Var
 #define VAR_ROUTE109_STATE                               0x4068 // Unused Var

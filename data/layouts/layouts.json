@@ -9928,8 +9928,8 @@
     {
       "id": "LAYOUT_BLUE_REST_AREA",
       "name": "BlueRestArea_Layout",
-      "width": 51,
-      "height": 37,
+      "width": 55,
+      "height": 40,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Pacifidlog",
       "border_filepath": "data/layouts/BlueRestArea/border.bin",
@@ -10054,6 +10054,16 @@
       "secondary_tileset": "gTileset_Lavaridge",
       "border_filepath": "data/layouts/CocoaCave_B4F/border.bin",
       "blockdata_filepath": "data/layouts/CocoaCave_B4F/map.bin"
+    },
+    {
+      "id": "LAYOUT_QUIET_FOREST",
+      "name": "QuietForest_Layout",
+      "width": 50,
+      "height": 76,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/QuietForest/border.bin",
+      "blockdata_filepath": "data/layouts/QuietForest/map.bin"
     }
   ]
 }

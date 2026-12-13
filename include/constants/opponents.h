@@ -118,14 +118,14 @@
 #define TRAINER_VALERIE_3                   111 // Summit Arena - Bandana Waddle Dee (Squishy)
 #define TRAINER_VALERIE_4                   112 // Summit Arena - Adeleine
 #define TRAINER_VALERIE_5                   113 // Summit Arena - Ribbon
-#define TRAINER_CINDY_1                     114
-#define TRAINER_DAPHNE                      115
-#define TRAINER_GRUNT_SPACE_CENTER_2        116
-#define TRAINER_CINDY_2                     117
-#define TRAINER_BRIANNA                     118
-#define TRAINER_NAOMI                       119
-#define TRAINER_CINDY_3                     120
-#define TRAINER_CINDY_4                     121
+#define TRAINER_CINDY_1                     114 // Quiet Forest - Trainer 1
+#define TRAINER_DAPHNE                      115 // Quiet Forest - Trainer 2
+#define TRAINER_GRUNT_SPACE_CENTER_2        116 // Quiet Forest - Trainer 3
+#define TRAINER_CINDY_2                     117 // Quiet Forest - Trainer 4
+#define TRAINER_BRIANNA                     118 // Quiet Forest - Trainer 5
+#define TRAINER_NAOMI                       119 // Quiet Forest - Trainer 6
+#define TRAINER_CINDY_3                     120 // Quiet Forest - Trainer 7
+#define TRAINER_CINDY_4                     121 // Quiet Forest - Trainer 8
 #define TRAINER_CINDY_5                     122
 #define TRAINER_CINDY_6                     123
 #define TRAINER_MELISSA                     124

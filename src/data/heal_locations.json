@@ -425,7 +425,7 @@
     {
       "id": "HEAL_LOCATION_BLUE_REST_AREA",
       "map": "MAP_BLUE_REST_AREA",
-      "x": 28,
+      "x": 32,
       "y": 21,
       "respawn_map": "MAP_BLUE_REST_AREA_CENTER",
       "respawn_npc": "LOCALID_BLUE_REST_AREA_NURSE"
