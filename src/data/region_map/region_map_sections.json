@@ -1726,6 +1726,10 @@
     {
       "id": "MAPSEC_QUIET_FOREST",
       "name": "QUIET FOREST"
+    },
+    {
+      "id": "MAPSEC_DREAM_PALACE",
+      "name": "DREAM PALACE"
     }
   ]
 }

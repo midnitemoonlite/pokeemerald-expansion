@@ -312,7 +312,22 @@
       "flag": "FLAG_HIDE_BANDANA_WADDLE_DEE_KIRBYS_HOUSE_INDOORS"
     }
   ],
-  "warp_events": [],
+  "warp_events": [
+    {
+      "x": 34,
+      "y": 68,
+      "elevation": 0,
+      "dest_map": "MAP_DREAM_PALACE",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 35,
+      "y": 68,
+      "elevation": 0,
+      "dest_map": "MAP_DREAM_PALACE",
+      "dest_warp_id": "1"
+    }
+  ],
   "coord_events": [
     {
       "type": "trigger",

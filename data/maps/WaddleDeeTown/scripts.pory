@@ -617,7 +617,7 @@ script WaddleDeeTown_EventScript_DededeSpeech
     msgbox("{SPEAKER NAME_DEDEDE}Looks like some of you have already got
             your own Helpers! Not bad, not bad!
             
-            Now, I can't really stop 'ya if you'd
+            Now, I can't really stop ya if you'd
             rather keep 'em as companions\.")
     closemessage
     applymovement(LOCALID_TOWN_KING_DEDEDE, moves(walk_slow_right, walk_in_place_slow_down))
@@ -631,7 +631,7 @@ script WaddleDeeTown_EventScript_DededeSpeech
             This here castle behind me has a new
             room in the back where the Arena is at.
             
-            If 'ya choose to enter, you'd better be
+            If ya choose to enter, you'd better be
             ready for a gauntlet of Helper battles!
 
             Only tournament winners get to go home
@@ -740,7 +740,7 @@ script WaddleDeeTown_EventScript_DededeSpeech
     msgbox("{SPEAKER NAME_BANDANA}G-Great King!
     
             {SPEAKER NAME_DEDEDE}And ol' Bandana too! Well? How about it?
-            'Ya enjoying the Royal Royale so far?")
+            Ya enjoying the Royal Royale so far?")
     applymovement(LOCALID_TOWN_BWD, moves(walk_in_place_up * 2))
     msgbox("{SPEAKER NAME_BANDANA}Um, it's\. you really put your all into
             this game, Great King! It's impressive!
@@ -752,7 +752,7 @@ script WaddleDeeTown_EventScript_DededeSpeech
             so now we're helping him in exchange\.")
     applymovement(LOCALID_TOWN_KING_DEDEDE, moves(walk_in_place_slow_down))
     msgbox("{SPEAKER NAME_DEDEDE}Ohh, filling out the Info Cards, ain't
-            'ya? That's some real great news!
+            ya? That's some real great news!
             Even I don't know all the Helpers yet!
             
             {SPEAKER NAME_BANDANA}That reminds me, Wise Waddle Dee said he

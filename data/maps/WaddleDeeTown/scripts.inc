@@ -2058,7 +2058,7 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_0:
 # 617 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}Looks like some of you have already got\n"
 	.string "your own Helpers! Not bad, not bad!\p"
-	.string "Now, I can't really stop 'ya if you'd\n"
+	.string "Now, I can't really stop ya if you'd\n"
 	.string "rather keep 'em as companions…$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_1:
@@ -2069,7 +2069,7 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_1:
 	.string "this town's very own Waddle Dee Arena!\p"
 	.string "This here castle behind me has a new\n"
 	.string "room in the back where the Arena is at.\p"
-	.string "If 'ya choose to enter, you'd better be\n"
+	.string "If ya choose to enter, you'd better be\n"
 	.string "ready for a gauntlet of Helper battles!\p"
 	.string "Only tournament winners get to go home\n"
 	.string "with a shiny new Brooch to their name.$"
@@ -2099,7 +2099,7 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_6:
 # 740 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_BANDANA}G-Great King!\p"
 	.string "{SPEAKER NAME_DEDEDE}And ol' Bandana too! Well? How about it?\n"
-	.string "'Ya enjoying the Royal Royale so far?$"
+	.string "Ya enjoying the Royal Royale so far?$"
 
 WaddleDeeTown_EventScript_DededeSpeech_Text_7:
 # 745 "data/maps/WaddleDeeTown/scripts.pory"
@@ -2113,7 +2113,7 @@ WaddleDeeTown_EventScript_DededeSpeech_Text_7:
 WaddleDeeTown_EventScript_DededeSpeech_Text_8:
 # 754 "data/maps/WaddleDeeTown/scripts.pory"
 	.string "{SPEAKER NAME_DEDEDE}Ohh, filling out the Info Cards, ain't\n"
-	.string "'ya? That's some real great news!\l"
+	.string "ya? That's some real great news!\l"
 	.string "Even I don't know all the Helpers yet!\p"
 	.string "{SPEAKER NAME_BANDANA}That reminds me, Wise Waddle Dee said he\n"
 	.string "didn't know where Helpers came from.\l"

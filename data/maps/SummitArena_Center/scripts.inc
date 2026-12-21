@@ -182,7 +182,7 @@ SummitArena_Center_EventScript_Animal_Text_0:
 # 42 "data/maps/SummitArena_Center/scripts.pory"
 	.string "I'm, uh… not really sure this plan will\n"
 	.string "work the way I thought anymore…\p"
-	.string "I-I mean! Yip!$"
+	.string "I-I mean! Wanya!$"
 
 SummitArena_Center_EventScript_Fairy1_Text_0:
 # 53 "data/maps/SummitArena_Center/scripts.pory"

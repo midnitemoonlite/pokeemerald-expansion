@@ -541,62 +541,6 @@
       "dest_warp_id": "2"
     },
     {
-      "x": 16,
-      "y": 28,
-      "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 8,
-      "y": 28,
-      "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 7,
-      "y": 19,
-      "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 12,
-      "y": 13,
-      "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 17,
-      "y": 19,
-      "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 25,
-      "y": 15,
-      "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 34,
-      "y": 15,
-      "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 50,
-      "y": 18,
-      "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
-    },
-    {
       "x": 44,
       "y": 30,
       "elevation": 0,
@@ -604,11 +548,19 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 43,
-      "y": 15,
+      "warp_id": "WARP_ID_DREAM_PALACE",
+      "x": 29,
+      "y": 6,
       "elevation": 0,
-      "dest_map": "MAP_WADDLE_DEE_TOWN",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_DREAM_PALACE",
+      "dest_warp_id": "2"
+    },
+    {
+      "x": 30,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_DREAM_PALACE",
+      "dest_warp_id": "3"
     }
   ],
   "coord_events": [

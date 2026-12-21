@@ -1883,3 +1883,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/CocoaCave_B4F/scripts.inc"
 
 	.include "data/maps/QuietForest/scripts.inc"
+
+	.include "data/maps/DreamPalace/scripts.inc"

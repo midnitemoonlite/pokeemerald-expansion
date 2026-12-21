@@ -42,7 +42,7 @@ script SummitArena_Center_EventScript_Animal
     msgbox("I'm, uh\. not really sure this plan will
             work the way I thought anymore\.
             
-            I-I mean! Yip!")
+            I-I mean! Wanya!")
     release
 }
 
