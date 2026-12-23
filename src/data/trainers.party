@@ -1046,7 +1046,7 @@ Double Battle: No
 AI: Check Bad Move
 
 Slippy (M)
-Level: 22
+Level: 20
 Ability: Wimp Out
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Lure
@@ -1056,22 +1056,22 @@ Ball: Lure
 - Endeavor
 
 Gator (M)
-Level: 22
+Level: 20
 Ability: Strong Jaw
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Lure
 - Ice Fang
 - Thunder Fang
 - Fire Fang
-- Poison Fang
+- Scary Face
 
 Craby (M)
-Level: 22
+Level: 20
 Ability: Innards Out
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Lure
+- Aqua Jet
 - Razor Shell
-- Mach Punch
 - Rock Smash
 - Double Hit
 
@@ -1300,12 +1300,12 @@ Double Battle: No
 AI: Check Bad Move
 
 Craby (F)
-Level: 22
+Level: 21
 Ability: Innards Out
 IVs: 6 HP / 6 Atk / 6 Def / 6 SpA / 6 SpD / 6 Spe
 Ball: Lure
 - Vise Grip
-- Rock Smash
+- Mach Punch
 - Refresh
 - Razor Shell
 
@@ -2457,14 +2457,14 @@ Music: Hiker
 Double Battle: No
 AI: Check Viability / Try To Faint
 
-Acro (F)
+Joe (F)
 Level: 28
-Ability: Immunity
+Ability: Swift Swim
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 Ball: Lure
-- Flip Turn
-- Ice Fang
-- Rock Throw
+- Rain Dance
+- Aqua Jet
+- Poison Tail
 - Bite
 
 /* Iceberg (1F) - Trainer 1 */
@@ -3266,15 +3266,15 @@ Ball: Great
 - Power-Up Punch
 - Odor Sleuth
 
-Hornhead (F)
+Sodory
 Level: 31
-Ability: Sap Sipper
+Ability: Sharpness
 IVs: 10 HP / 10 Atk / 10 Def / 10 SpA / 10 SpD / 10 Spe
 Ball: Great
-- Rock Throw
-- Silver Wind
-- Protect
-- Yawn
+- Night Shade
+- Aerial Ace
+- Fury Cutter
+- Knock Off
 
 /* Quiet Forest - Trainer 6 */
 === TRAINER_NAOMI ===

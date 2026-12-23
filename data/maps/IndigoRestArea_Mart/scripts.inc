@@ -37,9 +37,9 @@ IndigoRestArea_Mart:
 # 24 "data/maps/IndigoRestArea_Mart/scripts.pory"
 	.2byte ITEM_PARALYZE_HEAL
 # 25 "data/maps/IndigoRestArea_Mart/scripts.pory"
-	.2byte ITEM_POKE_DOLL
+	.2byte ITEM_REPEL
 # 26 "data/maps/IndigoRestArea_Mart/scripts.pory"
-	.2byte ITEM_DIRE_HIT
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_NONE
 
 IndigoRestArea_Mart_EventScript_EmployeeWaddleDee::

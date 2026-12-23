@@ -48,11 +48,11 @@ script CastleArena_Mart_EventScript_Chef
 {
     lock
     faceplayer
-    msgbox("I'm stocking up on as many 1-Ups as I
-            can. They're a miracle item!
+    msgbox("EX Items sound really strong, but
+            they're also pretty pricy\.
             
-            I can't believe how generous the Great
-            King is for offering them in shops now.")
+            I wonder if I have anything I can
+            sell off for some extra change?")
     release
 }
 

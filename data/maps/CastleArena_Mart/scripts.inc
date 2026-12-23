@@ -306,10 +306,10 @@ CastleArena_Mart_EventScript_Nurse_Text_0:
 
 CastleArena_Mart_EventScript_Chef_Text_0:
 # 51 "data/maps/CastleArena_Mart/scripts.pory"
-	.string "I'm stocking up on as many 1-Ups as I\n"
-	.string "can. They're a miracle item!\p"
-	.string "I can't believe how generous the Great\n"
-	.string "King is for offering them in shops now.$"
+	.string "EX Items sound really strong, but\n"
+	.string "they're also pretty pricy…\p"
+	.string "I wonder if I have anything I can\n"
+	.string "sell off for some extra change?$"
 
 CastleArena_Mart_EventScript_Worker_Text_0:
 # 63 "data/maps/CastleArena_Mart/scripts.pory"

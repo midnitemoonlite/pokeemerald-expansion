@@ -15,7 +15,7 @@ FloatIslands_SmallCave_EventScript_Trainer::
 
 FloatIslands_SmallCave_Text_TrainerIntro::
 # 12 "data/maps/FloatIslands_SmallCave/scripts.pory"
-	.string "My Helpers and I are both powered up in\n"
+	.string "My Helper and I are both powered up in\n"
 	.string "the rain!$"
 
 FloatIslands_SmallCave_Text_TrainerDefeated::

@@ -4536,8 +4536,8 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .expYield = 212,
         .evYield_HP = 1,
         .evYield_Defense = 1,
-        .itemCommon = ITEM_GIMMIGHOUL_COIN,
-        .itemRare = ITEM_YACHE_BERRY,
+        .itemCommon = ITEM_YACHE_BERRY,
+        .itemRare = ITEM_GIMMIGHOUL_COIN,
         .genderRatio = PERCENT_FEMALE(12.5),
         .eggCycles = 30,
         .friendship = STANDARD_FRIENDSHIP,
@@ -8261,7 +8261,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Sodory,
         .shinyPalette = gMonShinyPalette_Sodory,
         .iconSprite = gMonIcon_Sodory,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         FOOTPRINT(Sodory)
         .levelUpLearnset = sSodoryLevelUpLearnset,
         .teachableLearnset = sSodoryTeachableLearnset,
@@ -8377,7 +8377,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_GhostKnight,
         .shinyPalette = gMonShinyPalette_GhostKnight,
         .iconSprite = gMonIcon_GhostKnight,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(GhostKnight)
         .levelUpLearnset = sGhostKnightLevelUpLearnset,
@@ -8492,7 +8492,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_BigMissile,
         .shinyPalette = gMonShinyPalette_BigMissile,
         .iconSprite = gMonIcon_BigMissile,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         FOOTPRINT(BigMissile)
         .levelUpLearnset = sBigMissileLevelUpLearnset,
         .teachableLearnset = sBigMissileTeachableLearnset,
@@ -8549,7 +8549,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_MiniMasher,
         .shinyPalette = gMonShinyPalette_MiniMasher,
         .iconSprite = gMonIcon_MiniMasher,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(MiniMasher)
         .levelUpLearnset = sMiniMasherLevelUpLearnset,
@@ -8608,7 +8608,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Masher,
         .shinyPalette = gMonShinyPalette_Masher,
         .iconSprite = gMonIcon_Masher,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(Masher)
         .levelUpLearnset = sMasherLevelUpLearnset,
@@ -9030,7 +9030,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Digguh,
         .shinyPalette = gMonShinyPalette_Digguh,
         .iconSprite = gMonIcon_Digguh,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(Digguh)
         .levelUpLearnset = sDigguhLevelUpLearnset,
@@ -9152,7 +9152,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Moley,
         .shinyPalette = gMonShinyPalette_Moley,
         .iconSprite = gMonIcon_Moley,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(Moley)
         .levelUpLearnset = sMoleyLevelUpLearnset,
@@ -9213,7 +9213,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_MrsMoley,
         .shinyPalette = gMonShinyPalette_MrsMoley,
         .iconSprite = gMonIcon_MrsMoley,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(Moley)
         .levelUpLearnset = sMoleyLevelUpLearnset,
@@ -9273,7 +9273,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Kapar,
         .shinyPalette = gMonShinyPalette_Kapar,
         .iconSprite = gMonIcon_Kapar,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         NO_SHADOW
         FOOTPRINT(Kapar)
         .levelUpLearnset = sKaparLevelUpLearnset,
@@ -9390,7 +9390,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Sandran,
         .shinyPalette = gMonShinyPalette_Sandran,
         .iconSprite = gMonIcon_Sandran,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         NO_SHADOW
         FOOTPRINT(Sandran)
         .levelUpLearnset = sSandranLevelUpLearnset,
@@ -9449,7 +9449,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Walf,
         .shinyPalette = gMonShinyPalette_Walf,
         .iconSprite = gMonIcon_Walf,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(Walf)
         .levelUpLearnset = sWalfLevelUpLearnset,
@@ -9741,7 +9741,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Mookie,
         .shinyPalette = gMonShinyPalette_Mookie,
         .iconSprite = gMonIcon_Mookie,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(Mookie)
         .levelUpLearnset = sMookieLevelUpLearnset,
@@ -9800,7 +9800,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Bonkers,
         .shinyPalette = gMonShinyPalette_Bonkers,
         .iconSprite = gMonIcon_Bonkers,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(Bonkers)
         .levelUpLearnset = sBonkersLevelUpLearnset,
@@ -9860,7 +9860,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_WildBonkers,
         .shinyPalette = gMonShinyPalette_WildBonkers,
         .iconSprite = gMonIcon_WildBonkers,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(WildBonkers)
         .levelUpLearnset = sWildBonkersLevelUpLearnset,
@@ -9918,7 +9918,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_SparkBonkers,
         .shinyPalette = gMonShinyPalette_SparkBonkers,
         .iconSprite = gMonIcon_SparkBonkers,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(SparkBonkers)
         .levelUpLearnset = sSparkBonkersLevelUpLearnset,
@@ -10091,7 +10091,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Walky,
         .shinyPalette = gMonShinyPalette_Walky,
         .iconSprite = gMonIcon_Walky,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(Walky)
         .levelUpLearnset = sWalkyLevelUpLearnset,
@@ -10150,7 +10150,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_TickTockJr,
         .shinyPalette = gMonShinyPalette_TickTockJr,
         .iconSprite = gMonIcon_TickTockJr,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(TickTockJr)
         .levelUpLearnset = sTickTockJrLevelUpLearnset,
@@ -10210,7 +10210,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_MrTickTock,
         .shinyPalette = gMonShinyPalette_MrTickTock,
         .iconSprite = gMonIcon_MrTickTock,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(MrTickTock)
         .levelUpLearnset = sMrTickTockLevelUpLearnset,
@@ -10269,7 +10269,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Cookin,
         .shinyPalette = gMonShinyPalette_Cookin,
         .iconSprite = gMonIcon_Cookin,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(Cookin)
         .levelUpLearnset = sCookinLevelUpLearnset,
@@ -10329,7 +10329,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_ChefKawasaki,
         .shinyPalette = gMonShinyPalette_ChefKawasaki,
         .iconSprite = gMonIcon_ChefKawasaki,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         NO_SHADOW
         FOOTPRINT(ChefKawasaki)
         .levelUpLearnset = sChefKawasakiLevelUpLearnset,
@@ -10388,7 +10388,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Moonja,
         .shinyPalette = gMonShinyPalette_Moonja,
         .iconSprite = gMonIcon_Moonja,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(Moonja)
         .levelUpLearnset = sMoonjaLevelUpLearnset,
@@ -10449,7 +10449,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_BioSpark,
         .shinyPalette = gMonShinyPalette_BioSpark,
         .iconSprite = gMonIcon_BioSpark,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(BioSpark)
         .levelUpLearnset = sBioSparkLevelUpLearnset,
@@ -10511,7 +10511,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Waiu,
         .shinyPalette = gMonShinyPalette_Waiu,
         .iconSprite = gMonIcon_Waiu,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(Waiu)
         .levelUpLearnset = sWaiuLevelUpLearnset,
@@ -10569,7 +10569,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_Bomber,
         .shinyPalette = gMonShinyPalette_Bomber,
         .iconSprite = gMonIcon_Bomber,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         NO_SHADOW
         FOOTPRINT(Bomber)
         .levelUpLearnset = sBomberLevelUpLearnset,
@@ -10743,7 +10743,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_ScarfyAngry,
         .shinyPalette = gMonShinyPalette_ScarfyAngry,
         .iconSprite = gMonIcon_ScarfyAngry,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         FOOTPRINT(Scarfy)
         .levelUpLearnset = sScarfyLevelUpLearnset,
         .teachableLearnset = sScarfyTeachableLearnset,
@@ -10803,7 +10803,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_SnooterNormal,
         .shinyPalette = gMonShinyPalette_SnooterNormal,
         .iconSprite = gMonIcon_SnooterNormal,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         NO_SHADOW
         FOOTPRINT(Snooter)
         .levelUpLearnset = sSnooterLevelUpLearnset,
@@ -10863,7 +10863,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_SnooterAngry,
         .shinyPalette = gMonShinyPalette_SnooterAngry,
         .iconSprite = gMonIcon_SnooterAngry,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         NO_SHADOW
         FOOTPRINT(Snooter)
         .levelUpLearnset = sSnooterLevelUpLearnset,
@@ -10923,7 +10923,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_SnooterGulping,
         .shinyPalette = gMonShinyPalette_SnooterGulping,
         .iconSprite = gMonIcon_SnooterGulping,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         NO_SHADOW
         FOOTPRINT(Snooter)
         .levelUpLearnset = sSnooterLevelUpLearnset,
@@ -10983,7 +10983,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .palette = gMonPalette_SnooterGorging,
         .shinyPalette = gMonShinyPalette_SnooterGorging,
         .iconSprite = gMonIcon_SnooterGorging,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         NO_SHADOW
         FOOTPRINT(Snooter)
         .levelUpLearnset = sSnooterLevelUpLearnset,
@@ -15074,7 +15074,7 @@ const struct SpeciesInfo gSpeciesInfoDreamTeam[] =
         .catchRate = 75,
         .expYield = 197,
         .evYield_Attack = 2,
-        .itemCommon = ITEM_GIMMIGHOUL_COIN,
+        .itemRare = ITEM_GIMMIGHOUL_COIN,
         .genderRatio = PERCENT_FEMALE(75.0),
         .eggCycles = 25,
         .friendship = STANDARD_FRIENDSHIP,

@@ -35,17 +35,17 @@ MallowGardens_Mart:
 # 23 "data/maps/MallowGardens_Mart/scripts.pory"
 	.2byte ITEM_SUPER_POTION
 # 24 "data/maps/MallowGardens_Mart/scripts.pory"
-	.2byte ITEM_ANTIDOTE
+	.2byte ITEM_REVIVE
 # 25 "data/maps/MallowGardens_Mart/scripts.pory"
-	.2byte ITEM_PARALYZE_HEAL
+	.2byte ITEM_ANTIDOTE
 # 26 "data/maps/MallowGardens_Mart/scripts.pory"
-	.2byte ITEM_BURN_HEAL
+	.2byte ITEM_PARALYZE_HEAL
 # 27 "data/maps/MallowGardens_Mart/scripts.pory"
-	.2byte ITEM_REPEL
+	.2byte ITEM_BURN_HEAL
 # 28 "data/maps/MallowGardens_Mart/scripts.pory"
-	.2byte ITEM_POKE_DOLL
+	.2byte ITEM_REPEL
 # 29 "data/maps/MallowGardens_Mart/scripts.pory"
-	.2byte ITEM_DIRE_HIT
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_NONE
 
 MallowGardens_Mart_EventScript_Employee::

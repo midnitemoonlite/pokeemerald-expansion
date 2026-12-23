@@ -9,7 +9,7 @@ script BlueRestArea_Mart_EventScript_Clerk
 	faceplayer
 	message(gText_HowMayIServeYou)
 	waitmessage
-	pokemart(CastleArena_Mart)
+	pokemart(BlueRestArea_Mart)
 	msgbox(gText_PleaseComeAgain)
 	release
 	end

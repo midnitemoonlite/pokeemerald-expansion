@@ -15,7 +15,7 @@ BlueRestArea_Mart_EventScript_Clerk::
 # 11 "data/maps/BlueRestArea_Mart/scripts.pory"
 	waitmessage
 # 12 "data/maps/BlueRestArea_Mart/scripts.pory"
-	pokemart CastleArena_Mart
+	pokemart BlueRestArea_Mart
 # 13 "data/maps/BlueRestArea_Mart/scripts.pory"
 	msgbox gText_PleaseComeAgain
 # 14 "data/maps/BlueRestArea_Mart/scripts.pory"

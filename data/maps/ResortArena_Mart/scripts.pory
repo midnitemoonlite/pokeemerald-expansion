@@ -21,23 +21,20 @@ mart ResortArena_Mart
     ITEM_DIVE_BALL
     ITEM_POTION
     ITEM_SUPER_POTION
+    ITEM_REVIVE
     ITEM_ANTIDOTE
     ITEM_PARALYZE_HEAL
     ITEM_BURN_HEAL
     ITEM_REPEL
     ITEM_POKE_DOLL
-    ITEM_DIRE_HIT
 }
 
 script ResortArena_Mart_EventScript_Youngster
 {
     lock
     faceplayer
-    msgbox("It's been a while since I've thought to
-            restock on items. What do I need?
-            
-            Let's see\. Friend Hearts, drinks\.
-            Maybe an Awakening for good measure\.")
+    msgbox("I'm stocking up on lots of 1-Ups.
+            They're life-savers! Literally!")
     release
 }
 

@@ -855,7 +855,7 @@ Iceberg_2F_EventScript_Trainer2::
 # 514 "data/maps/Iceberg_2F/scripts.pory"
 	trainerbattle_single TRAINER_SHANNON, Iceberg_2F_Text_Trainer2Intro, Iceberg_2F_Text_Trainer2Defeated
 # 515 "data/maps/Iceberg_2F/scripts.pory"
-	msgbox Iceberg_2F_Text_Trainer1Post, MSGBOX_AUTOCLOSE
+	msgbox Iceberg_2F_Text_Trainer2Post, MSGBOX_AUTOCLOSE
 	return
 
 

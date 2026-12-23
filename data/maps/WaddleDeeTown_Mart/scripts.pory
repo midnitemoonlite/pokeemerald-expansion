@@ -22,8 +22,8 @@ mart WaddleDeeTown_Mart
     ITEM_POTION
     ITEM_ANTIDOTE
     ITEM_PARALYZE_HEAL
+    ITEM_REPEL
     ITEM_POKE_DOLL
-    ITEM_DIRE_HIT
 }
 
 script WaddleDeeTown_Mart_EventScript_Delivery

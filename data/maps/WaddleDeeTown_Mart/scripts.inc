@@ -37,9 +37,9 @@ WaddleDeeTown_Mart:
 # 24 "data/maps/WaddleDeeTown_Mart/scripts.pory"
 	.2byte ITEM_PARALYZE_HEAL
 # 25 "data/maps/WaddleDeeTown_Mart/scripts.pory"
-	.2byte ITEM_POKE_DOLL
+	.2byte ITEM_REPEL
 # 26 "data/maps/WaddleDeeTown_Mart/scripts.pory"
-	.2byte ITEM_DIRE_HIT
+	.2byte ITEM_POKE_DOLL
 	.2byte ITEM_NONE
 
 WaddleDeeTown_Mart_EventScript_Delivery::

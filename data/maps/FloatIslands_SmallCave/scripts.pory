@@ -11,7 +11,7 @@ script FloatIslands_SmallCave_EventScript_Trainer
 
 text FloatIslands_SmallCave_Text_TrainerIntro
 {
-    "My Helpers and I are both powered up in
+    "My Helper and I are both powered up in
     the rain!"
 }
 
